@@ -59,15 +59,15 @@ goal of discovering the right value system, as judged by some criterion. The
 motivation is: the AI, being superintelligent, will do a better job than humans
 at figuring out what we want, or should want, or want to want, etc.
 
-The obvious problem is that the outcome of this process is set being a
-veil. It's not for us to discover, we just get to set the initial condition. By
-construction, any question about what the post-AI utopia looks like is out of
-scope.
+The obvious problem is that the values the AI will have are placed behind a
+veil. It's not for us to figure it out, we just get to set the initial
+conditions. By construction, any question about what the post-AI utopia looks
+like is out of scope.
 
-There's a bit of an infinite regression here, too. We don't know which value
-system to put into the AI, so we let the AI find it (because superintelligence
-is magic) according to some criterion. But what if the criterion is wrong? Then
-we let the AI find the criterion, according to some meta-criterion, and so on.
+There's an infinite regression here, too. We don't know which value system to
+put into the AI, so we let the AI find it, according to some criterion. But what
+if the criterion is wrong? Then we let the AI find the criterion, according to
+some meta-criterion, and so on.
 
 ## CEV
 
