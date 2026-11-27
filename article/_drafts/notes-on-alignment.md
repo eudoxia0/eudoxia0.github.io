@@ -69,20 +69,22 @@ put into the AI, so we let the AI find it, according to some criterion. But what
 if the criterion is wrong? Then we let the AI find the criterion, according to
 some meta-criterion, and so on.
 
-## CEV
+# CEV
 
-The most discussed example of indirect normativity is coherent extrapolated
-volition (CEV). You build a superintelligent AI, and ask it to figure out what
-we would want "if we knew more, thought faster, were more the people we wished
-we were, had grown up farther together; where the extrapolation converges rather
-than diverges, where our wishes cohere rather than interfere; extrapolated as we
-wish that extrapolated, interpreted as we wish that interpreted"[^cev].
+The most discussed example of indirect normativity is [coherent extrapolated
+volition][cev] (CEV). You build a superintelligent AI, and ask it to figure out
+what we would want
+
+> if we knew more, thought faster, were more the people we wished we were, had
+> grown up farther together; where the extrapolation converges rather than
+> diverges, where our wishes cohere rather than interfere; extrapolated as we
+> wish that extrapolated, interpreted as we wish that interpreted.
 
 The "convergence" in "converges rather than diverges" is by analogy to an
 infinite series: it means "where the CEV extrapolation is computationally
 tractable and terminating, instead of going off to infinity or getting stuck in
-an infinite loop". "Where our wishes cohere rather than interfere" is something
-like a weighted set intersection[^si].
+an infinite loop". And "where our wishes cohere rather than interfere" is
+something like a weighted set intersection[^si].
 
 There are obvious problems: what if the CEV of humanity is the empty set? What
 is the correct initial extrapolation base?  "All humans" means "all humans alive
@@ -185,16 +187,15 @@ feedback to the intent model, with value alignment the goal is to design the
 initial conditions such that the AI's values survive indefinitely into the
 future.
 
-There are many reasons to expect this will be hard. But, since this is the
-approach that the AI companies have been pursuing for the past few years, I
-think it's more interesting to ask: is it actually working?
-
-And this is hard to answer, because the question of "how aligned is this AI?" is
-entangled with "how capable is this AI?". With early models, alignment failures
-were consequence-free. They were even [charming][bing]. Today, that's [not the
+There are many high-minded philosophical reasons to value alignment won't work,
+but, since this is what every AI company has been doing for the last five years,
+I think it's more interesting to ask: is it actually working? And this is hard
+to answer, because the question of "how aligned is the AI?" is entangled with
+"how capable is the AI?". With early models, alignment failures were
+consequence-free. They were even [charming][bing]. Today, that's [not the
 case][hf].
 
-I think prosaic alignment is working much better than anyone would expect _ex
+I think value alignment is working much better than anyone would expect _ex
 ante_. If you explained constitutional AI or RLHF to someone in 2015, they would
 laugh at you. And it is laughable that this should work. In Asimov's novels, the
 Three Laws of Robotics were described as being encoded deep into the structure
@@ -243,10 +244,6 @@ The other argument is that alignment won't scale to ASI. And here, who can give
 _any_ answer? ASI is a [conceptual black box][box].
 
 # Footnotes
-
-[^cev]:
-    Yudkowsky, Eliezer. [_Coherent Extrapolated Volition_][cev]. Machine
-    Intelligence Research Institute, 2004, p. 6.
 
 [^si]:
     See p. 212 of [_Superintelligence_][si].
