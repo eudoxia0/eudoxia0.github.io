@@ -242,11 +242,6 @@ invoke the [precautionary principle][pp].
 The other argument is that alignment won't scale to ASI. And here, who can give
 _any_ answer? ASI is a [conceptual black box][box].
 
-# See Also
-
-- [What is AI alignment?][bluedot]
-- [AI Alignment Is Impossible][impossible]
-
 # Footnotes
 
 [^cev]:
