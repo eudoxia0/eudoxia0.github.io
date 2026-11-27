@@ -9,7 +9,7 @@ card_source: |
     [b]: https://en.wikipedia.org/wiki/Franz_von_Stuck
 ---
 
-This post is my effort to understand AI alignment better.
+This post is an effort to understand AI alignment better.
 
 # Contents
 {: .no_toc }
