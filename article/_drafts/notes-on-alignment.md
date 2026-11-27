@@ -20,32 +20,30 @@ This post is an effort to understand AI alignment better.
 # The Rhetorical Definition
 
 A lot of people I talk to seem to view alignment as: "the property that, if a
-superintelligent AI has it, leads to utopia". It's a completely opaque premise
-that cleanly partitions the future into good and bad, and is defined entirely by
-its outcomes.
-
-Rhetorically, this is very useful, since any criticism of the post-AI utopia can
-be refuted:
+superintelligent AI has it, leads to utopia", a completely opaque premise that
+cleanly partitions the future into good and bad, and is defined entirely by its
+outcomes. Rhetorically, this is very useful, since any criticism of the post-AI
+utopia can be refuted:
 
 - "[Bad thing] would be a failure of alignment. Since the AI is aligned, it
   won't happen."
 
 - "The AI is superintelligent, so it will find a solution to [bad thing]". This
-  is particularly bad because it's a thought terminating cliche: if you think
-  ASI will solve everything, you don't have to ask yourself "is this problem
-  even _solvable_ in principle?".
+  is particularly bad because it's a [thought-terminating cliche][cliche]: if
+  you think ASI will solve everything, you don't have to ask yourself "is this
+  problem even _solvable_ in principle?", e.g. some problems involve a
+  potentially insoluble conflict between conflicting values.
 
 - "Since the AI is superintelligent, it will foresee all the unforeseen negative
   consequences of the AI utopia, and build a utopia that avoids all of them."
 
 Thus making discourse impossible.
 
-The problem with this view is that it's not constructive. It doesn't help you
-align an AI or know if an AI is aligned. It's entirely retrospective: you can
-only call the AI aligned once it's done rearranging the universe. It's like
-buying a self-help book titled "How To Be Successful", and it just says: "a
-successful person is one who makes decisions that lead to good outcomes". And
-the rest of the book is blank. This is not useful!
+It's like buying a self-help book titled "How To Be Successful", and it just
+says: "a successful person is one who makes decisions that lead to good
+outcomes". And the rest of the book is blank. This is not useful! It doesn't
+help you align an AI or know if an AI is aligned. It's entirely retrospective:
+you can only call the AI aligned once it's done rearranging the universe.
 
 But, more generally, the problem is you are assuming this property exists, that
 "alignment" is a property that a "superintelligent AI" can have. From this
@@ -58,8 +56,8 @@ insane.
 I think this is Nick Bostrom's term. Once we have solved value alignment,
 _which_ value system do we load into the AI? Indirect normativity says: load the
 goal of discovering the right value system, as judged by some criterion. The
-motivation is the idea that the superintelligent (being superintelligent) will
-know better than us what we want, or should want, or want to want, etc.
+motivation is: the AI, being superintelligent, will do a better job than humans
+at figuring out what we want, or should want, or want to want, etc.
 
 The obvious problem is that the outcome of this process is set being a
 veil. It's not for us to discover, we just get to set the initial condition. By
@@ -246,10 +244,11 @@ commit more than 80 crimes.
 [^si]:
     See p. 212 of [_Superintelligence_][si].
 
+[bing]: https://en.wikipedia.org/wiki/Sydney_(Microsoft)
 [bluedot]: https://blog.bluedot.org/p/what-is-ai-alignment
 [cev]: https://intelligence.org/files/CEV.pdf
+[cliche]: https://en.wikipedia.org/wiki/Thought-terminating_clich%C3%A9
+[hf]: https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face
 [impossible]: https://www.persuasion.community/p/ai-alignment-is-impossible)
 [ruin]: https://michaelnotebook.com/xrisk/
 [si]: https://intelligence.org/files/CEV.pdf
-[bing]: https://en.wikipedia.org/wiki/Sydney_(Microsoft)
-[hf]: https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face
