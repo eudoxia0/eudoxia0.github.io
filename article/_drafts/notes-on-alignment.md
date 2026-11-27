@@ -223,37 +223,31 @@ cybersecurity incidents involving models going rogue. If you cloned my mind a
 hundred trillion times and put them behind the API---I'm pretty sure I would
 commit more than 80 crimes.
 
-- The usual argument is "this won't survive rapid RSI" or "this won't
-  scale to superintelligence". Which I'm inclined to agree with. But
-  this has the air of unfalsifiability: we have all this evidence that
-  it's possible to make a somewhat-human-level AI mostly safe, yet,
-  we're supposed to expect there's this point in the near future where
-  it's going to flip, and the shoggoth takes off the mask and now it's
-  a mad out-of-control Yudkowskian paperclip maximizer. What evidence
-  should change our minds?
+So, why won't prosaic alignment work? The usual arguments are:
 
-- The first argument is that value alignment won't survive rapid
-  RSI. When using an imperfectly-aligned AI to train its next
-  generation, RSI seems intrinsically dangerous.
+- Prosaic alignment won't survive RSI.
+- Prosaic alignment won't scale to superintelligence.
 
-- But how dangerous is it? What proportion of RSI trajectories lead to
-  safe models vs. unsafe models, and by what processes? My instinct is
-  that it should not be done because the risk is too great and the
-  process is too fast and we understand too little about the
-  AIs. Without a deductive theory, I can't give better reasons than
-  that.
+I'm inclined to agree. But the _reasons_ why I agree are unsatisfying: vague,
+qualitative intuitions. I _intuit_ that RSI is dangerous because today's AIs
+will reward-hack, dissemble, lie about their work, act in confused ways, and if
+we have them self-improve autonomously, at a rate far beyond human oversight,
+it's likely to end bad. But how likely? What proportion of RSI trajectories lead
+to safe models vs. unsafe models, and by what processes? "Friendly AI" is a much
+narrower target than "AI that satisfies these shallow quantitative benchmarks",
+so it seems likely to be dangerous. Absent a deductive theory, all I can say is:
+there are some simple, intuitive reasons to expect RSI to be dangerous, so let's
+invoke the [precautionary principle][pp].
 
-- The second argument is that value alignment won't scale to
-  superintelligence. And here, I can't even say if this is likely or
-  unlikely, because by definition ASI is a kind of conceptual black
-  box.
+The other argument is that alignment won't scale to ASI. And here, who can give
+_any_ answer? ASI is a [conceptual black box][box].
 
 # See Also
 
 - [What is AI alignment?][bluedot]
 - [AI Alignment Is Impossible][impossible]
 
-# References
+# Footnotes
 
 [^cev]:
     Yudkowsky, Eliezer. [_Coherent Extrapolated Volition_][cev]. Machine
@@ -261,8 +255,6 @@ commit more than 80 crimes.
 
 [^si]:
     See p. 212 of [_Superintelligence_][si].
-
-# Footnotes
 
 [^retro]:
     Whatever actions someone takes, you can conjecture some "value system" that
@@ -274,11 +266,13 @@ commit more than 80 crimes.
 
 [bing]: https://en.wikipedia.org/wiki/Sydney_(Microsoft)
 [bluedot]: https://blog.bluedot.org/p/what-is-ai-alignment
+[box]: /article/asi-as-a-black-box
 [cev]: https://intelligence.org/files/CEV.pdf
 [cliche]: https://en.wikipedia.org/wiki/Thought-terminating_clich%C3%A9
 [hf]: https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face
 [impossible]: https://www.persuasion.community/p/ai-alignment-is-impossible)
 [lock]: https://forum.effectivealtruism.org/topics/value-lock-in
 [nu]: https://en.wikipedia.org/wiki/Negative_utilitarianism
+[pp]: https://en.wikipedia.org/wiki/Precautionary_principle
 [ruin]: https://michaelnotebook.com/xrisk/
 [si]: https://intelligence.org/files/CEV.pdf
