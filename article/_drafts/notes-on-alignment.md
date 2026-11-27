@@ -79,15 +79,15 @@ than diverges, where our wishes cohere rather than interfere; extrapolated as we
 wish that extrapolated, interpreted as we wish that interpreted"[^cev].
 
 The "convergence" in "converges rather than diverges" is by analogy to an
-infinite series: it means "where the CEV extrapolation terminates with a single
-result, instead of going off to infinity or in an infinite loop". "Where our
-wishes cohere rather than interfere" essentially means the set
-intersection[^si].
+infinite series: it means "where the CEV extrapolation is computationally
+tractable and terminating, instead of going off to infinity or getting stuck in
+an infinite loop". "Where our wishes cohere rather than interfere" is something
+like a weighted set intersection[^si].
 
-There's the obvious problems: what if the CEV of humanity is the empty set? What
+There are obvious problems: what if the CEV of humanity is the empty set? What
 is the correct initial extrapolation base?  "All humans" means "all humans alive
-today", which points to the problem of value lockin. What about the dead, future
-people, animals, etc? But this is all well-trod.
+today", which points to the problem of [value lock-in][lock]. What about the
+dead, future people, animals, etc? But this is all well-trod.
 
 A more interesting problem is: what if the CEV of humanity turns out to be
 something morally repugnant to present-day humanity? Should the future have
@@ -250,5 +250,6 @@ commit more than 80 crimes.
 [cliche]: https://en.wikipedia.org/wiki/Thought-terminating_clich%C3%A9
 [hf]: https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face
 [impossible]: https://www.persuasion.community/p/ai-alignment-is-impossible)
+[lock]: https://forum.effectivealtruism.org/topics/value-lock-in
 [ruin]: https://michaelnotebook.com/xrisk/
 [si]: https://intelligence.org/files/CEV.pdf
