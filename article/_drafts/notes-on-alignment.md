@@ -92,22 +92,40 @@ dead, future people, animals, etc? But this is all well-trod.
 A more interesting problem is: what if the CEV of humanity turns out to be
 something morally repugnant to present-day humanity? Should the future have
 moral authority over the present?  Imagine a time machine lands in the
-present. The time travelers are humans with an IQ of 300 who have spent the past
-100,000 years thinking and discoursing on ethics. They've concluded that
-negative utilitarianism is true, and the most ethical course of action is to
-destroy all life in the universe. What then?
+present. The time travelers are humans with an IQ of 300 who have spent a
+million years thinking and discoursing on ethics. They've concluded that
+[negative utilitarianism][nu] is true, and the most ethical course of action is
+to destroy all life in the universe. What then?
 
-We would be justified in telling them to fuck off. Because your CEV
+We would, I think, be justified in telling them to fuck off. Your CEV
 extrapolation, the version of you that is smarter, wiser, more like the person
-you wish you were, and has thought about ethics 10,000 times longer than you
-etc. is not you. It's a different person.
+you wish you were, has thought about ethics 10,000 times longer, etc. is not
+you. They're a different person, with different values.
 
-There's also this pervasive assumption that there is a clear separation between
-what's inside humanity's CEV (what we want the AI to do for us) and what's
-outside (where we want the AI to leave us alone). But this is false. If the CEV
-of humanity is just "prevent anyone from building an out-of-control paperclip
-maximizer", that requires the AI to set up permanent, omniscient surveillance of
-the entire universe.
+And then there's the broader point that this whole notion of "extrapolation"
+makes little sense. It's as if you could distill some system of differential
+equations for "humanity's values", and run them forward until convergence, and
+examine the results. I expect this won't work, for two reasons:
+
+1. I doubt people we have "values". That is: we don't have, in our brains, a set
+   of "moral axioms" from which we deductively generate axioms, as in a proof
+   system[^retro]. Our actions are downstream, not of a small logical kernel of
+   axioms in some ethical logic, but of a million little influences from all
+   over the brain.
+2. Independently of how values are represented in the brain, the process of
+   value change is tied with the fine-grained details of our lives. The only way
+   to extrapolate value change is to actually simulate the whole thing: the
+   brain, body, society, the world, etc.
+
+Therefore value extrapolation doesn't make sense for individuals or for humanity
+as a whole.
+
+Finally, there's also this pervasive assumption that there is a clear separation
+between what's inside humanity's CEV (what we want the AI to do for us) and
+what's outside (where we want the AI to leave us alone). But this is false. If
+the CEV of humanity is just "prevent anyone from building an out-of-control
+paperclip maximizer", that requires the AI to set up permanent, omniscient
+surveillance of the entire universe.
 
 You have freedom and agency in every other area of life, but have to accept
 living under a permanent panopticon. And you can't leave, because if you leave
@@ -244,6 +262,16 @@ commit more than 80 crimes.
 [^si]:
     See p. 212 of [_Superintelligence_][si].
 
+# Footnotes
+
+[^retro]:
+    Whatever actions someone takes, you can conjecture some "value system" that
+    would produce them. But this is purely a retrospective notion, it's not
+    describing what actually happens in their brain. People often confuse the
+    two, e.g. I've heard people argue that AI alignment is possible because
+    "humans are aligned with their own values". Again: you can fit a "value
+    system" to any sequence of actions _in retrospect_.
+
 [bing]: https://en.wikipedia.org/wiki/Sydney_(Microsoft)
 [bluedot]: https://blog.bluedot.org/p/what-is-ai-alignment
 [cev]: https://intelligence.org/files/CEV.pdf
@@ -251,5 +279,6 @@ commit more than 80 crimes.
 [hf]: https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face
 [impossible]: https://www.persuasion.community/p/ai-alignment-is-impossible)
 [lock]: https://forum.effectivealtruism.org/topics/value-lock-in
+[nu]: https://en.wikipedia.org/wiki/Negative_utilitarianism
 [ruin]: https://michaelnotebook.com/xrisk/
 [si]: https://intelligence.org/files/CEV.pdf
