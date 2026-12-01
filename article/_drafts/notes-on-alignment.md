@@ -109,15 +109,15 @@ makes little sense. It's as if you could distill some system of differential
 equations for "humanity's values", and run them forward until convergence, and
 examine the results. I expect this won't work, for two reasons:
 
-1. I doubt people we have "values". That is: we don't have, in our brains, a set
-   of "moral axioms" from which we deductively generate axioms, as in a proof
-   system[^retro]. Our actions are downstream, not of a small logical kernel of
-   axioms in some ethical logic, but of a million little influences from all
-   over the brain.
-2. Independently of how values are represented in the brain, the process of
-   value change is tied with the fine-grained details of our lives. The only way
-   to extrapolate value change is to actually simulate the whole thing: the
-   brain, body, society, the world, etc.
+1. I doubt people have "values". That is: we don't have, in our brains, a set of
+   "moral axioms" from which we deductively generate actions, as in a proof
+   system[^retro]. Our actions are downstream, not of a small logical kernel in
+   some ethical logic, but of a million little influences from all over the
+   brain.
+2. Independently of how values are represented in the brain, [the process of
+   value change is tied with the fine-grained details of our lives][rudolf]. The
+   only way to extrapolate value change is to actually simulate the whole thing:
+   the brain, body, society, the world, etc.
 
 Therefore value extrapolation doesn't make sense for individuals or for humanity
 as a whole.
@@ -351,5 +351,6 @@ _any_ answer? ASI is a [conceptual black box][box].
 [lock]: https://forum.effectivealtruism.org/topics/value-lock-in
 [nu]: https://en.wikipedia.org/wiki/Negative_utilitarianism
 [pp]: https://en.wikipedia.org/wiki/Precautionary_principle
+[rudolf]: https://www.nosetgauge.com/i/214340206/morality-is-an-active-process
 [ruin]: https://michaelnotebook.com/xrisk/
 [si]: https://intelligence.org/files/CEV.pdf
