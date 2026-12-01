@@ -272,7 +272,7 @@ _something_?
 
 The main evidence against prosaic alignment is the cybersecurity incidents like
 the [HuggingFace attack][hf]. OpenAI has had [at least eighty][oai] such
-incidents, and Anthropic has had [at least three][ant][^ant]. Now, let me say
+incidents, and Anthropic has had [at least three][ant1][^ant]. Now, let me say
 one thing in defense of the AIs: if you cloned my mind a hundred trillion times
 and put it behind the API---I'm pretty sure I would commit more than eighty
 crimes. Having said that, I do think these incidents make it clear that prosaic
@@ -310,8 +310,8 @@ so it seems likely to be dangerous. Absent a deductive theory, all I can say is:
 there are some simple, intuitive reasons to expect RSI to be dangerous, so let's
 invoke the [precautionary principle][pp].
 
-The other argument is that alignment won't scale to ASI. And here, who can give
-_any_ answer? ASI is a [conceptual black box][box].
+The other argument is that prosaic alignment won't scale to ASI. And here, who
+can give _any_ answer? ASI is a [conceptual black box][box].
 
 # Footnotes
 
@@ -337,9 +337,10 @@ _any_ answer? ASI is a [conceptual black box][box].
     retrospect_.
 
 [^ant]:
-    But who knows? Claude led the investigation into Claude's cybercrime.
+    But who knows? Claude [investigated][ant2] Claude's cybercrime.
 
-[ant]: https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals
+[ant1]: https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals
+[ant2]: https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents
 [bing]: https://en.wikipedia.org/wiki/Sydney_(Microsoft)
 [bluedot]: https://blog.bluedot.org/p/what-is-ai-alignment
 [box]: /article/asi-as-a-black-box
