@@ -73,7 +73,7 @@ some meta-criterion, and so on.
 
 The most discussed example of indirect normativity is [coherent extrapolated
 volition][cev] (CEV). You build a superintelligent AI, and ask it to figure out
-what we would want
+what we would want:
 
 > if we knew more, thought faster, were more the people we wished we were, had
 > grown up farther together; where the extrapolation converges rather than
