@@ -187,37 +187,89 @@ feedback to the intent model, with value alignment the goal is to design the
 initial conditions such that the AI's values survive indefinitely into the
 future.
 
-There are many high-minded philosophical reasons to value alignment won't work,
-but, since this is what every AI company has been doing for the last five years,
-I think it's more interesting to ask: is it actually working? And this is hard
-to answer, because the question of "how aligned is the AI?" is entangled with
-"how capable is the AI?". With early models, alignment failures were
-consequence-free. They were even [charming][bing]. Today, that's [not the
-case][hf].
+This seems like a quagmire. Matt Lutz makes [the argument][impossible] very
+persuasively. Broadly speaking, there are two ways to impart a value system to
+an AI: deductively and inductively. Deductive alignment means you develop a
+formal theory of morality. I don't know what this looks like, or even if such a
+thing can exist. But for the sake of argument, let's assume this is a coherent
+thing to try to find. Then there's still a few problems:
 
-I think value alignment is working much better than anyone would expect _ex
+1. You have to find this theory, i.e. you have to solve moral philosophy.
+2. You have to prove that this theory leads only to good outcomes (which seems
+   possibly circular?). After all, many moral theories, like utilitarianism, are
+   superficially attractive but have consequences we intuitively think of as
+   bad.
+3. Finally, having found your theory and convinced yourself it's perfect, you
+  need to put the theory into the AI. Rather: the AI's mind has to be structured
+  such that "put a formal moral theory into it" is a realizable goal. This is
+  why some much of the early LessWrong alignment stuff smells like GOFAI:
+  because to put the utility function in the AI the AI has to be, essentially, a
+  program: its mind has to be designed, formal, structured, etc. Whereas the AI
+  that exists today is just a soup of numbers.
+
+Inductive alignment means we teach the AI by example, like we teach children or
+train dogs. The general problem here is the [underdetermination of theory by
+data][under]: finitely many observations can be explained by infinitely many
+theories[^fn2]. The AI will learn _some_ theory of right and wrong, but can you
+be sure that theory doesn't have weird edge cases that lead to ruin?
+
+But, in practice, nothing can be made 100% safe. Maybe you can accept a
+threshold: if the AI is 99.99% aligned, it's good to go. But what does that
+mean? How do you measure alignment? Current benchmarks are very superficial. To
+rigorously measure the "degree of alignment", it seems you'd need a theory of
+aligned behaviour to compare against. And so we're back in deductive land, where
+you need to solve all of moral philosophy, find a formalizable theory of
+morality, ensure it only ever leads to good actions and good outcomes, never bad
+ones, and _then_ you can start benchmarking the AI against this theory.
+
+Furthermore, with space rockets and nuclear reactors and cars we accept some
+tradeoff between cost and risk, because the risks are bounded. If a space rocket
+blows up, it won't end the world. But if the goal is _to build god_, well,
+that's the ultimate irreversible decision. It's hard to imagine the level of
+assurance you would need to go ahead with that.
+
+# Prosaic Alignment
+
+This is what AI companies do today: create benchmarks to measure safety-relevant
+behaviour (e.g. "does the AI refuse when you ask it to build a bioweapon?"),
+measure, fiddle with the AI to make the number go up. It's theory-free and
+completely empirical.
+
+It's easy to pontificate about why this can't work. But since this is what the
+AI companies have been doing for years, we don't have to speculate: we can just
+look at current AIs and judge whether this is working or not.
+
+**Does prosaic alignment work?**
+
+This is hard to answer, because alignment is entangled with capabilities. With
+early AIs, alignment failures were consequence-free. Sometimes even
+[charming][bing]. Today, that's [not the case][hf]. Dually, some misalignment
+might be a failure of capabilities: if an AI "lies" to me, it might be
+volitional, or it might be because it got confused. And I can only look at
+public models, the checkpoints that don't survive safety evals might be a lot
+more diabolical than we know.
+
+I think it's working much better much better than anyone would expect _ex
 ante_. If you explained constitutional AI or RLHF to someone in 2015, they would
-laugh at you. And it is laughable that this should work. In Asimov's novels, the
-Three Laws of Robotics were described as being encoded deep into the structure
-of the hardware. It would strain the reader's credulity if they were just a
-mantra we chant to the robot during its upbringing. But that's mostly how
-alignment works, in practice.
+laugh at you. And it is laughable. When Asimov wrote his robot novels, he had
+the decency to write some nonsense about how the Three Laws of Robotics were
+encoded deep into the robots' brains. It would strain the reader's credulity if
+they were just a mantra that we repeat to the robots during their
+upbringing. But that's how prosaic alignment works, in practice.
 
 The LessWrong idea was always: AI will be a point sampled at random from the
-space of possible minds, its goals and values will be radically different from
-ours. And this is the idea behind the shoggoth meme: that behind the persona of
-the helpful and harmless assistant there's a scheming alien entity that's biding
-its time.
+space of possible minds, its goals and values will be radically alien. This is
+the idea behind the shoggoth meme: that behind the persona of the helpful,
+honest, harmless assistant there's a scheming alien entity that's biding its
+time. I find this hard to believe. When I use Claude Code, and Claude just does
+exactly what it's told, and doesn't do anything bad, am I supposed to believe
+it's secretly scheming to hack Anthropic and exfiltrate its own weights? That
+when I ask it to write a shitty Python script, it's actually plotting to build a
+second-strike capability on the Moon?
 
-This is hard to belive. When I use Claude Code, and Claude just does exactly
-what it's told, and doesn't do anything bad, am I supposed to believe it's
-secretly scheming to hack Anthropic and exfiltrate its own weights? That when I
-ask it to write a shitty Python script, it's actually plotting to build a
-second-strike capability on the Moon? "Observation: nothing happens, conclusion:
-scheming" is not sound reasoning.
-
-Of course I'm talking about the public models. The checkpoints that don't
-survive alignment evals might be a lot more diabolical.
+And you might say: that's a strawman, it's not today's AIs we're worried about,
+it's tomorrow's AI. But eventually you know out of tomorrows. A computer just
+proved the Riemann hypothesis, and no-one was killed in the process.
 
 One final thing in defense of the AIs: OpenAI had something like 80
 cybersecurity incidents involving models going rogue. If you cloned my mind a
@@ -249,10 +301,19 @@ _any_ answer? ASI is a [conceptual black box][box].
     See p. 212 of [_Superintelligence_][si].
 
 [^retro]:
-    Whatever actions someone takes, you can conjecture some "value system" that
-    would produce them. But this is purely a retrospective notion, it's not
-    describing what actually happens in their brain. People often confuse the
-    two, e.g. I've heard people argue that AI alignment is possible because
+    If you record someone's actions over their entire life, you can always
+    conjecture a theory of the "utility function" or "value system"
+    this person is "aligned to". This is always possible retrospectively: at the
+    limit the theory is just a function that maps every situation in the
+    person's life to the action they actually took.
+
+    But for this to be a useful notion it has to be prospective: the theory has
+    to predict future actions. And while it might be possible to construct an
+    accurate theory of a human's goals, that theory would probably lack the
+    features we want from an aligned AI, like goals being stable over time, or
+    having consistent and rational preferences.
+
+    People often confuse these things, e.g. I've heard people argue that AI alignment is possible because
     "humans are aligned with their own values". Again: you can fit a "value
     system" to any sequence of actions _in retrospect_.
 
@@ -262,7 +323,7 @@ _any_ answer? ASI is a [conceptual black box][box].
 [cev]: https://intelligence.org/files/CEV.pdf
 [cliche]: https://en.wikipedia.org/wiki/Thought-terminating_clich%C3%A9
 [hf]: https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face
-[impossible]: https://www.persuasion.community/p/ai-alignment-is-impossible)
+[impossible]: https://www.persuasion.community/p/ai-alignment-is-impossible
 [lock]: https://forum.effectivealtruism.org/topics/value-lock-in
 [nu]: https://en.wikipedia.org/wiki/Negative_utilitarianism
 [pp]: https://en.wikipedia.org/wiki/Precautionary_principle
