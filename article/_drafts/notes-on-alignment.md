@@ -200,12 +200,12 @@ thing to try to find. Then there's still a few problems:
    superficially attractive but have consequences we intuitively think of as
    bad.
 3. Finally, having found your theory and convinced yourself it's perfect, you
-  need to put the theory into the AI. Rather: the AI's mind has to be structured
-  such that "put a formal moral theory into it" is a realizable goal. This is
-  why some much of the early LessWrong alignment stuff smells like GOFAI:
-  because to put the utility function in the AI the AI has to be, essentially, a
-  program: its mind has to be designed, formal, structured, etc. Whereas the AI
-  that exists today is just a soup of numbers.
+   need to put the theory into the AI. Rather: the AI's mind has to be
+   structured such that "put a formal moral theory into it" is a realizable
+   goal. This is why some much of the early LessWrong alignment stuff smells
+   like GOFAI: because to put the utility function in the AI the AI has to be,
+   essentially, a program: its mind has to be designed, formal, structured,
+   etc. Whereas the AI that exists today is just a soup of numbers.
 
 Inductive alignment means we teach the AI by example, like we teach children or
 train dogs. The general problem here is the [underdetermination of theory by
