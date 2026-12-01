@@ -20,10 +20,10 @@ This post is an effort to understand AI alignment better.
 # The Rhetorical Definition
 
 A lot of people I talk to seem to view alignment as: "the property that, if a
-superintelligent AI has it, leads to utopia", a completely opaque premise that
-cleanly partitions the future into good and bad, and is defined entirely by its
-outcomes. Rhetorically, this is very useful, since any criticism of the post-AI
-utopia can be refuted:
+superintelligent AI has it, leads to utopia", i.e. it's a completely opaque
+premise that cleanly partitions the future into good and bad, and is defined
+entirely by its outcomes. Rhetorically, this is very useful, since any criticism
+of the post-AI utopia can be refuted:
 
 - "[Bad thing] would be a failure of alignment. Since the AI is aligned, it
   won't happen."
@@ -48,8 +48,8 @@ you can only call the AI aligned once it's done rearranging the universe.
 But, more generally, the problem is you are assuming this property exists, that
 "alignment" is a property that a "superintelligent AI" can have. From this
 imagined property you derive positive and negative utilitarian infinities (the
-utopia, the paperclip maximizer wasting the cosmic endowment) that drive you
-insane.
+utopia, the paperclip maximizer [wasting the cosmic endowment][ce]) that drive
+you insane.
 
 # Indirect Normativity
 
@@ -343,6 +343,7 @@ _any_ answer? ASI is a [conceptual black box][box].
 [bing]: https://en.wikipedia.org/wiki/Sydney_(Microsoft)
 [bluedot]: https://blog.bluedot.org/p/what-is-ai-alignment
 [box]: /article/asi-as-a-black-box
+[ce]: https://nickbostrom.com/papers/astronomical-waste/
 [cev]: https://intelligence.org/files/CEV.pdf
 [cliche]: https://en.wikipedia.org/wiki/Thought-terminating_clich%C3%A9
 [hf]: https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face
