@@ -127,19 +127,17 @@ between what's inside humanity's CEV (what we want the AI to do for us) and
 what's outside (where we want the AI to leave us alone). But this is false. If
 the CEV of humanity is just "prevent anyone from building an out-of-control
 paperclip maximizer", that requires the AI to set up permanent, omniscient
-surveillance of the entire universe.
-
-You have freedom and agency in every other area of life, but have to accept
-living under a permanent panopticon. And you can't leave, because if you leave
-the scope of the panopticon, you might build an out-of-control paperclip
-maximizer. Personally, I don't want to build god, even if god is a minimalist
-"night watchman" god.
+surveillance of the entire universe. In this "night watchman AI" world, you will
+have freedom and agency in every other area of life, but have to accept living
+under a permanent panopticon. And you can't leave, because if you leave the
+scope of the panopticon, you might build an out-of-control paperclip
+maximizer.
 
 # Intent Alignment
 
 Intent alignment means the AI obeys the intent of its operator. This seems like
-the most plausible approach to solving alignment, in that it doesn't involve too
-many interminable philosophical quagmires. It's just:
+the least implausible approach to alignment, in that it doesn't involve too many
+interminable philosophical quagmires. It's just:
 
 1. **Learn a model of the operator's intent.** This is precise what deep
    learning is good at. You need to keep the operator in the loop providing
@@ -149,21 +147,20 @@ many interminable philosophical quagmires. It's just:
 Of course the obvious problem is: what if the operator is evil? If AI is
 centralized, this looks like the company that builds an intent-aligned
 superintelligence taking over the world. If AI is decentralized, this looks like
-a world where most everyone can make WMDs at home (c.f., Michael Nielsen's
+a world where most everyone can make WMDs at home (c.f. Michael Nielsen's
 concept of "[recipes for ruin][ruin]").
 
 How might we survive the decentralized case? The standard answer is
 "governance", which is very vague. A more flippant answer is: "the only thing
-that stops a bad guy with a superintelligent AI is a good guy with a
-superintelligent AI". And while I am sympathetic---I am philosophically very pro
-gun---I don't think this works.
+that stops a bad guy with an ASI is a good guy with an ASI". And while I am
+sympathetic---I am philosophically very pro gun---this sounds too deadly to be
+practical.
 
 Let me make an analogy. If one state tried to take over the world militarily,
 they would be outnumbered and outgunned by the rest of the world combined. But
 such a conflict could cause tremendous damage to the natural world, even without
 getting into WMDs. A single shell can blow up an ant colony, a military campaign
-using chemical or nuclear defoliation could destroy entire ecosystems and animal
-species.
+using chemical defoliation can destroy entire an entire ecosystem.
 
 Now imagine we're the ants, and the humans are the ASIs. A "bad guy with an ASI"
 might not be able to overpower all the other ASIs, but in the attempt they might
@@ -192,7 +189,7 @@ persuasively. Broadly speaking, there are two ways to impart a value system to
 an AI: deductively and inductively. Deductive alignment means you develop a
 formal theory of morality. I don't know what this looks like, or even if such a
 thing can exist. But for the sake of argument, let's assume this is a coherent
-thing to try to find. Then there's still a few problems:
+thing to try to find. You still have problems:
 
 1. You have to find this theory, i.e. you have to solve moral philosophy.
 2. You have to prove that this theory leads only to good outcomes (which seems
@@ -201,11 +198,12 @@ thing to try to find. Then there's still a few problems:
    bad.
 3. Finally, having found your theory and convinced yourself it's perfect, you
    need to put the theory into the AI. Rather: the AI's mind has to be
-   structured such that "put a formal moral theory into it" is a realizable
-   goal. This is why some much of the early LessWrong alignment stuff smells
-   like GOFAI: because to put the utility function in the AI the AI has to be,
-   essentially, a program: its mind has to be designed, formal, structured,
-   etc. Whereas the AI that exists today is just a soup of numbers.
+   structured such that "put a formal theory of morality into it" is a
+   realizable goal. This is why some much of the early speculation about AI
+   alignment is shot through with [GOFAI][gofai] assumptions: to put a utility
+   function in the AI the AI has to be, essentially, a program, its mind has to
+   be designed, formal, structured, etc. Whereas the AI that exists today is
+   just a soup of numbers.
 
 Inductive alignment means we teach the AI by example, like we teach children or
 train dogs. The general problem here is the [underdetermination of theory by
@@ -346,6 +344,7 @@ _any_ answer? ASI is a [conceptual black box][box].
 [ce]: https://nickbostrom.com/papers/astronomical-waste/
 [cev]: https://intelligence.org/files/CEV.pdf
 [cliche]: https://en.wikipedia.org/wiki/Thought-terminating_clich%C3%A9
+[gofai]: https://en.wikipedia.org/wiki/GOFAI
 [hf]: https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face
 [impossible]: https://www.persuasion.community/p/ai-alignment-is-impossible
 [lock]: https://forum.effectivealtruism.org/topics/value-lock-in
