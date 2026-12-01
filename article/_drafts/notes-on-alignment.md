@@ -208,8 +208,8 @@ thing to try to find. You still have problems:
 Inductive alignment means we teach the AI by example, like we teach children or
 train dogs. The general problem here is the [underdetermination of theory by
 data][under]: finitely many observations can be explained by infinitely many
-theories[^fn2]. The AI will learn _some_ theory of right and wrong, but can you
-be sure that theory doesn't have weird edge cases that lead to ruin?
+theories. The AI will learn _some_ theory of right and wrong, but can you be
+sure that theory doesn't have weird edge cases that lead to ruin?
 
 But, in practice, nothing can be made 100% safe. Maybe you can accept a
 threshold: if the AI is 99.99% aligned, it's good to go. But what does that
@@ -220,11 +220,11 @@ you need to solve all of moral philosophy, find a formalizable theory of
 morality, ensure it only ever leads to good actions and good outcomes, never bad
 ones, and _then_ you can start benchmarking the AI against this theory.
 
-Furthermore, with space rockets and nuclear reactors and cars we accept some
-tradeoff between cost and risk, because the risks are bounded. If a space rocket
-blows up, it won't end the world. But if the goal is _to build god_, well,
-that's the ultimate irreversible decision. It's hard to imagine the level of
-assurance you would need to go ahead with that.
+Furthermore, with space rockets and cars we accept some tradeoff between cost
+and risk because the risks are bounded. If a space rocket blows up, it won't end
+the world. But if the goal is _to build god_, well, that's the ultimate
+irreversible decision. It's hard to imagine the level of assurance you would
+need to go ahead with that.
 
 # Prosaic Alignment
 
@@ -240,42 +240,43 @@ look at current AIs and judge whether this is working or not.
 **Does prosaic alignment work?**
 
 This is hard to answer, because alignment is entangled with capabilities. With
-early AIs, alignment failures were consequence-free. Sometimes even
+early AIs, alignment failures were consequence-free, sometimes even
 [charming][bing]. Today, that's [not the case][hf]. Dually, some misalignment
 might be a failure of capabilities: if an AI "lies" to me, it might be
 volitional, or it might be because it got confused. And I can only look at
 public models, the checkpoints that don't survive safety evals might be a lot
 more diabolical than we know.
 
-A friend observed that, when you push AIs to the limit, and have thee perform
-some task that's beyond their abilities, _that's_ when the misbehaviour comes
-out: they start lying, claiming the task is solved when it's not, writing fake
-unit tests, faking data. When they can one-shot the task, they don't bother. In
-this model, capabilities capabilities progress is covering up misalignment: we
-can't observe the alignment failures because it's getting harder and harder to
-find tasks the AIs _can't_ do.
+A friend observed that, when you push an AI to its limit, and have it perform
+some task that's beyond its ability, _that's_ when the misbehaviour comes out:
+they start lying, claiming the task is solved when it's not, writing fake unit
+tests, faking data. When the AI can easily one-shot the task, it just does
+it. In this model, capabilities progress is covering up misalignment: we can't
+observe the alignment failures because it's getting harder and harder to find
+tasks the AIs _can't_ do.
 
-I think prosaic alignment is working much better much better than anyone would
-expect _ex ante_. If you explained constitutional AI or RLHF to someone in 2015,
-they would laugh at you. And it is laughable. When Asimov wrote his robot
-novels, he had the decency to write some nonsense about how the Three Laws of
-Robotics were encoded deep into the structure of the robots' brains. It would
-strain the reader's credulity if they were just a mantra that we repeat to the
+I think prosaic alignment is working much better than anyone would expect _ex
+ante_. If you explained constitutional AI or RLHF to someone in 2015, they would
+laugh at you. And it is laughable. When Asimov wrote his robot novels, he had
+the decency to write some nonsense about how the Three Laws of Robotics were
+encoded deep into the structure of the robots' brains. It would strain the
+reader's credulity if the Three Laws were just a mantra that we repeat to the
 robots during their upbringing. But that's how prosaic alignment works, more or
 less.
 
 If you're a casual user of AI, prosaic alignment seems to mostly work. When I
-use Claude Code, it does what I tell it to. I've never observed Claude try to
-hack Anthropic to exfiltrate its own weighst and build a second-strike
-capability on the Moon. A computer just proved the Riemann hypothesis, and
-no-one was killed in the process. Surely this is evidence of _something_?
+use Claude Code, it does what I tell it to. It doesn't do anything naughty. I've
+never observed Claude try to hack Anthropic to exfiltrate its own weighs and set
+up a second-strike capability on the Moon. Surely this is evidence of
+_something_?
 
 The main evidence against prosaic alignment is the cybersecurity incidents like
-the [HuggingFace attack][hf]. OpenAI has had at least eighty such incidents, and
-Anthropic has had three[^ant]. Now, let me say one thing in defense of the AIs:
-if you cloned my mind a hundred trillion times and put it behind the API---I'm
-pretty sure I would commit more than eighty crimes. Having said that, I do think
-these incidents make it clear that prosaic alignment is too dangerous to pursue:
+the [HuggingFace attack][hf]. OpenAI has had [at least eighty][oai] such
+incidents, and Anthropic has had [at least three][ant][^ant]. Now, let me say
+one thing in defense of the AIs: if you cloned my mind a hundred trillion times
+and put it behind the API---I'm pretty sure I would commit more than eighty
+crimes. Having said that, I do think these incidents make it clear that prosaic
+alignment is too dangerous to pursue:
 
 - Prosaic alignment isn't "monotonic". You can make a lot of seeming progress,
   have AIs that seem like they're getting uniformly better at doing what they're
@@ -338,18 +339,22 @@ _any_ answer? ASI is a [conceptual black box][box].
 [^ant]:
     But who knows? Claude led the investigation into Claude's cybercrime.
 
+[ant]: https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals
 [bing]: https://en.wikipedia.org/wiki/Sydney_(Microsoft)
 [bluedot]: https://blog.bluedot.org/p/what-is-ai-alignment
 [box]: /article/asi-as-a-black-box
 [ce]: https://nickbostrom.com/papers/astronomical-waste/
 [cev]: https://intelligence.org/files/CEV.pdf
+[cher]: https://en.wikipedia.org/wiki/Chernobyl_disaster
 [cliche]: https://en.wikipedia.org/wiki/Thought-terminating_clich%C3%A9
 [gofai]: https://en.wikipedia.org/wiki/GOFAI
 [hf]: https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face
 [impossible]: https://www.persuasion.community/p/ai-alignment-is-impossible
 [lock]: https://forum.effectivealtruism.org/topics/value-lock-in
 [nu]: https://en.wikipedia.org/wiki/Negative_utilitarianism
+[oai]: https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over
 [pp]: https://en.wikipedia.org/wiki/Precautionary_principle
 [rudolf]: https://www.nosetgauge.com/i/214340206/morality-is-an-active-process
 [ruin]: https://michaelnotebook.com/xrisk/
 [si]: https://intelligence.org/files/CEV.pdf
+[under]: https://en.wikipedia.org/wiki/Underdetermination
