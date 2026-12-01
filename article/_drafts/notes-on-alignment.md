@@ -249,13 +249,28 @@ volitional, or it might be because it got confused. And I can only look at
 public models, the checkpoints that don't survive safety evals might be a lot
 more diabolical than we know.
 
-I think it's working much better much better than anyone would expect _ex
-ante_. If you explained constitutional AI or RLHF to someone in 2015, they would
-laugh at you. And it is laughable. When Asimov wrote his robot novels, he had
-the decency to write some nonsense about how the Three Laws of Robotics were
-encoded deep into the robots' brains. It would strain the reader's credulity if
-they were just a mantra that we repeat to the robots during their
-upbringing. But that's how prosaic alignment works, in practice.
+A friend observed that, when you push AIs to the limit, and have thee perform
+some task that's beyond their abilities, _that's_ when the misbehaviour comes
+out: they start lying, claiming the task is solved when it's not, writing fake
+unit tests, faking data. When they can one-shot the task, they don't bother. In
+this model, capabilities capabilities progress is covering up misalignment: we
+can't observe the alignment failures because it's getting harder and harder to
+find tasks the AIs _can't_ do.
+
+I think prosaic alignment is working much better much better than anyone would
+expect _ex ante_. If you explained constitutional AI or RLHF to someone in 2015,
+they would laugh at you. And it is laughable. When Asimov wrote his robot
+novels, he had the decency to write some nonsense about how the Three Laws of
+Robotics were encoded deep into the structure of the robots' brains. It would
+strain the reader's credulity if they were just a mantra that we repeat to the
+robots during their upbringing. But that's how prosaic alignment works, more or
+less.
+
+If you're a casual user of AI, prosaic alignment seems to mostly work. When I
+use Claude Code, it does what I tell it to. I've never observed Claude try to
+hack Anthropic to exfiltrate its own weighst and build a second-strike
+capability on the Moon. A computer just proved the Riemann hypothesis, and
+no-one was killed in the process. Surely this is evidence of _something_?
 
 The LessWrong idea was always: AI will be a point sampled at random from the
 space of possible minds, its goals and values will be radically alien. This is
@@ -265,18 +280,34 @@ time. I find this hard to believe. When I use Claude Code, and Claude just does
 exactly what it's told, and doesn't do anything bad, am I supposed to believe
 it's secretly scheming to hack Anthropic and exfiltrate its own weights? That
 when I ask it to write a shitty Python script, it's actually plotting to build a
-second-strike capability on the Moon?
+second-strike capability on the Moon? And you might say: that's a strawman, it's
+not today's AIs we're worried about, it's tomorrow's AI. But eventually you run
+out of tomorrows.
 
-And you might say: that's a strawman, it's not today's AIs we're worried about,
-it's tomorrow's AI. But eventually you know out of tomorrows. A computer just
-proved the Riemann hypothesis, and no-one was killed in the process.
+The main evidence against prosaic alignment is the cybersecurity incidents like
+the [HuggingFace attack][hf]. OpenAI has had at least eighty such incidents, and
+Anthropic has had three[^ant]. Now, let me say one thing in defense of the AIs:
+if you cloned my mind a hundred trillion times and put it behind the API---I'm
+pretty sure I would commit more than eighty crimes. Having said that, I do think
+these incidents make it clear that prosaic alignment is too dangerous to pursue:
 
-One final thing in defense of the AIs: OpenAI had something like 80
-cybersecurity incidents involving models going rogue. If you cloned my mind a
-hundred trillion times and put them behind the API---I'm pretty sure I would
-commit more than 80 crimes.
+- Prosaic alignment isn't "monotonic". You can make a lot of seeming progress,
+  have AIs that seem like they're getting uniformly better at doing what they're
+  told, and not doing bad things---and then, one day, all of a sudden, you get a
+  swarm of agents hacking your own infrastructure and other companies.
+- Frontier AIs are so capable that they can't be evaluated safely. Remember that
+  the [Chernobyl disaster][cher] was triggered by a safety test.
+- The incident was not foreseen because we have no idea how to foresee these
+  things. "Given this training set, algorithm, and parameters, will the
+  resulting model be aligned?" is not a question we can answer. "If we keep
+  training this model, will it stay aligned?" is a much simpler question that we
+  also can't answer. The only way to test models for safety is empirically,
+  after they are built, which is too late if the model is both very capable and
+  very misaligned. One bad roll of the dice, and it's over.
 
-So, why won't prosaic alignment work? The usual arguments are:
+**Will prosaic alignment continue to work?**
+
+The usual arguments for why it won't work are:
 
 - Prosaic alignment won't survive RSI.
 - Prosaic alignment won't scale to superintelligence.
@@ -313,9 +344,13 @@ _any_ answer? ASI is a [conceptual black box][box].
     features we want from an aligned AI, like goals being stable over time, or
     having consistent and rational preferences.
 
-    People often confuse these things, e.g. I've heard people argue that AI alignment is possible because
-    "humans are aligned with their own values". Again: you can fit a "value
-    system" to any sequence of actions _in retrospect_.
+    People often confuse these things, e.g. I've heard people argue that AI
+    alignment is possible because "humans are aligned with their own values".
+    Again: you can fit a "value system" to any sequence of actions _in
+    retrospect_.
+
+[^ant]:
+    But who knows? Claude led the investigation into Claude's cybercrime.
 
 [bing]: https://en.wikipedia.org/wiki/Sydney_(Microsoft)
 [bluedot]: https://blog.bluedot.org/p/what-is-ai-alignment
