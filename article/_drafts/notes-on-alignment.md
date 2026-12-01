@@ -272,18 +272,6 @@ hack Anthropic to exfiltrate its own weighst and build a second-strike
 capability on the Moon. A computer just proved the Riemann hypothesis, and
 no-one was killed in the process. Surely this is evidence of _something_?
 
-The LessWrong idea was always: AI will be a point sampled at random from the
-space of possible minds, its goals and values will be radically alien. This is
-the idea behind the shoggoth meme: that behind the persona of the helpful,
-honest, harmless assistant there's a scheming alien entity that's biding its
-time. I find this hard to believe. When I use Claude Code, and Claude just does
-exactly what it's told, and doesn't do anything bad, am I supposed to believe
-it's secretly scheming to hack Anthropic and exfiltrate its own weights? That
-when I ask it to write a shitty Python script, it's actually plotting to build a
-second-strike capability on the Moon? And you might say: that's a strawman, it's
-not today's AIs we're worried about, it's tomorrow's AI. But eventually you run
-out of tomorrows.
-
 The main evidence against prosaic alignment is the cybersecurity incidents like
 the [HuggingFace attack][hf]. OpenAI has had at least eighty such incidents, and
 Anthropic has had three[^ant]. Now, let me say one thing in defense of the AIs:
