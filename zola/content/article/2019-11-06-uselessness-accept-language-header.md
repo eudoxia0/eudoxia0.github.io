@@ -1,7 +1,7 @@
----
-title: The Uselessness of the Accept-Language Header
-summary: Old man yells at cloud.
----
++++
+title = "The Uselessness of the Accept-Language Header"
+description = "Old man yells at cloud."
++++
 
 You have a website with content in multiple languages. How do you decide which
 language to serve a user with? Easy, the [`Accept-Language` header][header]
