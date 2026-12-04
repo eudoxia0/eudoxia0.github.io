@@ -1,12 +1,14 @@
----
-title: What is a Software Engineer?
-summary: Blake, Newton, Turing.
-card: what-is-a-software-engineer.jpg
-card_source: |
-    [_Newton_][link], William Blake, 1795.
++++
+title = "What is a Software Engineer?"
+description = "Blake, Newton, Turing."
 
-    [link]: https://en.wikipedia.org/wiki/Newton_(Blake)
----
+[extra]
+card = "what-is-a-software-engineer.jpg"
+card_source = """
+[_Newton_][link], William Blake, 1795.
+
+[link]: https://en.wikipedia.org/wiki/Newton_(Blake)"""
++++
 
 In Genesis God does not build with his hands but _speaks_ the world into
 existence: let there be light, let there be day and night, let there be stars,
