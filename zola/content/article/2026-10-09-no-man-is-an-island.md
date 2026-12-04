@@ -1,13 +1,15 @@
----
-title: No Man Is an Island
-summary: AI makes intellectual contribution superfluous.
-card: no-man-is-an-island.webp
-card_source: |
-    Detail from [_Automat_][a], [Edward Hopper][b], 1927.
++++
+title = "No Man Is an Island"
+description = "AI makes intellectual contribution superfluous."
 
-    [a]: https://en.wikipedia.org/wiki/Automat_(Hopper)
-    [b]: https://en.wikipedia.org/wiki/Edward_Hopper
----
+[extra]
+card = "no-man-is-an-island.webp"
+card_source = """
+Detail from [_Automat_][a], [Edward Hopper][b], 1927.
+
+[a]: https://en.wikipedia.org/wiki/Automat_(Hopper)
+[b]: https://en.wikipedia.org/wiki/Edward_Hopper"""
++++
 
 In this post, I argue that individual intellectual activity can only be
 sustained in an intellectual community of other humans. AI dissolves these
