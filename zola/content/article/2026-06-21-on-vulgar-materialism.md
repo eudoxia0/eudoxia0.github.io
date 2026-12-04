@@ -1,17 +1,19 @@
----
-title: On Vulgar Materialism
-summary: Or, sufficiently advanced cynicism is indistinguishable from naïveté.
-card: on-vulgar-materialism.webp
-card_source: |
-    _Piazza San Marco with the Basilica_, [Canaletto][c], 1730.
++++
+title = "On Vulgar Materialism"
+description = "Or, sufficiently advanced cynicism is indistinguishable from naïveté."
 
-    [c]: https://en.wikipedia.org/wiki/Canaletto
----
+[extra]
+card = "on-vulgar-materialism.webp"
+card_source = """
+_Piazza San Marco with the Basilica_, [Canaletto][c], 1730.
+
+[c]: https://en.wikipedia.org/wiki/Canaletto"""
++++
 
 > _The most stubborn facts are those of the spirit, not those of the physical
 > world._
 >
-> <p class="cite"> —  Jean Gottmann, [_Geography and International Relations_][geo] </p>
+> —  Jean Gottmann, [_Geography and International Relations_][geo]
 
 In 1914, before the First World War, there was this [belief][angell]: "a
 European war would be economically disastrous, the moneyed classes won't let it
