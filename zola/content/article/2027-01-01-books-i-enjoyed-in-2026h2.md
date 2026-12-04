@@ -1,7 +1,8 @@
----
-title: Books I Enjoyed In 2026H2
-summary: A list.
----
++++
+title = "Books I Enjoyed In 2026H2"
+description = "A list."
+draft = true
++++
 
 For the first half of the year: [_Books I Enjoyed In 2026H1_][h1].
 
