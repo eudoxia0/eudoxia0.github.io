@@ -1,10 +1,11 @@
----
-title: Spaced Repetition is Checkpointing for Learning
-summary: Effective autodidactism for the scatterbrained.
-card: spaced-repetition-checkpointing-learning.jpg
-card_source: |
-    "Thicket of papyrus, 1914, marble inlaid with gems, impressionism, from the British Museum", DALL-E, July 2022.
----
++++
+title = "Spaced Repetition is Checkpointing for Learning"
+description = "Effective autodidactism for the scatterbrained."
+
+[extra]
+card = "spaced-repetition-checkpointing-learning.jpg"
+card_source = "\"Thicket of papyrus, 1914, marble inlaid with gems, impressionism, from the British Museum\", DALL-E, July 2022."
++++
 
 tl;dr write flashcards when you read, drill them every day, and you get effective autodidactism without needing extreme executive functioning.
 
