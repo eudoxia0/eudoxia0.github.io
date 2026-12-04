@@ -1,6 +1,6 @@
 ---
 title: The LessWrong House Style
-summary: How to write like the ingroup.
+summary: "Epistemic status: ingroup."
 card: the-lesswrong-house-style.webp
 card_source: |
     [_Pythagoreans Celebrate the Sunrise_][0], [Fyodor Bronnikov][1], 1869.
