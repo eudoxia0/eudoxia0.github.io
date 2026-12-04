@@ -1,7 +1,7 @@
----
-title: Linear Types and Exceptions
-summary: On the incompatibility of linear types and traditional exception handling.
----
++++
+title = "Linear Types and Exceptions"
+description = "On the incompatibility of linear types and traditional exception handling."
++++
 
 As part of my work on [Austral][austral], I did a lot of thinking on how linear
 type systems interact with error handling strategies. This article serializes
