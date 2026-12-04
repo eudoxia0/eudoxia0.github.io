@@ -1,7 +1,7 @@
----
-title: The Twelve Islanders Problem
-summary: A brain teaser implemented in OCaml.
----
++++
+title = "The Twelve Islanders Problem"
+description = "A brain teaser implemented in OCaml."
++++
 
 # Statement
 
