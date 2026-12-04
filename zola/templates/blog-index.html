@@ -10,34 +10,32 @@
             </ul>
         </nav>
         <main>
-            <article>
-                <div class="post-list">
-                    <p>
-                        You can subscribe through <a href="https://buttondown.com/fernandoborretti">email</a> or <a href="/feed.xml">RSS</a>.
-                    </p>
-                    <h2>All Posts</h2>
-                    <ul class="posts">
-                        {% for post in section.pages %}
-                            <li>
-                                <a href="{{ post.path }}">{{ post.title }}</a>
-                                <div class="info">
-                                    <span class="date">
-                                        {{ post.date | date(format="%-d %B, %Y") }}
-                                    </span>
-                                    &middot;
-                                    <span class="summary">
-                                        {% if post.extra.summary_html is defined %}
-                                            {{ post.extra.description_html | safe }}
-                                        {% else %}
-                                            {{ post.description }}
-                                        {% endif %}
-                                    </span>
-                                </div>
-                            </li>
-                        {% endfor %}
-                    </ul>
-                </div>
-            </article>
+            <div class="post-list">
+                <p>
+                    You can subscribe through <a href="https://buttondown.com/fernandoborretti">email</a> or <a href="/feed.xml">RSS</a>.
+                </p>
+                <h2>All Posts</h2>
+                <ul class="posts">
+                    {% for post in section.pages %}
+                        <li>
+                            <a href="{{ post.path }}">{{ post.title }}</a>
+                            <div class="info">
+                                <span class="date">
+                                    {{ post.date | date(format="%-d %B, %Y") }}
+                                </span>
+                                &middot;
+                                <span class="summary">
+                                    {% if post.extra.summary_html is defined %}
+                                        {{ post.extra.description_html | safe }}
+                                    {% else %}
+                                        {{ post.description }}
+                                    {% endif %}
+                                </span>
+                            </div>
+                        </li>
+                    {% endfor %}
+                </ul>
+            </div>
         </main>
         <footer>
             <div class="footer-content">
