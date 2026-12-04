@@ -1,13 +1,15 @@
----
-title: The Education of a Doomer
-summary: How and why I went from AI optimist to AI doomer.
-card: the-education-of-a-doomer.webp
-card_source: |
-    Detail from [_The Isle of the Dead_][a], [Arnold Böcklin][b], 1883.
++++
+title = "The Education of a Doomer"
+description = "How and why I went from AI optimist to AI doomer."
 
-    [a]: https://en.wikipedia.org/wiki/Isle_of_the_Dead_(painting)
-    [b]: https://en.wikipedia.org/wiki/Arnold_B%C3%B6cklin
----
+[extra]
+card = "the-education-of-a-doomer.webp"
+card_source = """
+Detail from [_The Isle of the Dead_][a], [Arnold Böcklin][b], 1883.
+
+[a]: https://en.wikipedia.org/wiki/Isle_of_the_Dead_(painting)
+[b]: https://en.wikipedia.org/wiki/Arnold_B%C3%B6cklin"""
++++
 
 If you follow me on Twitter, or read this blog, you have noticed that I went
 from being generally optimistic and excited about AI to being extremely
