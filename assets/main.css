@@ -1,11 +1,8 @@
----
----
-
 @charset "utf-8";
 
-//
-// Reset
-//
+/*
+ * Reset
+ */
 
 *,
 *::before,
@@ -42,9 +39,9 @@ a {
     text-decoration: none;
 }
 
-//
-// Fonts
-//
+/*
+ * Fonts
+ */
 
 @font-face {
     font-family: "TeX Gyre Termes";
@@ -74,9 +71,9 @@ a {
     font-style: italic;
 }
 
-//
-// Variables
-//
+/*
+ * Variables
+ */
 
 :root {
     --link-color: #b1002e;
@@ -92,18 +89,18 @@ a {
     --font-4: calc(var(--font-base) * pow(var(--font-scale), 4));
 }
 
-//
-// Root Styles
-//
+/*
+ * Root Styles
+ */
 
 html {
     max-width: 100%;
     max-height: 100%;
 }
 
-//
-// Typography
-//
+/*
+ * Typography
+ */
 
 body {
     font-family: "Times", "Times New Roman", "TeX Gyre Termes", serif;
@@ -112,9 +109,9 @@ body {
     line-height: var(--size-2);
 }
 
-//
-// Common Layout
-//
+/*
+ * Common Layout
+ */
 
 .layout-common {
     min-height: 100vh;
@@ -129,11 +126,13 @@ body {
     }
 
     > nav.top-nav {
-        // We can't know the height of this element ahead of time (because in
-        // small screens, the title might spill over multiple lines). Therefore
-        // we can't use `box-sizing: border-box;`. Therefore, if we add a
-        // border, all subsequent elements will be vertically misaligned by
-        // 1px. So we simulate a border using an inset box shadow.
+        /*
+         * We can't know the height of this element ahead of time (because in
+         * small screens, the title might spill over multiple lines). Therefore
+         * we can't use `box-sizing: border-box;`. Therefore, if we add a
+         * border, all subsequent elements will be vertically misaligned by
+         * 1px. So we simulate a border using an inset box shadow.
+         */
         box-shadow: 0 -1px 0 #000 inset;
     }
 
@@ -206,9 +205,9 @@ body {
     }
 }
 
-//
-// Home Page Layout
-//
+/*
+ * Home Page Layout
+ */
 
 .home-page {
     padding: var(--size-4);
@@ -220,9 +219,9 @@ body {
     }
 }
 
-//
-// Media List Component
-//
+/*
+ * Media List Component
+ */
 
 nav.media-nav {
     --medialist-initial: 96px;
@@ -301,9 +300,9 @@ nav.media-nav {
     }
 }
 
-//
-// Post List Component
-//
+/*
+ * Post List Component
+ */
 
 .post-list {
     padding: var(--size-2);
@@ -356,9 +355,9 @@ nav.media-nav {
     }
 }
 
-//
-// Article Text Style
-//
+/*
+ * Article Text Style
+ */
 
 .layout-article,
 .layout-fiction {
@@ -635,12 +634,12 @@ article {
     }
 }
 
-//
-// Syntax Highlighting
-//
+/*
+ * Syntax Highlighting
+ */
 
-// Essentially this https://github.com/richleland/pygments-css/blob/master/trac.css
-// but different
+/* Essentially this https://github.com/richleland/pygments-css/blob/master/trac.css
+ * but different */
 
 .highlight .c {
     color: #999988;
@@ -850,9 +849,9 @@ article {
     color: #009999;
 } /* Literal.Number.Integer.Long */
 
-//
-// EOG581
-//
+/*
+ * EOG581
+ */
 
 .chapter-start {
     margin: var(--size-2) 0;
@@ -894,9 +893,9 @@ nav.chapter-nav {
     text-align: center;
 }
 
-//
-// Portfolio
-//
+/*
+ * Portfolio
+ */
 
 .two-columns {
     display: flex;
@@ -909,9 +908,9 @@ nav.chapter-nav {
     }
 }
 
-//
-// Gallery component
-//
+/*
+ * Gallery component
+ */
 
 .prompt p {
     text-align: center;
@@ -939,7 +938,7 @@ nav.chapter-nav {
     }
 }
 
-// etc
+/* etc */
 
 .border-box {
     max-width: 90%;
@@ -952,8 +951,8 @@ nav.chapter-nav {
 }
 
 .katex {
-    font-size: 1.1em !important; // TODO: make this not important by controlling loading order
+    font-size: 1.1em !important; /* TODO: make this not important by controlling loading order */
 }
 
-// Uncomment the following to draw a grid on the page:
-//body { background-image: linear-gradient(#eee 1px, transparent 1px); background-size: 100% 12px; }
+/* Uncomment the following to draw a grid on the page: */
+/* body { background-image: linear-gradient(#eee 1px, transparent 1px); background-size: 100% 12px; } */

@@ -12,9 +12,6 @@ kramdown:
 
 highlighter: rouge
 
-sass:
-  style: compressed
-
 defaults:
   - scope:
       path: "article"
