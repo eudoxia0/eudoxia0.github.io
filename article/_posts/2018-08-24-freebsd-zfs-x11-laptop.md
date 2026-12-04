@@ -681,7 +681,7 @@ $ sudo pkg install neofetch
 
 Without further ado:
 
-![A screenshot of xterm showing the output of neofetch]({{ site.post_images }}/freebsd-zfs-x11-laptop/neofetch.png)
+![A screenshot of xterm showing the output of neofetch](/assets/content/freebsd-zfs-x11-laptop/neofetch.png)
 
 # Acknowledgements
 

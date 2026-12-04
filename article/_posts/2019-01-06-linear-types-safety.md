@@ -26,7 +26,7 @@ returns the result list of that query, and `close` closes a database connection.
 The correct usage pattern is: we open a database connection, make zero or more
 queries, then close it. Visually, we can represent it like this:
 
-![Database lifecycle diagram]({{ site.post_images }}/linear-types-safety/usage.png)
+![Database lifecycle diagram](/assets/content/linear-types-safety/usage.png)
 
 But SML's type system does not allow us to enforce this.
 

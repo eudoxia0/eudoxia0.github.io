@@ -29,7 +29,7 @@ down) a whole stack of objects, namely:
 
 Or,
 
-![LMDB lifecycle diagram]({{ site.post_images }}/lmdb/lifecycle.png)
+![LMDB lifecycle diagram](/assets/content/lmdb/lifecycle.png)
 
 When you have the database object, you can set, retrieve and delete key-value
 pairs. For more complex operations, you have to use cursors, which add another
