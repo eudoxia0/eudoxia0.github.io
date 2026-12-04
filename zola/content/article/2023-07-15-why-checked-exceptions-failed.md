@@ -1,10 +1,11 @@
----
-title: Why Checked Exceptions Failed
-summary: Programming language features are never orthogonal.
-card: why-checked-exceptions-failed.jpg
-card_source: |
-    Diagram of the Joint European Torus. From _Tokamaks_, John Wesson, 2004, Oxford University Press.
----
++++
+title = "Why Checked Exceptions Failed"
+description = "Programming language features are never orthogonal."
+
+[extra]
+card = "why-checked-exceptions-failed.jpg"
+card_source = "Diagram of the Joint European Torus. From _Tokamaks_, John Wesson, 2004, Oxford University Press."
++++
 
 Java has this feature called checked exceptions, which lets you [annotate][spec]
 a method with the set of exceptions it may throw, like so:
