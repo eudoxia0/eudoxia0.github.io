@@ -1,10 +1,11 @@
----
-title: How To Read More
-summary: How text can outcompete the screen.
-card: how-to-read-more.webp
-card_source: |
-    _The Farm_, Joan Miró.
----
++++
+title = "How To Read More"
+description = "How text can outcompete the screen."
+
+[extra]
+card = "how-to-read-more.webp"
+card_source = "_The Farm_, Joan Miró."
++++
 
 > The book can't compete with the screen. It couldn't compete beginning with the
 > movie screen, it couldn't compete with the television screen, and it can't
