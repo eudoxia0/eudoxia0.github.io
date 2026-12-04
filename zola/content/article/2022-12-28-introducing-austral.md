@@ -1,12 +1,14 @@
----
-title: 'Introducing Austral: A Systems Language with Linear Types and Capabilities'
-summary: Introducing a new programming language.
-card: introducing-austral.jpg
-card_source: |
-  [_Pianta di ampio magnifico Collegio_][link], Giovanni Battista Piranesi, c. 1750.
++++
+title = "Introducing Austral: A Systems Language with Linear Types and Capabilities"
+description = "Introducing a new programming language."
 
-  [link]: https://archive.org/details/piranesi-062c80a0-6d44-4178-a899-a2451c0cfd4b/mode/1up
----
+[extra]
+card = "introducing-austral.jpg"
+card_source = """
+[_Pianta di ampio magnifico Collegio_][link], Giovanni Battista Piranesi, c. 1750.
+
+[link]: https://archive.org/details/piranesi-062c80a0-6d44-4178-a899-a2451c0cfd4b/mode/1up"""
++++
 
 [**Austral**][austral] is a new systems programming language. You can think of
 it as Rust: The Good Parts or a modernized, stripped-down Ada. It features a
