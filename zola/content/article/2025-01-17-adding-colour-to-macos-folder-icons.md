@@ -1,7 +1,7 @@
----
-title: Adding Colour to macOS Folder Icons
-summary: A short experiment with Python, ImageMagick, and iconutil.
----
++++
+title = "Adding Colour to macOS Folder Icons"
+description = "A short experiment with Python, ImageMagick, and iconutil."
++++
 
 The other day I saw [this tweet][tw]:
 
