@@ -9,6 +9,8 @@ card_source: |
     [1]: https://en.wikipedia.org/wiki/Fyodor_Bronnikov
 ---
 
+How to write a [LessWrong][lw] post:
+
 - Never write a sentence when you can write a paragraph.  
 - Never write a paragraph when you can write an entire post.  
 - Invent at least one unnecessary neologism every 500 words.  
@@ -22,6 +24,7 @@ card_source: |
 - "By default".
 
 [jaynes]: https://www.goodreads.com/en/book/show/151848.Probability_Theory
+[lw]: https://www.lesswrong.com/
 [mopi]: https://en.wikipedia.org/wiki/The_Metamorphosis_of_Prime_Intellect
 [rti]: https://www.lesswrong.com/posts/x3fNwSe5aWZb5yXEG/reframing-superintelligence-comprehensive-ai-services-as
 [vnm]: https://en.wikipedia.org/wiki/Theory_of_Games_and_Economic_Behavior
