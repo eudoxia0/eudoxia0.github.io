@@ -1,22 +1,24 @@
----
-title: Possible Futures
-summary: A map of possible futures.
-math: yes
-card: possible-futures.webp
-card_source: |
-    Detail from [_The Burning of the Houses of Lords and Commons_][a], [J. M. W. Turner][b], 1834.
++++
+title = "Possible Futures"
+description = "A map of possible futures."
 
-    [a]: https://en.wikipedia.org/wiki/The_Burning_of_the_Houses_of_Lords_and_Commons
-    [b]: https://en.wikipedia.org/wiki/J._M._W._Turner
----
+[extra]
+math = true
+card = "possible-futures.webp"
+card_source = """
+Detail from [_The Burning of the Houses of Lords and Commons_][a], [J. M. W. Turner][b], 1834.
+
+[a]: https://en.wikipedia.org/wiki/The_Burning_of_the_Houses_of_Lords_and_Commons
+[b]: https://en.wikipedia.org/wiki/J._M._W._Turner"""
++++
 
 # Contents
 
 Click on the blue boxes to go to the corresponding section:
 
-{::nomarkdown}
-{% include possible-futures/toc.svg %}
-{:/}
+<div>
+{{ load_data(path="includes/possible-futures/toc.svg") | safe }}
+</div>
 
 <style>
 svg {
@@ -128,7 +130,7 @@ single mind that is individually sovereign over everyone else.
 What happens then? It depends on the content of the AI's value system, and the
 stability of that value system over time. The singleton might be a "[night
 watchman][night]", whose only goal is to prevent the creation of paperclip
-maximizers (i.e. prevent [Classic Doom](#doom)), or it might be deeply
+maximizers (i.e. prevent [Classic Doom](#classic-doom)), or it might be deeply
 interventionist. The singleton's values might be incompatible with human life:
 maybe its creators made it utilitarian and species-egalitarian, and it notices
 that an 80kg human generates less utility than 80kg of [_Dactylopius
