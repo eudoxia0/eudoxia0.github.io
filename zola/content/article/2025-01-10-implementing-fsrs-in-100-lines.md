@@ -1,8 +1,10 @@
----
-title: Implementing FSRS in 100 Lines
-summary: A tiny implementation of the most advanced spaced repetition algorithm.
-math: yes
----
++++
+title = "Implementing FSRS in 100 Lines"
+description = "A tiny implementation of the most advanced spaced repetition algorithm."
+
+[extra]
+math = true
++++
 
 A while back I wrote an implementation of [SM-2][sm2], the algorithm used by [Anki] to schedule flashcard reviews. While reading up on it I heard about [FSRS], a new algorithm that is slated to replace SM-2 as Anki's default scheduler. The pitch for FSRS is efficiency: 30% less review time for isoretention compared to SM-2. So I got curious.
 
