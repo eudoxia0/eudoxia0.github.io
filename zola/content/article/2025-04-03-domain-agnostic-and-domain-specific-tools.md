@@ -1,8 +1,10 @@
----
-title: Domain-Agnostic and Domain-Specific Tools
-summary: Software that can do everything does any one thing poorly.
-card: domain-agnostic-and-domain-specific-tools.webp
----
++++
+title = "Domain-Agnostic and Domain-Specific Tools"
+description = "Software that can do everything does any one thing poorly."
+
+[extra]
+card = "domain-agnostic-and-domain-specific-tools.webp"
++++
 
 This post is, in a sense, a continuation to [_Unbundling Tools for Thought_](/article/unbundling-tools-for-thought). It's an argument for why you shouldn't try to use a single tool to do everything, aimed at people who have been spent too much time shoveling prose into a "second brain" and have little to show for it.
 
