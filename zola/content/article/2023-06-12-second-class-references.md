@@ -1,12 +1,14 @@
----
-title: Second-Class References
-summary: On Graydon's Rust, Hylo, and mutable value semantics.
-card: second-class-references.jpg
-card_source: |
-    [_American Landscape_][link], Charles Sheeler, 1930.
++++
+title = "Second-Class References"
+description = "On Graydon's Rust, Hylo, and mutable value semantics."
 
-    [link]: https://www.moma.org/collection/works/79032
----
+[extra]
+card = "second-class-references.jpg"
+card_source = """
+[_American Landscape_][link], Charles Sheeler, 1930.
+
+[link]: https://www.moma.org/collection/works/79032"""
++++
 
 [Graydon Hoare][gh], the creator of Rust, wrote an article: [The Rust I Wanted
 Had No Future][future] ([HN][hn], [Lobsters][lb]). It's an interesting
