@@ -1,7 +1,7 @@
----
-title: Language Tooling Antipatterns
-summary: We will build a tower of Webpack wrappers to reach heaven.
----
++++
+title = "Language Tooling Antipatterns"
+description = "We will build a tower of Webpack wrappers to reach heaven."
++++
 
 Earlier today I tried to write a small project starter template for
 [OCaml][ocaml], since tooling is the weakest link to getting started with that
