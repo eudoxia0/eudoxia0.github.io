@@ -38,38 +38,38 @@
                     {{ page.content | safe }}
                 </article>
                 <div class="post-metadata">
-                <div class="post-metadata-content">
-                <table>
-                <tr>
-                <td class="key">Published</td>
-                <td class="value">{{ page.date | date(format="%-d %B, %Y") }}</td>
-                </tr>
-                <tr>
-                <td class="key">Previous</td>
-                <td class="value">
-                {% if page.higher %}
-                <a href="{{ page.higher.path }}">
-                {{ page.higher.title }}
-                </a>
-                {% else %}
-                <i>None</i>
-                {% endif %}
-                </td>
-                </tr>
-                <tr>
-                <td class="key">Next</td>
-                <td class="value">
-                {% if page.lower %}
-                <a href="{{ page.lower.path }}">
-                {{ page.lower.title }}
-                </a>
-                {% else %}
-                <i>None</i>
-                {% endif %}
-                </td>
-                </tr>
-                </table>
-                </div>
+                    <div class="post-metadata-content">
+                        <table>
+                            <tr>
+                                <td class="key">Published</td>
+                                <td class="value">{{ page.date | date(format="%-d %B, %Y") }}</td>
+                            </tr>
+                            <tr>
+                                <td class="key">Previous</td>
+                                <td class="value">
+                                    {% if page.higher %}
+                                        <a href="{{ page.higher.path }}">
+                                            {{ page.higher.title }}
+                                        </a>
+                                    {% else %}
+                                        <i>None</i>
+                                    {% endif %}
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="key">Next</td>
+                                <td class="value">
+                                    {% if page.lower %}
+                                        <a href="{{ page.lower.path }}">
+                                    {{ page.lower.title }}
+                                        </a>
+                                    {% else %}
+                                        <i>None</i>
+                                    {% endif %}
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
                 </div>
             </div>
         </main>
