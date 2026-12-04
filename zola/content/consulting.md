@@ -1,8 +1,6 @@
----
-title: Consulting
-layout: common
-permalink: /consulting/
----
++++
+title = "Consulting"
++++
 
 <article>
 
