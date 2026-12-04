@@ -1,11 +1,8 @@
-# The URL the site will be built for.
 base_url = "https://borretti.me"
-
-# Use Sass?
 compile_sass = false
-
-# Compile a search index?
 build_search_index = false
+generate_feeds = true
+feed_filenames = ["feed.xml"]
 
 [markdown]
 smart_punctuation = true
