@@ -1,7 +1,7 @@
----
-title: 'Parsing with Menhir, Part I: Forth'
-summary: A tutorial on parsing Forth with Menhir.
----
++++
+title = "Parsing with Menhir, Part I: Forth"
+description = "A tutorial on parsing Forth with Menhir."
++++
 
 This is the first post on a series on parsing using the Menhir parser generator
 for [OCaml][ocaml]. I found the existing tutorials insufficient, so I wrote my
