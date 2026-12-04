@@ -1,10 +1,11 @@
----
-title: NixOS for the Impatient
-summary: Using NixOS for a more tractable computing setup.
-card: nixos-for-the-impatient.jpg
-card_source: |
-    neofetch output for my laptop.
----
++++
+title = "NixOS for the Impatient"
+description = "Using NixOS for a more tractable computing setup."
+
+[extra]
+card = "nixos-for-the-impatient.jpg"
+card_source = "neofetch output for my laptop."
++++
 
 [NixOS][nixos] is a Linux distribution configured using [Nix][nix]. It is
 declarative, meaning that the entire system state can be defined in a single
