@@ -11,6 +11,3 @@ definition_list = true
 
 [markdown.highlighting]
 theme = "catppuccin-mocha"
-
-[extra]
-# Put all your custom variables here.
