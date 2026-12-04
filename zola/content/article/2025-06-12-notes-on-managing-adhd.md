@@ -1,12 +1,14 @@
----
-title: Notes on Managing ADHD
-summary: Strategies and tactics for staying productive.
-card: notes-on-managing-adhd.webp
----
++++
+title = "Notes on Managing ADHD"
+description = "Strategies and tactics for staying productive."
 
-> The pleasure is in foreseeing it, not in bringing it to term.
+[extra]
+card = "notes-on-managing-adhd.webp"
++++
+
+> _The pleasure is in foreseeing it, not in bringing it to term._
 >
-> <p class="cite"> —  Jorge Luis Borges, [_Selected Non-Fictions_][borges] </p>
+> —  Jorge Luis Borges, [_Selected Non-Fictions_][borges]
 
 This post is about managing ADHD. It is divided into two sections: "Strategies" describes the high-level control system, "Tactics" is a list of micro-level improvements (really it should be called "stratagems", since most are essentially about tricking yourself).
 
@@ -237,7 +239,7 @@ Some people use the calendar as their entire todo list. I think this kind of wor
 
 Another problem with calendars is they are too time-bound: if I make a calendar block to do something, and I don't do it, the calendar doesn't know it. It just sits there, forgotten, in the past. In a todo list, everything gets dragged along until I explicitly complete it. Along the same lines, the calendar is not good for collecting vague ideas and plans for things you want to do in the future, while todo lists are ideal for this.
 
-### Micro
+### Micro {#timers}
 
 The problem with todo lists is that they're timeless: there is no sense of urgency. You look at the list and think, I could do the next task now, or in five minutes, or in an hour. There's always _some_ time left in the day. Or tomorrow. You need a way to manufacture urgency.
 
