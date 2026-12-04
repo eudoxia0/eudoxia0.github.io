@@ -1,8 +1,10 @@
----
-title: Two Years of Rust
-summary: Reflections on using Rust professionally for two years.
-card: two-years-of-rust.webp
----
++++
+title = "Two Years of Rust"
+description = "Reflections on using Rust professionally for two years."
+
+[extra]
+card = "two-years-of-rust.webp"
++++
 
 I recently wrapped up a job where I spent the last two years writing the backend of a B2B SaaS product in [Rust], so now is the ideal time to reflect on the experience and write about it.
 
