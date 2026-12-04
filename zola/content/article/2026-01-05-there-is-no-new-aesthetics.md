@@ -1,12 +1,14 @@
----
-title: There Is No New Aesthetics
-summary: On the exhaustion of man.
-card: there-is-no-new-aesthetics.jpg
-card_source: |
-    [_The Demon Seated_][link], Mikhail Vrubel, 1890.
++++
+title = "There Is No New Aesthetics"
+description = "On the exhaustion of man."
 
-    [link]: https://en.wikipedia.org/wiki/The_Demon_Seated
----
+[extra]
+card = "there-is-no-new-aesthetics.jpg"
+card_source = """
+[_The Demon Seated_][link], Mikhail Vrubel, 1890.
+
+[link]: https://en.wikipedia.org/wiki/The_Demon_Seated"""
++++
 
 “For man, or for a man, there can be no new beginnings.” — David Zindell, [_Shanidar_][sha]
 
