@@ -1,7 +1,7 @@
----
-title: FreeBSD with Encrypted ZFS and X11 on a Laptop
-summary: My installation notes.
----
++++
+title = "FreeBSD with Encrypted ZFS and X11 on a Laptop"
+description = "My installation notes."
++++
 
 # Introduction
 
