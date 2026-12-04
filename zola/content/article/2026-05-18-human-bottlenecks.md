@@ -1,10 +1,11 @@
----
-title: Human Bottlenecks
-summary: Why AI won't augment human capabilities much.
-card: human-bottlenecks.webp
-card_source: |
-    Detail from _Nocturne, The Solent_, by James McNeill Whistler.
----
++++
+title = "Human Bottlenecks"
+description = "Why AI won't augment human capabilities much."
+
+[extra]
+card = "human-bottlenecks.webp"
+card_source = "Detail from _Nocturne, The Solent_, by James McNeill Whistler."
++++
 
 AI models are very capable and get more capable each year. So naturally people
 feel they're underusing them. There's a tweet that goes like: your laptop has a
