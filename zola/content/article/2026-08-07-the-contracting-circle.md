@@ -1,12 +1,14 @@
----
-title: The Contracting Circle
-summary: Why don't we believe LLMs are people?
-card: the-contracting-circle.webp
-card_source: |
-    Detail from _Summer Night_, [Winslow Homer][wh], 1890.
++++
+title = "The Contracting Circle"
+description = "Why don't we believe LLMs are people?"
 
-    [wh]: https://en.wikipedia.org/wiki/Winslow_Homer
----
+[extra]
+card = "the-contracting-circle.webp"
+card_source = """
+Detail from _Summer Night_, [Winslow Homer][wh], 1890.
+
+[wh]: https://en.wikipedia.org/wiki/Winslow_Homer"""
++++
 
 There's a game called [_Mass Effect_][me], which I haven't played, but I'm told
 in the game there's this species of sentient robots, the [Geth][geth], whose
