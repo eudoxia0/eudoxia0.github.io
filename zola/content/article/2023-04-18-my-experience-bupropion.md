@@ -1,11 +1,13 @@
----
-title: My Experience with Bupropion
-summary: Autism, antipsychotics, and the striatum.
-card: my-experience-bupropion.jpg
-card_source: |
-    “Diagram of a fission reactor, Paul Klee, 1927, watercolor, auctioned by Christie's”, DALL-E, June 2022.
-math: yes
----
++++
+title = "My Experience with Bupropion"
+description = "Autism, antipsychotics, and the striatum."
+
+[extra]
+card = "my-experience-bupropion.jpg"
+card_source = """
+“Diagram of a fission reactor, Paul Klee, 1927, watercolor, auctioned by Christie's”, DALL-E, June 2022."""
+math = true
++++
 
 This post is about how I realized I have ADHD, what my symptoms were, and how I
 managed it with Bupropion.
