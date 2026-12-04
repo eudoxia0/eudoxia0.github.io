@@ -1,13 +1,15 @@
----
-title: "Re: Riemann"
-summary: Man is a bridge.
-card: re-riemann.webp
-card_source: |
-    Detail from [_Man, Controller of the Universe_][a], by [Diego Rivera][b].
++++
+title = "Re: Riemann"
+description = "Man is a bridge."
 
-    [a]: https://en.wikipedia.org/wiki/Man_at_the_Crossroads
-    [b]: https://en.wikipedia.org/wiki/Diego_Rivera
----
+[extra]
+card = "re-riemann.webp"
+card_source = """
+Detail from [_Man, Controller of the Universe_][a], by [Diego Rivera][b].
+
+[a]: https://en.wikipedia.org/wiki/Man_at_the_Crossroads
+[b]: https://en.wikipedia.org/wiki/Diego_Rivera"""
++++
 
 A fun thing about living in Australia is that most things happen overnight, so
 reading the news in the morning is like a [gacha game][gacha]. You pick up the
