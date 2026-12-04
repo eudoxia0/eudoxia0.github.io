@@ -1,13 +1,15 @@
----
-title: You Need More Constraints
-summary: A checklist of useful SQL constraints.
-math: yes
-card: you-need-more-constraints.jpg
-card_source: |
-    [_Parisian Cafe_][link], Ilya Repin, oil on canvas, 1875.
++++
+title = "You Need More Constraints"
+description = "A checklist of useful SQL constraints."
 
-    [link]: https://commons.wikimedia.org/wiki/File:Parisian_Cafe_by_Repin.jpg
----
+[extra]
+math = true
+card = "you-need-more-constraints.jpg"
+card_source = """
+[_Parisian Cafe_][link], Ilya Repin, oil on canvas, 1875.
+
+[link]: https://commons.wikimedia.org/wiki/File:Parisian_Cafe_by_Repin.jpg"""
++++
 
 If you use a relational database, you are almost certainly underusing
 constraints. This post is a checklist of useful database constraints you should
