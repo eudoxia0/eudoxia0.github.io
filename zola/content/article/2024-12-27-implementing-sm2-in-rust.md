@@ -1,8 +1,10 @@
----
-title: Implementing SM-2 in Rust
-summary: An implemenation of the SuperMemo-2 algorithm.
-math: yes
----
++++
+title = "Implementing SM-2 in Rust"
+description = "An implemenation of the SuperMemo-2 algorithm."
+
+[extra]
+math = true
++++
 
 I've been on a [spaced repetition][sr] (SR) kick as of late. [Mochi], the SR software I use, uses a modified version of the [SuperMemo][sm] [SM-2][sm2] algorithm to schedule cards. The differences are:
 
