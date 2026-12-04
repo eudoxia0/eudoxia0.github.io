@@ -11,16 +11,39 @@ card: notes-on-managing-adhd.webp
 This post is about managing ADHD. It is divided into two sections: "Strategies" describes the high-level control system, "Tactics" is a list of micro-level improvements (really it should be called "stratagems", since most are essentially about tricking yourself).
 
 # Contents
-{: .no_toc }
 
-1. toc
-{:toc}
+1. [Strategies](#strategies)
+   1. [Chemistry First](#chemistry-first)
+   1. [Memory](#memory)
+   1. [Energy](#energy)
+   1. [Procrastination](#procrastination)
+   1. [Introspection](#introspection)
+   1. [Time](#time)
+1. [Tactics](#tactics)
+   1. [Task Selection](#task-selection)
+   1. [Visual Field Management](#visual-field-management)
+   1. [Project Check-Ins](#project-check-ins)
+   1. [Centralize Your Inboxes](#centralize-your-inboxes)
+   1. [Inbox Zero](#inbox-zero)
+   1. [Inbox Bankruptcy](#inbox-bankruptcy)
+   1. [Do It On Your Own Terms](#do-it-on-your-own-terms)
+   1. [Replace Interrupts with Polling](#replace-interrupts-with-polling)
+   1. [Accountability Buddy](#accountability-buddy)
+   1. [Plan First, Do Later](#plan-first-do-later)
+   1. [Derailment](#derailment)
+   1. [Using Neuroticism to Defeat ADHD](#using-neuroticism-to-defeat-adhd)
+   1. [The Master of Drudgery](#the-master-of-drudgery)
+   1. [Thrashing](#thrashing)
+   1. [Put Travel in the Calendar](#put-travel-in-the-calendar)
+   1. [Choice of Tools](#choice-of-tools)
+1. [Resources](#resources)
+1. [Acknowledgements](#acknowledgements)
 
-# Strategies
+# Strategies {#strategies}
 
 High-level advice, control systems.
 
-## Chemistry First
+## Chemistry First {#chemistry-first}
 
 _ADHD has a biological cause and drugs are the first-line treatment for good reasons. There is no virtue in trying to beat it through willpower alone._
 
@@ -54,7 +77,7 @@ So the timeline is:
 
 Taking Ritalin with no plan for what you will do today/tomorrow/this week doesn't work. Dually, an ambitious todo list will sit idle if your brain won't let you execute it. So personal growth comes from using _both_ internal and external changes, like a ladder with alternating left-right steps.
 
-## Memory
+## Memory {#memory}
 
 _A todo list is a neuroprosthesis that augments long-term memory for tasks._
 
@@ -94,7 +117,7 @@ In Todoist, every task is part of a [project] (which really should just be calle
 
 **Projects** is a container for actual projects: an objective which takes multiple tasks to accomplish. Why lift projects into lists? Why not just use a top-level task to represent the project's objective, and nested subtasks to represent the execution steps of the project? Because having the project in the sidebar is one mechanism I use to ensure I don't forget about it. Every time I glance at the todo list, I can see the list of active projects. I can notice if something has not been worked on for a while, and act on it. Otherwise: out of sight, out of mind.
 
-## Energy
+## Energy {#energy}
 
 _The difficulty class of the tasks you can perform declines throughout the day._
 
@@ -120,7 +143,7 @@ And when I run out of energy to read, I clean and go to the gym and do the other
 
 And when the sun goes down everything starts to unravel: I have zero energy and the lazy dopamine-seeking behaviour comes out. So I take melatonin, and try to be in bed before the instant gratification monkey seizes power.
 
-## Procrastination
+## Procrastination {#procrastination}
 
 _Typology of procrastination, approaches._
 
@@ -152,7 +175,7 @@ Talking to people helps: friends, therapists, Claude. This works because thinkin
 
 One thing to consider is that _thinking in your head_ is inherently circular, because you have a limited working memory, and you will inevitably start going in circles. Writing things down helps here. Treat the decision, or the emotions behind it, like an object of study, or an engineering problem. Sit down and write an essay about it. Name the arguments, number the bullet points, refer back to things. Make the thoughts into real, physical, manipulable entities.
 
-## Introspection
+## Introspection {#introspection}
 
 _Journaling is good for detecting maladaptive patterns and tracking your progress._
 
@@ -190,7 +213,7 @@ Journaling is a valuable habit. I started doing it for vague reasons: I wasn't s
 
   There's a paradox with productivity: when you grind executive function enough, things that you used to struggle with become quotidian. And so what was once the ceiling becomes the new floor. You no longer feel proud that you did X, Y, Z because that's just the new normal. It's like the hedonic treadmill. You might feel that you never get to "productive". Journaling helps to combat this because you can see how far you've come.
 
-## Time
+## Time {#time}
 
 _Manage time at the macro level with calendars, at the micro level with timers._
 
@@ -238,11 +261,11 @@ The method works well in three kinds of contexts:
 
   Additionally, the five-minute break at the end of the pomodoro block is useful. It's a time to get up from the computer, unround your shoulders, practice mindfulness, essentially, all those little things that you want to do a few times throughout the day.
 
-# Tactics
+# Tactics {#tactics}
 
 Stratagems, tricks.
 
-## Task Selection
+## Task Selection {#task-selection}
 
 _To select the next task, pick either the shortest or the most-procrastinated task._
 
@@ -264,7 +287,7 @@ My task-selection algorithm is basically: do the shortest task first, with two e
 1. Stalled tasks get a priority bump. If I created a task weeks ago, or if I've been postponing in for many days in a row, it has to be done now.
 2. Content-dependence: if I'm working on a particular project, I'd rather focus on tasks from that project, rather than from the global todo list.
 
-## Visual Field Management
+## Visual Field Management {#visual-field-management}
 
 _To remember something, put it in your visual field. Dually: to forget, get it out of sight._
 
@@ -282,7 +305,7 @@ And so at a glance, I can see:
 2. What I will work on next.
 3. The list of active projects, so that I don't forget they exist.
 
-## Project Check-Ins
+## Project Check-Ins {#project-check-ins}
 
 _Keep in regular contact with long-running projects._
 
@@ -302,7 +325,7 @@ To manage long-term creative work, keep in regular contact. That doesn't mean wo
 
 The [pomodoro method](#timers) works here. Set a timer for just 25m to keep in touch with the project.
 
-## Centralize Your Inboxes
+## Centralize Your Inboxes {#centralize-your-inboxes}
 
 _Bring all tasks, broadly defined, into one todo list._
 
@@ -326,7 +349,7 @@ For example, I have a daily task called "catch up" to clear the digital inboxes:
 
 In this way I mostly manage to stay on top of comms.
 
-## Inbox Zero
+## Inbox Zero {#inbox-zero}
 
 _All inboxes should be at zero._
 
@@ -343,7 +366,7 @@ Inbox zero removes ambiguity. If there's _anything_ in the inbox, you know, unam
 
 A problem with doing inbox zero is most communication apps (like Discord, Slack, iMessage etc.) don't have a concept of an inbox, just the read/unread flag on conversations. Since there's no separation between the inbox and the archive, it takes more discipline to ensure every conversation is replied to.
 
-## Inbox Bankruptcy
+## Inbox Bankruptcy {#inbox-bankruptcy}
 
 _If an inbox is overwhelmed, archive it in a recoverable way._
 
@@ -353,7 +376,7 @@ Ideally you should do this once, at the start.
 
 And by archiving things rather than deleting them, you leave open the possibility that as some point in the future, you might be able to action some of those things. Triage the old bookmarks, sort your filesystem, etc.
 
-## Do It On Your Own Terms
+## Do It On Your Own Terms {#do-it-on-your-own-terms}
 
 _Bring aversion-causing tasks into an environment that you control._
 
@@ -365,7 +388,7 @@ This helps because instead of performing the task in this external domain where 
 
 Another example: you have an email you have to reply to, and you're anxious about it. Just opening the email client gives you a bad feeling. Instead, try composing the email elsewhere, say, in a text editor. The change of environment changes the emotional connotation: you're not replying to an email, you're writing a text. You might even think of it as a work of fiction, a pseudoepigraphy.
 
-## Replace Interrupts with Polling
+## Replace Interrupts with Polling {#replace-interrupts-with-polling}
 
 _Turn off notifications, check comms as an explicit task._
 
@@ -375,7 +398,7 @@ The obvious benefit of replacing interrupts with polling is you don't get interr
 
 This is so trite. "Put your phone on Do Not Disturb and silence notifications". And yet it works. For a long time I resisted this because I aspire to be the kind of person who gets a message and replies within minutes. But I didn't notice how much notifications were impairing my focus until one day I accidentally put the phone/desktop on DND and had a wonderfully productive, distraction-free day.
 
-## Accountability Buddy
+## Accountability Buddy {#accountability-buddy}
 
 _Get someone to sit next to you while you work._
 
@@ -385,7 +408,7 @@ If you don't have a person around, you might try [Focusmate]. It works for [some
 
 Sometimes I'll start a conversation with Claude, lay out my plans for the day, and update Claude as I do things. If I'm stuck, or if I need help overcoming procrastination, I can ask Claude for help, and it's easier to do that in an on-going thread because Claude already has the necessary context, so I don't have to describe what I'm struggling with _ab initio_.
 
-## Plan First, Do Later
+## Plan First, Do Later {#plan-first-do-later}
 
 _Separate planning from action, so if you get distracted while acting, you can return to the plans._
 
@@ -405,7 +428,7 @@ When I notice a micro-task like this, my instinct is not to do it, but to put it
 
 A practical example is something I call the apartment survey. When I clean the apartment, I start by walking around, noticing everything that needs fixing, and creating a little task for it. Even something as simple as "move the book from the coffee table to the bookshelf". But I don't start anything until the survey is done. And when the survey is done, I execute it. And if I get distracted halfway through cleaning the apartment, I have the tasks in the list to go back to.
 
-## Derailment
+## Derailment {#derailment}
 
 _Introspect to find the things that ruin your productivity and avoid them._
 
@@ -419,7 +442,7 @@ Music, too, derails me. If I start listening to music very soon I start pacing t
 
 So, to be productive I have to not move too much, and be in silence, and not have fried my brain with exercise.
 
-## Using Neuroticism to Defeat ADHD
+## Using Neuroticism to Defeat ADHD {#using-neuroticism-to-defeat-adhd}
 
 _If being organized makes you feel good, spend more on organizing your productivity system._
 
@@ -429,7 +452,7 @@ But here's the thing: you have to play to your strengths. You have to. If you li
 
 For example: I like emojis in my todo list. The chores have a 🧼 emoji, the comms tasks have an ✉️ emoji. That kind of thing. Makes it easy to see at a glance what kind of things I have to do, to group them by category. But Todoist doesn't support emoji icons on tasks, unlike Notion, so adding the emojis takes a bit more effort: I have to open [Raycast] and search for the emoji I want and paste it into the task title. It adds a little friction each time I create a task, but the benefit is I enjoy using the todo list more.
 
-## The Master of Drudgery
+## The Master of Drudgery {#the-master-of-drudgery}
 
 _Avoid spending too much productive time on worthless chores._
 
@@ -441,7 +464,7 @@ Every task falls into one of two categories: the quick wins, and everything else
 
 I don't have advice specifically on avoiding this. But you should notice if you're doing it and course-correct.
 
-## Thrashing
+## Thrashing {#thrashing}
 
 _Don't let procrastiation on one task derail everything else._
 
@@ -449,7 +472,7 @@ A bad failure mode I have is: I have a task _T_ that I have to do, but I can't, 
 
 And I don't have a perfect solution, but I try to manage it but applying a sense of proportionality, "render unto Caesar" etc. You can't ignore _T_ forever, dually, you probably won't solve it in the next ten minutes. But you can timebox _T_: allocate some block of time every day to try to advance it, or at least to work around it, e.g. to ask a friend for help, for example. And the rest of the day you can dedicate to moving other things forward.
 
-## Put Travel in the Calendar
+## Put Travel in the Calendar {#put-travel-in-the-calendar}
 
 _Calculate travel time ahead of time to avoid being late._
 
@@ -459,7 +482,7 @@ I am chronically late. So if I have a calendar event like a party at someone's h
 
 This ensures I leave my home on time. If it's something especially important I often add 15m to the travel block as a buffer.
 
-## Choice of Tools
+## Choice of Tools {#choice-of-tools}
 
 _Use tools that are effective and you like._
 
@@ -471,12 +494,12 @@ One app is better than two: the more disjoint things you have to pay attention t
 
 If you're a software engineer I strongly advise against building your own, which is a terrible form of procrastination for creative types.
 
-# Resources
+# Resources {#resources}
 
 - [_How To Do Things_][htdt] describes an ADHD-friendly version of the Pomodoro method. It's a 50 page PDF with no fluff, so it's worth buying to support writers who don't waste the reader's time.
 - [_Getting Things Done_][gtd] has a lot of good advice (e.g. dump your entire brain into the todo list) but it's somewhat neurotypical in that it's assumed you won't have any problems actually _executing_ the tasks.
 
-# Acknowledgements
+# Acknowledgements {#acknowledgements}
 
 Thanks to Cameron Pinnegar for reviewing.
 

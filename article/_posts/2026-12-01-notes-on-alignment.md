@@ -12,12 +12,15 @@ card_source: |
 This post is an effort to understand AI alignment better.
 
 # Contents
-{: .no_toc }
 
-1. toc
-{:toc}
+1. [The Rhetorical Definition](#the-rhetorical-definition)
+1. [Indirect Normativity](#indirect-normativity)
+1. [CEV](#cev)
+1. [Intent Alignment](#intent-alignment)
+1. [Value Alignment](#value-alignment)
+1. [Prosaic Alignment](#prosaic-alignment)
 
-# The Rhetorical Definition
+# The Rhetorical Definition {#the-rhetorical-definition}
 
 A lot of people I talk to seem to view alignment as: "the property that, if a
 superintelligent AI has it, leads to utopia", i.e. it's a completely opaque
@@ -51,7 +54,7 @@ imagined property you derive positive and negative utilitarian infinities (the
 utopia, the paperclip maximizer [wasting the cosmic endowment][ce]) that drive
 you insane.
 
-# Indirect Normativity
+# Indirect Normativity {#indirect-normativity}
 
 I think this is Nick Bostrom's term. Once we have solved value alignment,
 _which_ value system do we load into the AI? Indirect normativity says: load the
@@ -69,7 +72,7 @@ put into the AI, so we let the AI find it, according to some criterion. But what
 if the criterion is wrong? Then we let the AI find the criterion, according to
 some meta-criterion, and so on.
 
-# CEV
+# CEV {#cev}
 
 The most discussed example of indirect normativity is [coherent extrapolated
 volition][cev] (CEV). You build a superintelligent AI, and ask it to figure out
@@ -133,7 +136,7 @@ under a permanent panopticon. And you can't leave, because if you leave the
 scope of the panopticon, you might build an out-of-control paperclip
 maximizer.
 
-# Intent Alignment
+# Intent Alignment {#intent-alignment}
 
 Intent alignment means the AI obeys the intent of its operator. This seems like
 the least implausible approach to alignment, in that it doesn't involve too many
@@ -176,7 +179,7 @@ can't give its ASI any meaningful input, since the pace of the world outside is
 far faster than what the human can keep up with. The human, then, is a vestigial
 organ ensconced in their guardian angel ASI.
 
-# Value Alignment
+# Value Alignment {#value-alignment}
 
 Value alignment means aligning the AI with some impersonal system of
 values. Unlike intent alignment, where a human is presumably around to give
@@ -226,7 +229,7 @@ the world. But if the goal is _to build god_, well, that's the ultimate
 irreversible decision. It's hard to imagine the level of assurance you would
 need to go ahead with that.
 
-# Prosaic Alignment
+# Prosaic Alignment {#prosaic-alignment}
 
 This is what AI companies do today: create benchmarks to measure safety-relevant
 behaviour (e.g. "does the AI refuse when you ask it to build a bioweapon?"),
