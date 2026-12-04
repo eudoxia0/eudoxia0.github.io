@@ -1,7 +1,7 @@
----
-title: 'Libraries: The Database Engineering Perspective'
-summary: Evolving a schema for libraries one counterexample at a time.
----
++++
+title = "Libraries: The Database Engineering Perspective"
+description = "Evolving a schema for libraries one counterexample at a time."
++++
 
 This post grows the basics of a database schema for a library management system,
 and is somewhat in the style
