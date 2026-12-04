@@ -1,13 +1,15 @@
----
-title: Dependency Resolution Made Simple
-summary: Resolving dependencies with a homebrew SAT solver.
-card: dependency-resolution-made-simple.jpg
-card_source: |
-  [_Dimostrazione in grande del capitello di una delle colonne del Tempio di Giunone dentro il Portici d`Ottavia_][link], Giovanni Battista Piranesi, 1784.
++++
+title = "Dependency Resolution Made Simple"
+description = "Resolving dependencies with a homebrew SAT solver."
 
-  [link]: https://it.wikisource.org/wiki/Le_antichit%C3%A0_Romane_(Piranesi)/4-XLV
-math: yes
----
+[extra]
+card = "dependency-resolution-made-simple.jpg"
+card_source = """
+[_Dimostrazione in grande del capitello di una delle colonne del Tempio di Giunone dentro il Portici d`Ottavia_][link], Giovanni Battista Piranesi, 1784.
+
+[link]: https://it.wikisource.org/wiki/Le_antichit%C3%A0_Romane_(Piranesi)/4-XLV"""
+math = true
++++
 
 $$
 \gdef\true{\mathbf{T}}
