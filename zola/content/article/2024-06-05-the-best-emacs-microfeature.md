@@ -1,10 +1,11 @@
----
-title: The Best Emacs Microfeature
-summary: Why I keep using Emacs in 2024.
-card: the-best-emacs-microfeature.jpg
-card_source: |
-    “Electron beam lithography machine, Paul Klee, 1929, watercolor, auctioned by Christie's”, DALL-E, June 2022.
----
++++
+title = "The Best Emacs Microfeature"
+description = "Why I keep using Emacs in 2024."
+
+[extra]
+card = "the-best-emacs-microfeature.jpg"
+card_source = "“Electron beam lithography machine, Paul Klee, 1929, watercolor, auctioned by Christie's”, DALL-E, June 2022."
++++
 
 When [Emacs] users explain why they use it, it's usually big picture features:
 [elisp], [org-mode], [dired]. The fact that it's been around forever and will
