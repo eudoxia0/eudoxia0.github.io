@@ -1,7 +1,6 @@
 ---
 title: A Case Study in Propositional Logic
 summary: Design decisions, and using types to prevent illegal states.
-tags: [plt, logic, sml]
 ---
 
 This is something of a followup to [a previous post][prev], expanding upon the

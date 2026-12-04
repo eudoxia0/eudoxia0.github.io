@@ -1,7 +1,6 @@
 ---
 title: Portable Backups with Duplicity and GnuPG
 summary: Managing on-site Duplicity backups with a secure GPG key.
-tags: [crypto]
 ---
 
 Disk encryption is necessary. But for local backups on removable media, using

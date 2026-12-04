@@ -1,7 +1,6 @@
 ---
 title: Calling C from MLton
 summary: A tutorial on MLton's foreign function interface.
-tags: [sml, mlton, tutorial]
 ---
 
 Without further ado,

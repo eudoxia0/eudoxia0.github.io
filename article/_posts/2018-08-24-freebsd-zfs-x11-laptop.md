@@ -1,7 +1,6 @@
 ---
 title: FreeBSD with Encrypted ZFS and X11 on a Laptop
 summary: My installation notes.
-tags: [bsd, freebsd, tutorial]
 ---
 
 # Introduction

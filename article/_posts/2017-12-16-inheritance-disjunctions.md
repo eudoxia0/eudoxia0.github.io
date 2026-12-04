@@ -1,7 +1,6 @@
 ---
 title: Inheritance and Disjunctions
 summary: A case study in porting a compiler.
-tags: [plt, sml]
 ---
 
 I recently began porting a compiler from Common Lisp to Standard ML. This was

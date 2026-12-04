@@ -1,7 +1,6 @@
 ---
 title: Languages are not Ecosystems
 summary: The size of language ecosystems obscures the inherent design problems of programming languages.
-tags: [plt]
 ---
 
 ![Travis profile page]({{ site.post_images}}/languages-not-ecosystems/plot.svg)

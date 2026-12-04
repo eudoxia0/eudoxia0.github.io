@@ -1,7 +1,6 @@
 ---
 title: Compiling LLVM IR to Binary
 summary: A note to my future self.
-tags: [llvm]
 ---
 
 The code:

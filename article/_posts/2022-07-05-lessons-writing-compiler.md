@@ -1,7 +1,6 @@
 ---
 title: Lessons from Writing a Compiler
 summary: Collected tips from building the Austral compiler.
-tags: []
 ---
 
 The prototypical compilers textbook is:

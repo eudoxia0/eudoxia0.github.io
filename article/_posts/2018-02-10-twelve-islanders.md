@@ -1,7 +1,6 @@
 ---
 title: The Twelve Islanders Problem
 summary: A brain teaser implemented in OCaml.
-tags: [ocaml]
 ---
 
 # Statement

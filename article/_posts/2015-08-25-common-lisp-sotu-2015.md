@@ -3,7 +3,6 @@ title: State of the Common Lisp Ecosystem, 2015
 summary: >
   The state of Common Lisp's library ecosystem, from the perspective of a
   contributor.
-tags: [lisp]
 ---
 
 This is a description of the Common Lisp ecosystem, as of August 2015, from the

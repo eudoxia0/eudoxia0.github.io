@@ -1,7 +1,6 @@
 ---
 title: Linear Types and Exceptions
 summary: On the incompatibility of linear types and traditional exception handling.
-tags: [plt]
 ---
 
 As part of my work on [Austral][austral], I did a lot of thinking on how linear

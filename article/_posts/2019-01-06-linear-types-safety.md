@@ -1,7 +1,6 @@
 ---
 title: Linear Types and Safety
 summary: An example of hardening an API using linear types.
-tags: [plt]
 ---
 
 A simple type system like that of C helps us by pointing out errors concerning
