@@ -1,13 +1,15 @@
----
-title: The LessWrong House Style
-summary: "Epistemic status: ingroup."
-card: the-lesswrong-house-style.webp
-card_source: |
-    [_Pythagoreans Celebrate the Sunrise_][0], [Fyodor Bronnikov][1], 1869.
++++
+title = "The LessWrong House Style"
+description = "Epistemic status: ingroup."
 
-    [0]: https://en.wikipedia.org/wiki/File:Bronnikov_gimnpifagoreizev.jpg
-    [1]: https://en.wikipedia.org/wiki/Fyodor_Bronnikov
----
+[extra]
+card = "the-lesswrong-house-style.webp"
+card_source = """[_Pythagoreans Celebrate the Sunrise_][0], [Fyodor Bronnikov][1], 1869.
+
+[0]: https://en.wikipedia.org/wiki/File:Bronnikov_gimnpifagoreizev.jpg
+[1]: https://en.wikipedia.org/wiki/Fyodor_Bronnikov
+"""
++++
 
 How to write a [LessWrong][lw] post:
 
