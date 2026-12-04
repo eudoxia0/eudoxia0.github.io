@@ -1,8 +1,10 @@
----
-title: Better XML Editing for Emacs
-summary: Improving completion in nXML mode.
-card: better-xml-editing-for-emacs.jpg
----
++++
+title = "Better XML Editing for Emacs"
+description = "Improving completion in nXML mode."
+
+[extra]
+card = "better-xml-editing-for-emacs.jpg"
++++
 
 [nXML mode][nxml] is the standard XML editing mode for [Emacs][emacs]. It's
 alright, but the ergonomics could be improved: authoring XML is a pain, and you
