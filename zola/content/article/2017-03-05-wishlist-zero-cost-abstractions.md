@@ -1,7 +1,7 @@
----
-title: A Wishlist of Zero-Cost Abstractions
-summary: A wishlist of language features, their use cases, and how they affect language complexity.
----
++++
+title = "A Wishlist of Zero-Cost Abstractions"
+description = "A wishlist of language features, their use cases, and how they affect language complexity."
++++
 
 This article is a list, in no particular order, of features I want to see in
 programming languages. I note practical use cases, and the extent to which these
