@@ -1,10 +1,11 @@
----
-title: Language Pragmatics Engineering
-summary: On best practices and gradient descent.
-card: language-pragmatics.jpg
-card_source: |
-    “Mechanism in amber, photograph, 1997, from the British Museum”, DALL-E, June 2022.
----
++++
+title = "Language Pragmatics Engineering"
+description = "On best practices and gradient descent."
+
+[extra]
+card = "language-pragmatics.jpg"
+card_source = "“Mechanism in amber, photograph, 1997, from the British Museum”, DALL-E, June 2022."
++++
 
 Summary:
 
