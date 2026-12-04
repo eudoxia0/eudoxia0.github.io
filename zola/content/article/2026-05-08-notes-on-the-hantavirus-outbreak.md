@@ -1,11 +1,12 @@
----
-title: Notes on the Hantavirus Outbreak
-summary: Cruise ships are bad for the world.
-math: yes
-card: notes-on-the-hantavirus-outbreak.webp
-card_source: |
-    TEM micrograph of Sin Nombre virus. Colours altered by me.
----
++++
+title = "Notes on the Hantavirus Outbreak"
+description = "Cruise ships are bad for the world."
+
+[extra]
+math = true
+card = "notes-on-the-hantavirus-outbreak.webp"
+card_source = "TEM micrograph of Sin Nombre virus. Colours altered by me."
++++
 
 Right now there's a [cruise ship][ship] parked outside [Cabo Verde][cb] because
 of an outbreak of [Andes virus][av]. Yep, [another][dia] cruise ship. I don't
