@@ -1,7 +1,7 @@
----
-title: Lessons from Writing a Compiler
-summary: Collected tips from building the Austral compiler.
----
++++
+title = "Lessons from Writing a Compiler"
+description = "Collected tips from building the Austral compiler."
++++
 
 The prototypical compilers textbook is:
 
@@ -31,16 +31,16 @@ rest most specific to using OCaml to write a compiler.
 # Contents
 
 1. [Implementation Strategies](#impl)
-2. [Just Use OCaml](#ocaml)
-2. [Just Use Menhir](#menhir)
-2. [What Tests are Useful](#test)
-2. [Compilation Model](#compilation)
-2. [Code Organization](#code)
-2. [Bootstrapping Issues](#boot)
-2. [The Environment](#env)
-2. [Identifying Declarations](#decl)
-2. [Errors](#err)
-2. [Remarks](#rem)
+1. [Just Use OCaml](#ocaml)
+1. [Just Use Menhir](#menhir)
+1. [What Tests are Useful](#tests)
+1. [Compilation Model](#compilation)
+1. [Code Organization](#org)
+1. [Bootstrapping Issues](#boot)
+1. [The Environment](#env)
+1. [Identifying Declarations](#decl)
+1. [Errors](#err)
+1. [Remarks](#rem)
 
 # Implementation Strategies {#impl}
 
