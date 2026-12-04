@@ -1,12 +1,14 @@
----
-title: Type Inference Was a Mistake
-summary: On type inference as an academic computer science lab leak.
-card: type-inference-was-a-mistake.webp
-card_source: |
-  Inference rules from [_Capabilities for Uniqueness and Borrowing_][link].
++++
+title = "Type Inference Was a Mistake"
+description = "On type inference as an academic computer science lab leak."
 
-  [link]: https://link.springer.com/chapter/10.1007/978-3-642-14107-2_17
----
+[extra]
+card = "type-inference-was-a-mistake.webp"
+card_source = """
+Inference rules from [_Capabilities for Uniqueness and Borrowing_][link].
+
+[link]: https://link.springer.com/chapter/10.1007/978-3-642-14107-2_17"""
++++
 
 Type inference is bad. It makes code harder to read, and languages that use it
 too much are harder to write. It's a false economy whereby you save unobservable
