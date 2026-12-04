@@ -1,10 +1,11 @@
----
-title: Client Freedom
-summary: On the decline of open protocols.
-card: client-freedom.webp
-card_source: |
-    “Cover for Neverness, David Zindell, 1988, oil on canvas, trending on ArtStation”, DALL-E, June 2022.
----
++++
+title = "Client Freedom"
+description = "On the decline of open protocols."
+
+[extra]
+card = "client-freedom.webp"
+card_source = "“Cover for Neverness, David Zindell, 1988, oil on canvas, trending on ArtStation”, DALL-E, June 2022."
++++
 
 Client freedom, by analogy to the [four freedoms][four], is the freedom to
 operate a third-party client to an API. Email, IRC, and RSS are open protocols
