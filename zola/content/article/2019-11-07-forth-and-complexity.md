@@ -1,7 +1,7 @@
----
-title: Forth and Complexity
-summary: On the unsustainable complexity of modern computing.
----
++++
+title = "Forth and Complexity"
+description = "On the unsustainable complexity of modern computing."
++++
 
 [_My history with Forth & stack machines_][yosef] is one of my favourite
 technical posts. While the author decides [Forth][forth] is not for him, it's
