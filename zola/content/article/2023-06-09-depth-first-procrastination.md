@@ -1,16 +1,16 @@
----
-title: Depth-First Procrastination
-summary: When subgoals recur infinitely.
-card: depth-first-procrastination.jpg
-card_source: |
-    “Sextant, Paul Klee, watercolor, 1921, auctioned by Christie's”, DALL-E, June 2022.
----
++++
+title = "Depth-First Procrastination"
+description = "When subgoals recur infinitely."
 
->Forsake thy cage,
+[extra]
+card = "depth-first-procrastination.jpg"
+card_source = "“Sextant, Paul Klee, watercolor, 1921, auctioned by Christie's”, DALL-E, June 2022."
++++
+
+> _Forsake thy cage,_\
+> _Thy rope of sands,_
 >
->Thy rope of sands,
->
-> <p class="cite"> — George Herbert, [_The Collar_][collar]</p>
+> — George Herbert, [_The Collar_][collar]
 
 [collar]: https://en.wikipedia.org/wiki/The_Collar_(George_Herbert)
 
