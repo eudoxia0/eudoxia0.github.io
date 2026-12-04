@@ -1,14 +1,16 @@
----
-title: Futurism Is Always Extreme
-summary: Rigorous thinking about the future produces extreme outcomes.
-card: futurism-is-always-extreme.webp
-card_source: |
-    _Cover for [Neuromancer][a] in the style of [Paul Klee][b]_, [DALL-E 2][c], June 2022.
++++
+title = "Futurism Is Always Extreme"
+description = "Rigorous thinking about the future produces extreme outcomes."
 
-    [a]: https://en.wikipedia.org/wiki/Neuromancer
-    [b]: https://en.wikipedia.org/wiki/Paul_Klee
-    [c]: https://en.wikipedia.org/wiki/DALL-E#DALL-E_2
----
+[extra]
+card = "futurism-is-always-extreme.webp"
+card_source = """
+_Cover for [Neuromancer][a] in the style of [Paul Klee][b]_, [DALL-E 2][c], June 2022.
+
+[a]: https://en.wikipedia.org/wiki/Neuromancer
+[b]: https://en.wikipedia.org/wiki/Paul_Klee
+[c]: https://en.wikipedia.org/wiki/DALL-E#DALL-E_2"""
++++
 
 Any rigorous thinking about the long-term future leads to extreme outcomes. It
 cannot, by construction, produce normal or mundane futures.
