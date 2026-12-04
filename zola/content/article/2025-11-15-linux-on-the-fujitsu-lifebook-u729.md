@@ -1,8 +1,10 @@
----
-title: Linux on the Fujitsu Lifebook U729
-summary: A short review and troubleshooting guide.
-card: linux-on-the-fujitsu-lifebook-u729.png
----
++++
+title = "Linux on the Fujitsu Lifebook U729"
+description = "A short review and troubleshooting guide."
+
+[extra]
+card = "linux-on-the-fujitsu-lifebook-u729.png"
++++
 
 This post describes my experience using Linux on the [Fujitsu Lifebook
 U729][laptop]. The tl;dr is that it's a delightful laptop, and Linux runs
