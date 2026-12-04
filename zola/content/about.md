@@ -2,8 +2,6 @@
 title = "About"
 +++
 
-<article>
-
 # About Me
 
 I'm a software engineer. In my free time I write [code][port], a [blog][blog],
@@ -109,5 +107,3 @@ This website is part of the [matcha monday webring][mmw].
 </script>
 
 [mmw]: https://www.matchamonday.net/
-
-</article>

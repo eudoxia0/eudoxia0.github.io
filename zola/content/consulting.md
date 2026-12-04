@@ -2,8 +2,6 @@
 title = "Consulting"
 +++
 
-<article>
-
 I'm available for consulting work.
 
 # Skills
@@ -92,5 +90,3 @@ quantum computing.
 
 [elysha]: https://www.linkedin.com/in/elyshapng/
 [harmony]: https://harmonyintelligence.com/
-
-</article>
