@@ -1,9 +1,7 @@
----
-title: State of the Common Lisp Ecosystem, 2015
-summary: >
-  The state of Common Lisp's library ecosystem, from the perspective of a
-  contributor.
----
++++
+title = "State of the Common Lisp Ecosystem, 2015"
+description = "The state of Common Lisp's library ecosystem, from the perspective of a contributor."
++++
 
 This is a description of the Common Lisp ecosystem, as of August 2015, from the
 perspective of a user and contributor.
@@ -625,7 +623,7 @@ not new users asking how to get started.
 Below is the total number of downloads, of the top 100 most popular projects on
 [Quicklisp][ql], between January and July:
 
-![Plot of Quicklisp downloads per month]({{ site.post_images}}/sotu/downloads.png)
+![Plot of Quicklisp downloads per month](/assets/content/sotu/downloads.png)
 
 ### Repos
 
@@ -668,7 +666,7 @@ GitHub. I wrote some code to query my [Newsbeuter][news] database:
      stream)))
 ~~~
 
-![Plot of Common Lisp repositories created per day]({{ site.post_images}}/sotu/repos.png)
+![Plot of Common Lisp repositories created per day](/assets/content/sotu/repos.png)
 
 ## Acknowledgements
 
