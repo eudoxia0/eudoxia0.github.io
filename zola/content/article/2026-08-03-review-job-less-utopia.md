@@ -1,13 +1,15 @@
----
-title: 'Review: Job-Less Utopia'
-summary: Review of Marcus Hutter's Job-Less Utopia.
-summary_html: Review of Marcus Hutter's <i>Job-Less Utopia</i>.
-card: review-job-less-utopia.webp
-card_source: |
-    Detail from _Spring_, [Lawrence Alma-Tadema][lat], 1894.
++++
+title = "Review: Job-Less Utopia"
+description = "Review of Marcus Hutter's Job-Less Utopia."
 
-    [lat]: https://en.wikipedia.org/wiki/Lawrence_Alma-Tadema
----
+[extra]
+summary_html = "Review of Marcus Hutter's <i>Job-Less Utopia</i>."
+card = "review-job-less-utopia.webp"
+card_source = """
+Detail from _Spring_, [Lawrence Alma-Tadema][lat], 1894.
+
+[lat]: https://en.wikipedia.org/wiki/Lawrence_Alma-Tadema"""
++++
 
 [Marcus Hutter][hut]---oldheads will remember him from [AIXI][aixi]---recently
 [published][tw] a book: [_Job-Less Utopia: Macroeconomics in the Age of
