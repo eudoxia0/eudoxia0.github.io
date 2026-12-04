@@ -1,11 +1,11 @@
----
-title: You’re Not Going Anywhere
-summary: Twitter, Dante, and the World State.
----
++++
+title = "You’re Not Going Anywhere"
+description = "Twitter, Dante, and the World State."
++++
 
 >Here is our kingdom, the best of monarchies, the best republic. Here is our garden, our happiness.
 >
-> <p class="cite"> —  Ernst Jünger, _The Glass Bees_ </p>
+> —  Ernst Jünger, _The Glass Bees_
 
 First of all: you're not going anywhere. After sixteen years in the belly of the beast, you should know better. "Hellsite". You love it. The notification drip-feed is as load-bearing a part of you as your striatum.
 
