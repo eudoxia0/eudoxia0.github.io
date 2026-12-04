@@ -1,7 +1,7 @@
----
-title: Reading a File in OCaml on Windows
-summary: Adventures in officially unsupported architectures.
----
++++
+title = "Reading a File in OCaml on Windows"
+description = "Adventures in officially unsupported architectures."
++++
 
 The trivial way to read a file into a string in OCaml is this (thanks,
 [StackOverflow][so]):
