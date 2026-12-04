@@ -1,8 +1,10 @@
----
-title: You Can Choose Tools That Make You Happy
-summary: Stop falsifying your motivations.
-card: you-can-choose-tools-that-make-you-happy.webp
----
++++
+title = "You Can Choose Tools That Make You Happy"
+description = "Stop falsifying your motivations."
+
+[extra]
+card = "you-can-choose-tools-that-make-you-happy.webp"
++++
 
 On Hacker News and Lobsters I often see blog posts with titles like:
 
