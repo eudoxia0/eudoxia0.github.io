@@ -1,11 +1,12 @@
----
-title: Effective Spaced Repetition
-math: yes
-summary: “To flash conviction on the mind.”
-card: effective-spaced-repetition.jpg
-card_source: |
-    Coloured views of the "tesseracts", Charles Howard Hinton, _The Fourth Dimension_.
----
++++
+title = "Effective Spaced Repetition"
+description = "“To flash conviction on the mind.”"
+
+[extra]
+math = true
+card = "effective-spaced-repetition.jpg"
+card_source = "Coloured views of the \"tesseracts\", Charles Howard Hinton, _The Fourth Dimension_."
++++
 
 You won't get smarter by drilling IQ tests or playing the violin. Dual n-back
 [probably][dnb] won't improve your working memory. But you can remember anything
