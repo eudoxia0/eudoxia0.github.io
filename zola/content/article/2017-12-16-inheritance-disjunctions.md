@@ -1,7 +1,7 @@
----
-title: Inheritance and Disjunctions
-summary: A case study in porting a compiler.
----
++++
+title = "Inheritance and Disjunctions"
+description = "A case study in porting a compiler."
++++
 
 I recently began porting a compiler from Common Lisp to Standard ML. This was
 the class hierarchy representing types in the original compiler:
