@@ -23,7 +23,3 @@ defaults:
       layout: fiction
 
 permalink: /:categories/:title
-
-# Custom variables
-
-post_images: /assets/content/

@@ -42,9 +42,9 @@ which is another reason to prefer either over Google.
 Airbnb implements what I can only term Heisenlocalization: place names are
 either in English or localized, seemingly at random. For example:
 
-![An Airbnb search box, showing "London, United Kingdom" as the autocompletion of the string "London".]({{ site.post_images }}/accept-language/london.png)
+![An Airbnb search box, showing "London, United Kingdom" as the autocompletion of the string "London".](/assets/content/accept-language/london.png)
 
-![An Airbnb search box, showing "Cardiff, Reino Unido" as the autocompletion of the string "Cardiff".]({{ site.post_images }}/accept-language/cardiff.png)
+![An Airbnb search box, showing "Cardiff, Reino Unido" as the autocompletion of the string "Cardiff".](/assets/content/accept-language/cardiff.png)
 
 ## eBay
 

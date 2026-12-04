@@ -52,14 +52,14 @@ declarations, type declarations, function declarations, and nothing else. More
 featureful languages add extra facets: interface and class definitions in C++,
 `trait` and `impl` definition in Rust, etc.
 
-![]({{ site.post_images }}/lessons-building-compiler/grid.png)
+![](/assets/content/lessons-building-compiler/grid.png)
 
 There are, broadly, two ways to implement a compiler. In the **waterfall**
 strategy, each stage is implemented one after the other: the complete parser,
 then the complete semantic analysis pass, then the complete type checking pass,
 and on to the backend stages.
 
-![]({{ site.post_images }}/lessons-building-compiler/waterfall.png)
+![](/assets/content/lessons-building-compiler/waterfall.png)
 
 Tests can be be written after each stage is finished, and this might help catch
 bugs, since a shallower pipeline means fewer places to look for the source of
@@ -75,7 +75,7 @@ language pragmatics are.
 However, the reality of development pressures and expedience means the end
 result looks more like:
 
-![]({{ site.post_images }}/lessons-building-compiler/warnings.png)
+![](/assets/content/lessons-building-compiler/warnings.png)
 
 With error diagnostics and semantic analysis checks being what is typically left
 out.
@@ -86,7 +86,7 @@ parser parses empty files, the ASTs types are empty or have only perfunctory
 placeholder cases, the backend emits nothing. And then you implement each
 language facet, one at a time.
 
-![]({{ site.post_images }}/lessons-building-compiler/facets.png)
+![](/assets/content/lessons-building-compiler/facets.png)
 
 The advantage of this is that from the start you have a compiler you can invoke
 and test. Having end-to-end tests from the start is a huge boon both in terms of
