@@ -1,12 +1,14 @@
----
-title: Ephemerality in User Interfaces
-summary: On hypermedia, UI design, and user agency.
-card: ephemerality-in-user-interfaces.webp
-card_source: |
-    [Sun SPARCstation 2 advertisement][link], 1991.
++++
+title = "Ephemerality in User Interfaces"
+description = "On hypermedia, UI design, and user agency."
 
-    [link]: https://archive.org/details/sun-sparcstation-2-brochure
----
+[extra]
+card = "ephemerality-in-user-interfaces.webp"
+card_source = """
+[Sun SPARCstation 2 advertisement][link], 1991.
+
+[link]: https://archive.org/details/sun-sparcstation-2-brochure"""
++++
 
 A nice feature of traditional web applications is a lot of things we'd nowadays do with modals or popovers required a whole page transition. This limitation of the medium had good spillover effects:
 
