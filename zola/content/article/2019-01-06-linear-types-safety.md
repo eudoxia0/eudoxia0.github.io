@@ -1,7 +1,7 @@
----
-title: Linear Types and Safety
-summary: An example of hardening an API using linear types.
----
++++
+title = "Linear Types and Safety"
+description = "An example of hardening an API using linear types."
++++
 
 A simple type system like that of C helps us by pointing out errors concerning
 the shape of data: trying to fit a square peg in a round hole. More advanced
