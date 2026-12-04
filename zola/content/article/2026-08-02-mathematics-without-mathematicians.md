@@ -1,13 +1,15 @@
----
-title: Mathematics Without Mathematicians
-summary: We must know. We shall not know.
-card: mathematics-without-mathematicians.webp
-card_source: |
-    Detail from [_The Astronomer_][a], [Johannes Vermeer][b], 1668–1669.
++++
+title = "Mathematics Without Mathematicians"
+description = "We must know. We shall not know."
 
-    [a]: https://en.wikipedia.org/wiki/The_Astronomer
-    [b]: https://en.wikipedia.org/wiki/Johannes_Vermeer
----
+[extra]
+card = "mathematics-without-mathematicians.webp"
+card_source = """
+Detail from [_The Astronomer_][a], [Johannes Vermeer][b], 1668–1669.
+
+[a]: https://en.wikipedia.org/wiki/The_Astronomer
+[b]: https://en.wikipedia.org/wiki/Johannes_Vermeer"""
++++
 
 Yesterday, OpenAI [announced][ann] the solution to ten open problems in
 mathematics, all discovered by a yet-unreleased model. There's only one, the
