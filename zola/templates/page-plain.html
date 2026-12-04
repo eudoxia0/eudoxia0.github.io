@@ -1,9 +1,5 @@
 {% extends "base.html" %}
 
-{% block head %}
-    <title>{{ page.title }}</title>
-{% endblock head %}
-
 {% block content %}
     <div class="layout-common">
         <nav class="top-nav">
@@ -14,7 +10,9 @@
             </ul>
         </nav>
         <main>
-            {% block main %}{% endblock main %}
+            <article>
+                {{ page.content | safe }}
+            </article>
         </main>
         <footer>
             <div class="footer-content">
