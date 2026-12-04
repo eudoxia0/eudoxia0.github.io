@@ -1,7 +1,7 @@
----
-title: Calling C from MLton
-summary: A tutorial on MLton's foreign function interface.
----
++++
+title = "Calling C from MLton"
+description = "A tutorial on MLton's foreign function interface."
++++
 
 Without further ado,
 
