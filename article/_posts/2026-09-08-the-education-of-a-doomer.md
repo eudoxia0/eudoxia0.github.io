@@ -17,12 +17,16 @@ section by explaining my previous beliefs, and why I held them, and then explain
 why those beliefs changed.
 
 # Contents
-{: .no_toc }
 
-1. toc
-{:toc}
+1. [Economics](#economics)
+1. [Alignment](#alignment)
+1. [Control](#control)
+   1. [Writing](#writing)
+   1. [Software Engineering](#software-engineering)
+   1. [Deferring to AI](#deferring-to-ai)
+1. [Stagnation](#stagnation)
 
-# Economics
+# Economics {#economics}
 
 Automation has been good. We've automated 99% of the jobs people did in 1790,
 and the result is not mass unemployment, rather, we are wealthier, healthier,
@@ -62,7 +66,7 @@ writing about it:
 - [_Our Servants Will Do That For Us_][servant]: even for jobs we think of as
   uniquely human, we might prefer to have machines do those jobs too.
 
-# Alignment
+# Alignment {#alignment}
 
 I had hope that alignment would turn out to be a normal engineering problem,
 that we solve through empirical experimentation and investigation, like
@@ -83,7 +87,7 @@ reward. [Incidents][hack] of serious misalignment are more common and more
 consequential. It's clear that AI capabilities are growing far, far faster than
 our ability to control or even understand them.
 
-# Control
+# Control {#control}
 
 I thought---or, rather, I implicitly believed---that people would _want_ to
 remain in control of the AIs. And if we want to retain control, and solve
@@ -106,7 +110,7 @@ This was not a sudden "oh shit" insight and more a slow, gradual accumulation of
 tiny little grains of evidence that each point slightly in the direction of
 disempowerment.
 
-## Writing
+## Writing {#writing}
 
 The proliferation of AI writing, I think, is evidence for disempowerment.
 
@@ -132,7 +136,7 @@ the bullet points was "thinking". But they are wrong, because [writing is
 thinking][words]. And so, by letting the AI write, you are giving up most of
 what makes up thinking.
 
-## Software Engineering
+## Software Engineering {#software-engineering}
 
 Claude Code was released a little over a year ago. In that short time, software
 engineering has been completely transformed. Materially, it might be positive:
@@ -154,7 +158,7 @@ rational. Why learn to code at all? The computers can do that for us. And so the
 rigorous, systematic thinking you need to practice in order to be a good
 programmer: all gone. The machines can be rational for us. We can just vibe.
 
-## Deferring to AI
+## Deferring to AI {#deferring-to-ai}
 
 What's the last major life decision you made without at least consulting an AI?
 How many people have you met who treat ChatGPT like an oracle? And this is
@@ -168,7 +172,7 @@ but at least it was _human_. Now they just reply with screenshots of ChatGPT
 refutation is correct. So we don't even flame each other online anymore. If
 we're even automating our _vices_, what's left?
 
-# Stagnation
+# Stagnation {#stagnation}
 
 This isn't really an area where my beliefs changed. Rather, it's one of the
 reasons that I was originally optimistic about AI.

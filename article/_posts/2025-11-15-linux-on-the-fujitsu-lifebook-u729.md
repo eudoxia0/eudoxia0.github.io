@@ -11,12 +11,16 @@ difficulty I had was in disabling Secure Boot, but I figured out how to do it,
 which I explain below.
 
 # Contents
-{: .no_toc }
 
-1. toc
-{:toc}
+1. [Background](#background)
+1. [Troubleshooting](#troubleshooting)
+   1. [Secure Boot](#secure-boot)
+   1. [Spyware](#spyware)
+1. [Non-Problems](#non-problems)
+1. [BIOS Notes](#bios-notes)
+1. [Links](#links)
 
-# Background
+# Background {#background}
 
 From early 2024 my daily driver was an M2 MacBook Air, until earlier this year I
 broke the screen, and the repair was quoted at almost 1000 AUD. Since I used it
@@ -59,11 +63,11 @@ Linux. Otherwise: I love it. It's small and lightweight, feels solid, the
 keyboard is good, all the hardware works out of the box with NixOS, and the
 battery life is pretty good.
 
-# Troubleshooting
+# Troubleshooting {#troubleshooting}
 
 This section describes the problems I encountered.
 
-## Secure Boot
+## Secure Boot {#secure-boot}
 
 I tried to install Linux the usual way, when I was greeted by this:
 
@@ -101,7 +105,7 @@ After this, I was able to install NixOS from a live USB:
 
 ![A photograph of the laptop, showing the NixOS installer.](/assets/content/linux-on-the-fujitsu-lifebook-u729/nixos.webp)
 
-## Spyware
+## Spyware {#spyware}
 
 The laptop comes with this corporate spyware thing called [Absolute
 Persistence][ap]. It's some anti-theft tracking device. Since the Lifebook is
@@ -117,7 +121,7 @@ you just disable it in the BIOS.
 As I understand it, Absolute Persistence requires an agent running in the OS, so
 the BIOS support, by itself, doesn't do anything once disabled.
 
-# Non-Problems
+# Non-Problems {#non-problems}
 
 The following work flawlessly OOTB:
 
@@ -134,14 +138,14 @@ Things I have not tested:
 - Microphone
 - Fingerprint sensor
 
-# BIOS Notes
+# BIOS Notes {#bios-notes}
 
 To enter the BIOS: smash `F2` until you hear the beep. No need to hold down the
 `Fn` key.
 
 To enter the boot menu: as above but with `F12`.
 
-# Links
+# Links {#links}
 
 - [Fujitsu product page][laptop] ([archive.org][laptop-ar])
 - [Data sheet (PDF)][ds]
