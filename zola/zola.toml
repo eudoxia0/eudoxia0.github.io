@@ -8,6 +8,9 @@ compile_sass = false
 build_search_index = false
 
 [markdown]
+smart_punctuation = true
+bottom_footnotes = true
+definition_list = true
 
 [markdown.highlighting]
 theme = "catppuccin-mocha"
