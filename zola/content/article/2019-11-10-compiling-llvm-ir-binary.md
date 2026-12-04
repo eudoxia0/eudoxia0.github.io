@@ -1,7 +1,7 @@
----
-title: Compiling LLVM IR to Binary
-summary: A note to my future self.
----
++++
+title = "Compiling LLVM IR to Binary"
+description = "A note to my future self."
++++
 
 The code:
 
