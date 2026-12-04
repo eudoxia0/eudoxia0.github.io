@@ -14,14 +14,14 @@
                 <h2>Novella</h2>
                 <ul class="posts">
                     {% for item in section.extra.novella %}
-                    <li>
-                        <a href="/fiction/{{ item.slug }}/"> {{ item.title }} </a>
-                        <div class="info">
-                            <span class="date"> {{ item.date | date(format="%-d %B, %Y") }} </span>
-                            &nbsp; &middot; &nbsp;
-                            <span class="summary"> {{ item.summary }} </span>
-                        </div>
-                    </li>
+                        <li>
+                            <a href="/fiction/{{ item.slug }}/"> {{ item.title }} </a>
+                            <div class="info">
+                                <span class="date"> {{ item.date | date(format="%-d %B, %Y") }} </span>
+                                &nbsp; &middot; &nbsp;
+                                <span class="summary"> {{ item.summary }} </span>
+                            </div>
+                        </li>
                     {% endfor %}
                 </ul>
                 <h2>Short Stories</h2>
