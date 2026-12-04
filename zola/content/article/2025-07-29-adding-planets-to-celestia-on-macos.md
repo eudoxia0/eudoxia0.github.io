@@ -1,7 +1,7 @@
----
-title: Adding Planets to Celestia on macOS
-summary: A beginner's guide to modding Celestia.
----
++++
+title = "Adding Planets to Celestia on macOS"
+description = "A beginner's guide to modding Celestia."
++++
 
 tl;dr: you have to modify the application bundle.
 
