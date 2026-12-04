@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="layout-common">
+        <nav class="top-nav">
+            <ul>
+                <li>
+                    <a href="/">Home</a>
+                </li>
+            </ul>
+        </nav>
+        <main>
+            <div class="layout-article">
+                <header>
+                    <div class="page-title">
+                        <h1>{{ page.title }}</h1>
+                        <div class="pub-date">
+                            {{ page.date | date(format="%-d %B, %Y") }}</div>
+                        </div>
+                        {% if page.extra.card is defined %}
+                            <figure>
+                                <img src="/assets/card/{{ page.extra.card }}" alt="Post image." />
+                                <figcaption>
+                                    {% if page.extra.card_source is defined %}
+                                        {{ page.extra.card_source | markdown | safe }}
+                                    {% endif %}
+                                </figcaption>
+                            </figure>
+                        {% endif %}
+                </header>
+                <article>
+                    {{ page.content | safe }}
+                </article>
+                <div class="post-metadata">
+                <div class="post-metadata-content">
+                <table>
+                <tr>
+                <td class="key">Published</td>
+                <td class="value">{{ page.date | date(format="%-d %B, %Y") }}</td>
+                </tr>
+                <tr>
+                <td class="key">Previous</td>
+                <td class="value">
+                {% if page.higher %}
+                <a href="{{ page.higher.path }}">
+                {{ page.higher.title }}
+                </a>
+                {% else %}
+                <i>None</i>
+                {% endif %}
+                </td>
+                </tr>
+                <tr>
+                <td class="key">Next</td>
+                <td class="value">
+                {% if page.lower %}
+                <a href="{{ page.lower.path }}">
+                {{ page.lower.title }}
+                </a>
+                {% else %}
+                <i>None</i>
+                {% endif %}
+                </td>
+                </tr>
+                </table>
+                </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <div class="footer-content">
+                <nav class="bottom-nav">
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about">About</a></li>
+                        <li><a href="/portfolio">Portfolio</a></li>
+                        <li><a href="/article">Blog</a></li>
+                        <li><a href="/fiction">Fiction</a></li>
+                        <li><a href="/consulting">Consulting</a></li>
+                        <li>Subscribe through <a href="https://buttondown.com/fernandoborretti">email</a> or <a href="/feed.xml">RSS</a></li>
+                    </ul>
+                </nav>
+                <div class="contact">
+                    <p>
+                        Feel free to <a href="mailto:fernando@borretti.me">email me</a>! I would love to hear from you.
+                    </p>
+                </div>
+                <div class="copy">
+                    &copy; 2014&ndash;{{ now() | date(format="%Y") }} Fernando Borretti
+                </div>
+            </div>
+        </footer>
+    </div>
+{% endblock content %}

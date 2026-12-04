@@ -1,8 +1,7 @@
----
-title: Common Lisp with Travis and Coveralls
-summary: How to set up Travis CI and Coveralls.io with a Common Lisp project.
-tags: [lisp, tutorial]
----
++++
+title = "Common Lisp with Travis and Coveralls"
+description = "How to set up Travis CI and Coveralls.io with a Common Lisp project."
++++
 
 [Travis][travis] is a service for running unit tests in the cloud. Every commit
 you make and every pull request your project receives is seen by Travis, which
@@ -151,7 +150,7 @@ To use Travis, you need to sign up with your GitHub account. Then hover over
 your name in the upper right-hand corner of the page and go to your profile
 page. This will give you the following page:
 
-![Travis profile page]({{ site.post_images}}/travis/travis.png)
+![Travis profile page](/assets/content/travis/travis.png)
 
 If you're just pushed the repo, chances are you need to click on 'Sync' to
 update the list of repos.
@@ -220,7 +219,7 @@ coverage tracking.
 
 The process is similar to enabling a repo for Travis:
 
-![Coveralls profile page]({{ site.post_images}}/travis/coveralls.png)
+![Coveralls profile page](/assets/content/travis/coveralls.png)
 
 You flick the switch to enable or disable a repo, and if the repo is new, click
 on 'Sync GitHub Repos' up there near the top of the page.

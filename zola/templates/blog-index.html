@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="layout-common">
+        <nav class="top-nav">
+            <ul>
+                <li>
+                    <a href="/">Home</a>
+                </li>
+            </ul>
+        </nav>
+        <main>
+            <article>
+                <div class="post-list">
+                    <p>
+                        You can subscribe through <a href="https://buttondown.com/fernandoborretti">email</a> or <a href="/feed.xml">RSS</a>.
+                    </p>
+                    <h2>All Posts</h2>
+                    <ul class="posts">
+                        {% for post in section.pages %}
+                            <li>
+                                <a href="{{ post.path }}">{{ post.title }}</a>
+                                <div class="info">
+                                    <span class="date">
+                                        {{ post.date | date(format="%-d %B, %Y") }}
+                                    </span>
+                                    &middot;
+                                    <span class="summary">
+                                        {% if post.extra.summary_html is defined %}
+                                            {{ post.extra.description_html | safe }}
+                                        {% else %}
+                                            {{ post.description }}
+                                        {% endif %}
+                                    </span>
+                                </div>
+                            </li>
+                        {% endfor %}
+                    </ul>
+                </div>
+            </article>
+        </main>
+        <footer>
+            <div class="footer-content">
+                <nav class="bottom-nav">
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about">About</a></li>
+                        <li><a href="/portfolio">Portfolio</a></li>
+                        <li><a href="/article">Blog</a></li>
+                        <li><a href="/fiction">Fiction</a></li>
+                        <li><a href="/consulting">Consulting</a></li>
+                        <li>Subscribe through <a href="https://buttondown.com/fernandoborretti">email</a> or <a href="/feed.xml">RSS</a></li>
+                    </ul>
+                </nav>
+                <div class="contact">
+                    <p>
+                        Feel free to <a href="mailto:fernando@borretti.me">email me</a>! I would love to hear from you.
+                    </p>
+                </div>
+                <div class="copy">
+                    &copy; 2014&ndash;{{ now() | date(format="%Y") }} Fernando Borretti
+                </div>
+            </div>
+        </footer>
+    </div>
+{% endblock content %}
