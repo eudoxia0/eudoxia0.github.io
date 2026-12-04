@@ -1,7 +1,7 @@
----
-title: Portable Backups with Duplicity and GnuPG
-summary: Managing on-site Duplicity backups with a secure GPG key.
----
++++
+title = "Portable Backups with Duplicity and GnuPG"
+description = "Managing on-site Duplicity backups with a secure GPG key."
++++
 
 Disk encryption is necessary. But for local backups on removable media, using
 the OS-native encryption mechanism hurts portability: [LUKS][luks] works on
