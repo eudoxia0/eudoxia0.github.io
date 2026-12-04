@@ -1,10 +1,11 @@
----
-title: Some Data Should Be Code
-summary: On Make, CloudFormation, and GitHub Actions.
-card: some-data-should-be-code.webp
-card_source: |
-    “Thicket of papyrus, 1914, wood sculpture inlaid with gems, impressionism, from the British Museum”, DALL-E 2, July 2022.
----
++++
+title = "Some Data Should Be Code"
+description = "On Make, CloudFormation, and GitHub Actions."
+
+[extra]
+card = "some-data-should-be-code.webp"
+card_source = "“Thicket of papyrus, 1914, wood sculpture inlaid with gems, impressionism, from the British Museum”, DALL-E 2, July 2022."
++++
 
 I write a lot of [Makefiles][mk]. I use it not as a command runner but as an ad-hoc build system for small projects, typically for compiling Markdown documents and their dependencies. Like so:
 
