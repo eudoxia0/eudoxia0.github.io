@@ -1,10 +1,11 @@
----
-title: Unbundling Tools for Thought
-summary: Disparate thoughts on personal information management after traversing the hype cycle.
-card: unbundling-tools-for-thought.png
-card_source: |
-  A Graphviz rendering of the link structure in my personal wiki.
----
++++
+title = "Unbundling Tools for Thought"
+description = "Disparate thoughts on personal information management after traversing the hype cycle."
+
+[extra]
+card = "unbundling-tools-for-thought.png"
+card_source = "A Graphviz rendering of the link structure in my personal wiki."
++++
 
 Short version:
 
