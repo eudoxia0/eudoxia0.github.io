@@ -1,7 +1,7 @@
----
-title: Signed Integers are Asymmetrical
-summary: An edge case in integer safety.
----
++++
+title = "Signed Integers are Asymmetrical"
+description = "An edge case in integer safety."
++++
 
 What's wrong with this code?
 
