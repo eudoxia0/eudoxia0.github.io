@@ -1,10 +1,11 @@
----
-title: Coarse is Better
-summary: Make AI weird again.
-card: coarse-is-better.webp
-card_source: |
-    "Dream Story, 1961, blurry black and white photograph, yellow tint, from the Metropolitan Museum of Art", DALL-E 2, July 2022.
----
++++
+title = "Coarse is Better"
+description = "Make AI weird again."
+
+[extra]
+card = "coarse-is-better.webp"
+card_source = "\"Dream Story, 1961, blurry black and white photograph, yellow tint, from the Metropolitan Museum of Art\", DALL-E 2, July 2022."
++++
 
 When [DALL-E][dalle2] came out, it took me a couple of weeks to pick my jaw up
 from the floor. I would go to sleep excited to wake up to a full quota, with a
