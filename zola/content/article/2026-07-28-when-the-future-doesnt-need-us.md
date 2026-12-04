@@ -1,14 +1,16 @@
----
-title: When The Future Doesn’t Need Us
-summary: What does the world look like when AI outcompetes humans?
-card: when-the-future-doesnt-need-us.webp
-card_source: |
-    [_Abstract Speed + Sound_][a], [Giacomo Balla][b], 1914.
++++
+title = "When The Future Doesn’t Need Us"
+description = "What does the world look like when AI outcompetes humans?"
 
-    [a]: https://en.wikipedia.org/wiki/Abstract_Speed_+_Sound
-    [b]: https://en.wikipedia.org/wiki/Giacomo_Balla
-math: yes
----
+[extra]
+card = "when-the-future-doesnt-need-us.webp"
+card_source = """
+[_Abstract Speed + Sound_][a], [Giacomo Balla][b], 1914.
+
+[a]: https://en.wikipedia.org/wiki/Abstract_Speed_+_Sound
+[b]: https://en.wikipedia.org/wiki/Giacomo_Balla"""
+math = true
++++
 
 Today, the world is made of people. This gives people a tiny measure of
 leverage: factory workers can sabotage the machines and halt production, truck
