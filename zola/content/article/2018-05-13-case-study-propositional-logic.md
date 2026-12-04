@@ -1,7 +1,7 @@
----
-title: A Case Study in Propositional Logic
-summary: Design decisions, and using types to prevent illegal states.
----
++++
+title = "A Case Study in Propositional Logic"
+description = "Design decisions, and using types to prevent illegal states."
++++
 
 This is something of a followup to [a previous post][prev], expanding upon the
 idea of using types to constrain the set of a program's reachable states.
