@@ -1,12 +1,14 @@
----
-title: The Other Road
-summary: The transhuman future vs. the AGI future.
-card: the-other-road.webp
-card_source: |
-    Detail from _Semiramis_, [Merab Abramishvili][ma], 1993.
++++
+title = "The Other Road"
+description = "The transhuman future vs. the AGI future."
 
-    [ma]: https://en.wikipedia.org/wiki/Merab_Abramishvili
----
+[extra]
+card = "the-other-road.webp"
+card_source = """
+Detail from _Semiramis_, [Merab Abramishvili][ma], 1993.
+
+[ma]: https://en.wikipedia.org/wiki/Merab_Abramishvili"""
++++
 
 > For us, humanity was a distant goal toward which all men were moving, whose image no one knew, whose laws were nowhere written down.
 >
