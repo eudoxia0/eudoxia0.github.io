@@ -1,7 +1,7 @@
----
-title: A Syncthing and SQLite Gotcha
-summary: On the rename system call.
----
++++
+title = "A Syncthing and SQLite Gotcha"
+description = "On the rename system call."
++++
 
 So, I have this little app, [Epoch][epoch], that I use to keep a journal. It's a
 tiny Rust web app that runs as a systemd service and uses [SQLite][sqlite] as

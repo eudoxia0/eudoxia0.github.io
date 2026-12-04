@@ -1,13 +1,15 @@
----
-title: Our Servants Will Do That For Us
-summary: Why the post-scarcity utopia is unlikely.
-math: yes
-card: our-servants-will-do-that-for-us.webp
-card_source: |
-    Fragment C of the [Antikythera mechanism][an], showing two circular scales.
++++
+title = "Our Servants Will Do That For Us"
+description = "Why the post-scarcity utopia is unlikely."
 
-    [an]: https://en.wikipedia.org/wiki/Antikythera_mechanism
----
+[extra]
+math = true
+card = "our-servants-will-do-that-for-us.webp"
+card_source = """
+Fragment C of the [Antikythera mechanism][an], showing two circular scales.
+
+[an]: https://en.wikipedia.org/wiki/Antikythera_mechanism"""
++++
 
 The implicit promise of modernity is: we have to work really hard for a few
 centuries, but eventually we'll get to the _Star Trek_ future where we've
