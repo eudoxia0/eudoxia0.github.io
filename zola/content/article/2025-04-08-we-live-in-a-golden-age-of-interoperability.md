@@ -1,8 +1,10 @@
----
-title: We Live In a Golden Age of Interoperability
-summary: On the growth of open standards.
-card: we-live-in-a-golden-age-of-interoperability.webp
----
++++
+title = "We Live In a Golden Age of Interoperability"
+description = "On the growth of open standards."
+
+[extra]
+card = "we-live-in-a-golden-age-of-interoperability.webp"
++++
 
 Yesterday I was reading [_Exploring the Internet_][eti], an oral history of the
 early Internet. The first part of the book describes the author's efforts to
