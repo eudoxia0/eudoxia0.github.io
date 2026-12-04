@@ -1,13 +1,15 @@
----
-title: Why Lisp Syntax Works
-summary: On uniform vs. specific syntax.
-card: why-lisp-syntax-works.jpg
-card_source: |
-    Screenshot of the source code of [_Kandria_][kandria], an action RPG
-    platformer written in Common Lisp.
++++
+title = "Why Lisp Syntax Works"
+description = "On uniform vs. specific syntax."
 
-    [kandria]: https://store.steampowered.com/app/1261430/Kandria/
----
+[extra]
+card = "why-lisp-syntax-works.jpg"
+card_source = """
+Screenshot of the source code of [_Kandria_][kandria], an action RPG
+platformer written in Common Lisp.
+
+[kandria]: https://store.steampowered.com/app/1261430/Kandria/"""
++++
 
 [Lisp][lisp]'s unusual syntax is connected to its expressive power. How? Not
 because of "homoiconicity", a word that has [no meaning][homo] but leaves people
