@@ -1,8 +1,8 @@
----
-title: 1Password Dependency Breaks Syntax Highlighting
-summary: Why does a password manager need a syntax highlighter?
-date: "2025-12-27 01:00:00"
----
++++
+title = "1Password Dependency Breaks Syntax Highlighting"
+description = "Why does a password manager need a syntax highlighter?"
+date = "2025-12-27 01:00:00"
++++
 
 Earlier today I noticed the syntax highlighting on this website was broken. But
 not fully: on reload I'd see a flash of highlighted text, that then turned
