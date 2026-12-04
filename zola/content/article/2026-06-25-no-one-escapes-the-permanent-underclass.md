@@ -1,12 +1,14 @@
----
-title: No-One Escapes the Permanent Underclass
-summary: Capital won't save you from disempowerment.
-card: no-one-escapes-the-permanent-underclass.webp
-card_source: |
-    Detail from _Pandora_, [Odilon Redon][or], 1914.
++++
+title = "No-One Escapes the Permanent Underclass"
+description = "Capital won't save you from disempowerment."
 
-    [or]: https://en.wikipedia.org/wiki/Odilon_Redon
----
+[extra]
+card = "no-one-escapes-the-permanent-underclass.webp"
+card_source = """
+Detail from _Pandora_, [Odilon Redon][or], 1914.
+
+[or]: https://en.wikipedia.org/wiki/Odilon_Redon"""
++++
 
 Shall I end this life a pauper? If AI can do all work at human level or better,
 what stops corporations replacing us all with AI? This is the permanent
