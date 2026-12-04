@@ -72,7 +72,7 @@ def generate_pages():
         slug: str = chapter["slug"]
         # Construct file paths.
         source_file: str = f"{idx}-{slug}.md"
-        target_file: str = f"../fiction/_posts/eog581/2022-11-15-{slug}.md"
+        target_file: str = f"../content/fiction/eog581/{slug}.md"
         # Navigation.
         backward: str | None
         forward: str | None
@@ -89,54 +89,20 @@ def generate_pages():
             backward = CHAPTERS[idx-2]["slug"]
             forward = CHAPTERS[idx]["slug"]
         # Synthesize front matter.
-        front_matter: str
-        if idx == 9:
-            front_matter = f"""---
-title: {title}
-permalink: /fiction/eog581/{slug}
-summary: {poem}
-card: eog581/{slug}.jpg
----"""
-        else:
-            front_matter = f"""---
-title: {title}
-permalink: /fiction/eog581/{slug}
-summary: {poem}
-card: eog581/{slug}.jpg
-forward: {forward or "null"}
-back: {backward or "null"}
----"""
-        # Synthesize navigation.
-        nav: str
-        if forward and backward:
-            nav = f"""<nav class="chapter-nav">
-<ul>
-  <li>
-    <a href="/fiction/eog581/{{{{ page.back }}}}">
-      Back
-    </a>
-  </li>
-  <span>❖</span>
-  <li>
-    <a href="/fiction/eog581/{{{{ page.forward }}}}">
-      {"Colophon" if idx == 8 else "Forward"}
-    </a>
-  </li>
-</ul>
-</nav>"""
-        elif forward and (not backward):
-            nav = """
-<nav class="chapter-nav">
-<ul>
-  <li>
-    <a href="/fiction/eog581/{{ page.forward }}">
-      Forward
-    </a>
-  </li>
-</ul>
-</nav>"""
-        elif (not forward) and (not backward):
-            nav = ""
+        extra_lines: list[str] = [f'card = "eog581/{slug}.jpg"']
+        if backward:
+            extra_lines.append(f'back = "{backward}"')
+        if forward:
+            extra_lines.append(f'forward = "{forward}"')
+        extra_block = "\n".join(extra_lines)
+        front_matter: str = f"""+++
+title = "{title}"
+date = 2022-11-15
+description = "{poem}"
+
+[extra]
+{extra_block}
++++"""
         # Read source.
         body: str
         with open(source_file, "r") as stream:
@@ -165,8 +131,7 @@ _{poem.replace("—", "---")}_
 </div>"""
         page_contents: str = f"""{front_matter}{start}
 
-{body}{nav}
-    """
+{body}"""
         # Create page.
         with open(target_file, "w") as stream:
             stream.write(page_contents)
@@ -215,7 +180,7 @@ Detail of the stars around Gliese 581:
 The network route from Ctesiphon to Wepwawet:
 
 ![](route.png)""")
-    s = s.replace("/assets", "./../assets")
+    s = s.replace("/assets", "./../static/assets")
     return s
 
 

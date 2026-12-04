@@ -1,0 +1,16 @@
+base_url = "https://borretti.me"
+compile_sass = false
+build_search_index = false
+generate_feeds = true
+feed_filenames = ["feed.xml"]
+
+[markdown]
+smart_punctuation = true
+bottom_footnotes = true
+definition_list = true
+
+[markdown.highlighting]
+theme = "catppuccin-mocha"
+
+[extra]
+# Put all your custom variables here.
