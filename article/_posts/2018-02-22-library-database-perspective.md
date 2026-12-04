@@ -1,7 +1,6 @@
 ---
 title: 'Libraries: The Database Engineering Perspective'
 summary: Evolving a schema for libraries one counterexample at a time.
-tags: [design, sql, database]
 ---
 
 This post grows the basics of a database schema for a library management system,

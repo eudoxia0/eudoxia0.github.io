@@ -1,7 +1,6 @@
 ---
 title: 'Introducing Austral: A Systems Language with Linear Types and Capabilities'
 summary: Introducing a new programming language.
-tags: []
 card: introducing-austral.jpg
 card_source: |
   [_Pianta di ampio magnifico Collegio_][link], Giovanni Battista Piranesi, c. 1750.

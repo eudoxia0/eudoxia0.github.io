@@ -1,7 +1,6 @@
 ---
 title: You’re Not Going Anywhere
 summary: Twitter, Dante, and the World State.
-tags: []
 ---
 
 >Here is our kingdom, the best of monarchies, the best republic. Here is our garden, our happiness.

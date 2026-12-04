@@ -1,7 +1,6 @@
 ---
 title: Forth and Complexity
 summary: On the unsustainable complexity of modern computing.
-tags: [plt, forth]
 ---
 
 [_My history with Forth & stack machines_][yosef] is one of my favourite

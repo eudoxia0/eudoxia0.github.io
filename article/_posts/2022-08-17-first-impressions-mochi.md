@@ -1,6 +1,5 @@
 ---
 title: First Impressions of Mochi
-tags: []
 summary: Mochi is a new multi-platform spaced repetition app.
 ---
 

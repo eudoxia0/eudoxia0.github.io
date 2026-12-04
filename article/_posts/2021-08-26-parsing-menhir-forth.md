@@ -1,7 +1,6 @@
 ---
 title: 'Parsing with Menhir, Part I: Forth'
 summary: A tutorial on parsing Forth with Menhir.
-tags: [parsing, ocaml, forth]
 ---
 
 This is the first post on a series on parsing using the Menhir parser generator

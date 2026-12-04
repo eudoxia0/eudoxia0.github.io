@@ -1,7 +1,6 @@
 ---
 title: The Uselessness of the Accept-Language Header
 summary: Old man yells at cloud.
-tags: []
 ---
 
 You have a website with content in multiple languages. How do you decide which

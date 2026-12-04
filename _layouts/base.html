@@ -17,13 +17,9 @@
     <meta property="og:site_name" content="Fernando Borretti">
     <meta name="author" content="Fernando Borretti">
     <meta name="description" content="{% if page.summary %}{{ page.summary }}{% else %}Personal website of Fernando Borretti.{% endif %}">
-    <meta name="keywords" content="{{ page.tags | join: ', ' }}">
     <link rel="stylesheet" href="/assets/main.css">
     {% if page.layout == "article" or page.layout == "fiction" %}
     <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
-    {% for tag in page.tags %}
-    <meta property="article:tag" content="{{ tag }}">
-    {% endfor %}
     {% endif %}
     <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
     {% if page.math %}

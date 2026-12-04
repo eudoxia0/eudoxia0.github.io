@@ -1,7 +1,6 @@
 ---
 title: Using LMDB from Common Lisp
 summary: Announcing an LMDB binding, and a tutorial.
-tags: [lisp, tutorial]
 ---
 
 [LMDB][lmdb] is a fast key-value store. [This talk][talk] is useful for those

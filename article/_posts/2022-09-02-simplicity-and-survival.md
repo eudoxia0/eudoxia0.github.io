@@ -1,7 +1,6 @@
 ---
 title: Simplicity and Survival
 summary: How do programming languages survive indefinitely?
-tags: []
 ---
 
 For programming languages to survive indefinitely, they have to either:
