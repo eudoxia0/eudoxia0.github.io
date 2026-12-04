@@ -20,9 +20,6 @@ $(PDF): epiphany.html
 epiphany.html: compiled.md template.html style.css
 	pandoc --standalone --template=template.html --section-divs --reference-location=section compiled.md -o epiphany.html
 
-style.css: style.scss
-	sass style.scss > style.css
-
 .PHONY: clean
 clean:
-	rm -f compiled.md style.css epiphany.html $(EPUB) $(PDF)
+	rm -f compiled.md epiphany.html $(EPUB) $(PDF)

@@ -1,4 +1,6 @@
-// Reset
+@charset "utf-8";
+
+/* Reset */
 
 *,
 *::before,
@@ -12,7 +14,7 @@
     font-weight: normal;
 }
 
-// Page style
+/* Page style */
 
 @page {
     padding: 24px;
@@ -20,7 +22,7 @@
     background: white;
 }
 
-// Global style
+/* Global style */
 
 h1,
 h2,
@@ -46,41 +48,29 @@ a {
     text-decoration: none;
 }
 
-//
-// Parameters to the design system.
-//
+/*
+ * Variables
+ */
 
-// `f` is the base font size: 16px.
-$f: 18px;
-// `s` is the font scale; 1.250 (major third).
-$s: 1.25;
-// `b` is the rhythm baseline: 12px.
-$b: 12px;
+:root {
+    --link-color: #b1002e;
+    --size-1: 12px;
+    --size-2: calc(var(--size-1) * 2);
+    --size-3: calc(var(--size-1) * 3);
+    --size-4: calc(var(--size-1) * 4);
+    --size-5: calc(var(--size-1) * 5);
+    --font-scale: 1.25;
+    --font-base: 18px;
+    --font-s: calc(var(--font-base) * 0.8);
+    --font-2: calc(var(--font-base) * pow(var(--font-scale), 1));
+    --font-3: calc(var(--font-base) * pow(var(--font-scale), 3));
+    --font-4: calc(var(--font-base) * pow(var(--font-scale), 4));
+    --font-5: calc(var(--font-base) * pow(var(--font-scale), 5));
+}
 
-$link-color: #b1002e;
-
-//
-// Derived Constants
-//
-
-// Font sizes.
-$fs: $f * (1 / $s);
-$f1: $f;
-$f2: $f * $s;
-$f3: $f * $s * $s * $s;
-$f4: $f * $s * $s * $s * $s;
-$f5: $f * $s * $s * $s * $s * $s;
-
-// Sizes.
-$b1: $b;
-$b2: $b * 2;
-$b3: $b * 3;
-$b4: $b * 4;
-$b5: $b * 5;
-
-//
-// Root Styles
-//
+/*
+ * Root Styles
+ */
 
 html {
     min-width: 100vw;
@@ -92,20 +82,20 @@ body {
     min-height: 100vh;
 }
 
-//
-// Typography
-//
+/*
+ * Typography
+ */
 
 body {
     font-family: "TeX Gyre Termes", serif;
     font-weight: normal;
-    font-size: $f1;
-    line-height: $b2;
+    font-size: var(--font-base);
+    line-height: var(--size-2);
 }
 
-///
-/// Style
-///
+/*
+ * Style
+ */
 
 #title-block-header {
     page-break-after: always;
@@ -114,14 +104,14 @@ body {
     text-align: center;
 
     h1 {
-        padding-top: $b * 20;
-        font-size: $f5;
-        line-height: $b5;
-        margin-bottom: $b4;
+        padding-top: calc(var(--size-1) * 20);
+        font-size: var(--font-5);
+        line-height: var(--size-5);
+        margin-bottom: var(--size-4);
     }
 
     .author {
-        font-size: $f3;
+        font-size: var(--font-3);
     }
 }
 
@@ -129,16 +119,16 @@ body {
     page-break-after: always;
     width: 100vw;
     height: 100vh;
-    padding-top: $b * 20;
+    padding-top: calc(var(--size-1) * 20);
 
     .epigraph {
         width: 60%;
         margin: 0 auto;
-        margin-bottom: $b4;
+        margin-bottom: var(--size-4);
 
         p {
             text-align: justify;
-            padding-bottom: $b2;
+            padding-bottom: var(--size-2);
         }
 
         .cite {
@@ -149,20 +139,20 @@ body {
 
 section.level1 {
     page-break-after: always;
-    padding: $b * 5;
+    padding: var(--size-5);
 }
 
 nav {
-    padding: $b * 5;
+    padding: var(--size-5);
 
     h1 {
-        padding-top: $b * 5;
-        font-size: $f3;
-        line-height: $f3;
+        padding-top: var(--size-5);
+        font-size: var(--font-3);
+        line-height: var(--font-3);
     }
 
     ul {
-        margin: $b5 $b5;
+        margin: var(--size-5) var(--size-5);
         list-style-type: disc;
         padding: 0;
     }
@@ -171,20 +161,20 @@ nav {
 section {
     blockquote,
     .center {
-        margin: $b3 $b5;
+        margin: var(--size-3) var(--size-5);
     }
 }
 
 section#colophon {
     blockquote {
-        margin: $b2 $b5;
+        margin: var(--size-2) var(--size-5);
     }
 }
 
 section {
     .chapter-start p {
         text-align: center;
-        margin: $b4 auto $b4 auto;
+        margin: var(--size-4) auto var(--size-4) auto;
         max-width: 80%;
     }
 
@@ -196,28 +186,28 @@ section {
     dl,
     h1,
     h2 {
-        margin-bottom: $b1;
+        margin-bottom: var(--size-1);
     }
 
     hr {
-        margin: $b2 auto;
+        margin: var(--size-2) auto;
     }
 
     h1 {
-        padding-top: $b * 5;
-        font-size: $f4;
-        line-height: $f4;
+        padding-top: var(--size-5);
+        font-size: var(--font-4);
+        line-height: var(--font-4);
     }
 
     h2 {
-        font-size: $f2;
-        line-height: $f2;
+        font-size: var(--font-2);
+        line-height: var(--font-2);
         font-weight: bold;
     }
 
     .highlighter-rouge,
     pre {
-        margin-bottom: $b1;
+        margin-bottom: var(--size-1);
     }
 
     p {
@@ -227,13 +217,13 @@ section {
     img {
         max-width: 90%;
         margin: 0 auto;
-        padding: $b1;
+        padding: var(--size-1);
     }
 
     code {
         font-family: "Inconsolata";
-        font-size: $f1;
-        line-height: $b2;
+        font-size: var(--font-base);
+        line-height: var(--size-2);
     }
 
     ul {
@@ -247,7 +237,7 @@ section {
     ul,
     ol,
     dl {
-        margin-left: $b2;
+        margin-left: var(--size-2);
     }
 
     dl {
@@ -256,7 +246,7 @@ section {
         }
 
         dd {
-            margin-left: $b2;
+            margin-left: var(--size-2);
         }
     }
 
@@ -291,7 +281,7 @@ section {
     }
 
     a {
-        color: $link-color;
+        color: var(--link-color);
         text-decoration: none;
     }
 
