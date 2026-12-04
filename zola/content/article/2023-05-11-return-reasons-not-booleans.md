@@ -1,7 +1,7 @@
----
-title: Return Reasons, Not Booleans
-summary: A short post on a consequence of Boolean blindness.
----
++++
+title = "Return Reasons, Not Booleans"
+description = "A short post on a consequence of Boolean blindness."
++++
 
 When you have a predicate that acts on a tree data structure, rather than return
 a Boolean, you should return an object that represents success/failure and
