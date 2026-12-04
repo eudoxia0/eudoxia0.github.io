@@ -1,8 +1,10 @@
----
-title: Roam, Twenty Years Before Roam
-summary: Wikipedia has had bidirectional links for twenty years and nobody noticed.
-card: roam-twenty-years-before-roam.png
----
++++
+title = "Roam, Twenty Years Before Roam"
+description = "Wikipedia has had bidirectional links for twenty years and nobody noticed."
+
+[extra]
+card = "roam-twenty-years-before-roam.png"
++++
 
 When Ted Nelson invented [hypertext][hy], his ideas were much more ambitious
 than any one of their realizations. In particular, links were always meant to be
