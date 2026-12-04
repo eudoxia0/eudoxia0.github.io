@@ -1,13 +1,15 @@
----
-title: Taking AI Seriously
-summary: What does it mean to “take AI seriously”?
-card: taking-ai-seriously.webp
-card_source: |
-    Detail from [_The Hudson River_][a], [Winslow Homer][b], 1892.
++++
+title = "Taking AI Seriously"
+description = "What does it mean to “take AI seriously”?"
 
-    [a]: https://en.wikipedia.org/wiki/File:Winslow_Homer_-_Hudson_River_-_Google_Art_Project.jpg
-    [b]: https://en.wikipedia.org/wiki/Winslow_Homer
----
+[extra]
+card = "taking-ai-seriously.webp"
+card_source = """
+Detail from [_The Hudson River_][a], [Winslow Homer][b], 1892.
+
+[a]: https://en.wikipedia.org/wiki/File:Winslow_Homer_-_Hudson_River_-_Google_Art_Project.jpg
+[b]: https://en.wikipedia.org/wiki/Winslow_Homer"""
++++
 
 Over the years I've read many blog posts from programmers giving advice on how
 to integrate (or make peace with) AI in software engineering. And, more often
