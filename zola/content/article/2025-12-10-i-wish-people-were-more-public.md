@@ -1,10 +1,11 @@
----
-title: I Wish People Were More Public
-summary: On sharing more of yourself.
-card: i-wish-people-were-more-public.webp
-card_source: |
-    “Thicket of papyrus, 1914, marble inlaid with gems, from the British Museum”, DALL-E, July 2022.
----
++++
+title = "I Wish People Were More Public"
+description = "On sharing more of yourself."
+
+[extra]
+card = "i-wish-people-were-more-public.webp"
+card_source = "“Thicket of papyrus, 1914, marble inlaid with gems, from the British Museum”, DALL-E, July 2022."
++++
 
 Probably not a popular thing to say today. The zeitgeisty thing to say
 is that we should all log off and live terrible cottagecore solarpunk
