@@ -1,8 +1,6 @@
----
-title: About
-layout: common
-permalink: /about/
----
++++
+title = "About"
++++
 
 <article>
 
