@@ -1,11 +1,12 @@
----
-title: The Applicability of Spaced Repetition
-summary: On factual vs. conceptual knowledge.
-math: yes
-card: the-applicability-of-spaced-repetition.webp
-card_source: |
-    _La Rivolta_, 1911, by Luigi Russolo.
----
++++
+title = "The Applicability of Spaced Repetition"
+description = "On factual vs. conceptual knowledge."
+
+[extra]
+math = true
+card = "the-applicability-of-spaced-repetition.webp"
+card_source = "_La Rivolta_, 1911, by Luigi Russolo."
++++
 
 Spaced repetition has a natural domain of applicability: information that is
 systematically organized as an unambiguous key-value mapping with short keys and
