@@ -1,10 +1,13 @@
----
-title: The Gallery of Sand
-summary: Sampling image space with DALL-E.
-card: gallery-of-sand.jpg
-card_source: |
-    "The Mirror-Like Surface, Eugénie Ogilvy, 1879, watercolor sketch of the sea from Birgu at night, from the Musée du Louvre", DALL-E, June 2022.
----
++++
+title = "The Gallery of Sand"
+description = "Sampling image space with DALL-E."
+
+[extra]
+card = "gallery-of-sand.jpg"
+card_source = """
+"The Mirror-Like Surface, Eugénie Ogilvy, 1879, watercolor sketch of the sea from Birgu at night, from the Musée du Louvre", DALL-E, June 2022.
+"""
++++
 
 This is a collection of images I made with [DALL-E][dalle]. Most of these were made between late June and early July 2022.
 
@@ -36,24 +39,22 @@ Most of these were posted on [this Twitter thread][thread] as I made them. For a
 
 # Contents
 
+{% set dalle = load_data(path="data/dalle.json") %}
+
 <ol>
-{% for section in site.data.dalle.sections %}
+{% for section in dalle.sections %}
 <li>
 <a href="#{{ section.id }}">{{ section.title }}</a>
 </li>
 {% endfor %}
 </ol>
 
-{% for section in site.data.dalle.sections %}
-
-# {{ section.title }} {#{{section.id}}}
-
+{% for section in dalle.sections %}
+<h1 id="{{section.id}}">{{ section.title }}</h1>
 {% for prompt in section.prompts %}
-
 <div class="prompt">
 “{{ prompt.prompt }}”
 </div>
-
 <div class="gallery">
 {% for file in prompt.files %}
 <div class="gallery-entry">
