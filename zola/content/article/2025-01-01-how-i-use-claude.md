@@ -1,7 +1,7 @@
----
-title: How I Use Claude
-summary: Exploring Anthropic's data export.
----
++++
+title = "How I Use Claude"
+description = "Exploring Anthropic's data export."
++++
 
 [Claude] is Anthropic's AI, like [ChatGPT] but more capable. I was a casual user until the [23 October release][rel] ([informally][inf] "Claude 3.6"), when it crossed a quality threshold I didn't even know was there. It is really, really good. I have been using it a lot more since, and I got curious as to how much more.
 
