@@ -1,12 +1,14 @@
----
-title: Sketch of a Post-ORM
-summary: A better way to interact with databases.
-card: sketch-post-orm.jpg
-card_source: |
-    Screenshot of the [Connection Machine][cm] document retrieval system.
++++
+title = "Sketch of a Post-ORM"
+description = "A better way to interact with databases."
 
-    [cm]: https://en.wikipedia.org/wiki/Connection_Machine
----
+[extra]
+card = "sketch-post-orm.jpg"
+card_source = """
+Screenshot of the [Connection Machine][cm] document retrieval system.
+
+[cm]: https://en.wikipedia.org/wiki/Connection_Machine"""
++++
 
 I've been writing a lot of database access code as of late. It's frustrating
 that in 2023, my choices are still to either write all of the boilerplate by
