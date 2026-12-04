@@ -1,8 +1,10 @@
----
-title: My Backup Infrastructure, 2025 Edition
-summary: How I back up my personal data.
-card: my-backup-infrastructure-2025-edition.webp
----
++++
+title = "My Backup Infrastructure, 2025 Edition"
+description = "How I back up my personal data."
+
+[extra]
+card = "my-backup-infrastructure-2025-edition.webp"
++++
 
 tl;dr two portable SSDs, synced with [rsync]; and a [Backblaze][bb] bucket synced with [restic]:
 
