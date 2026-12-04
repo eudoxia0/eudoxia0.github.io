@@ -1,7 +1,7 @@
----
-title: First Impressions of Mochi
-summary: Mochi is a new multi-platform spaced repetition app.
----
++++
+title = "First Impressions of Mochi"
+description = "Mochi is a new multi-platform spaced repetition app."
++++
 
 ![Mochi's main user interface](/assets/content/first-impressions-mochi/mochi-ui.png)
 
