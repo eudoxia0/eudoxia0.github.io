@@ -1,13 +1,15 @@
----
-title: AI Alignment as a Thought-Terminating Cliche
-summary: Alignment as a rhetorical device.
-card: ai-alignment-as-thought-terminating-cliche.webp
-card_source: |
-    Detail from [_The Confusion of Tongues_][babel] by [Gustave Doré][gd].
++++
+title = "AI Alignment as a Thought-Terminating Cliche"
+description = "Alignment as a rhetorical device."
 
-    [babel]: https://commons.wikimedia.org/wiki/File:Confusion_of_Tongues_(89393754).jpg
-    [gd]: https://en.wikipedia.org/wiki/Gustave_Dor%C3%A9
----
+[extra]
+card = "ai-alignment-as-thought-terminating-cliche.webp"
+card_source = """
+Detail from [_The Confusion of Tongues_][babel] by [Gustave Doré][gd].
+
+[babel]: https://commons.wikimedia.org/wiki/File:Confusion_of_Tongues_(89393754).jpg
+[gd]: https://en.wikipedia.org/wiki/Gustave_Dor%C3%A9"""
++++
 
 Many of the people building AI, _and_ many of the people working on AI safety,
 share a common vision of what a good AI future looks like:
