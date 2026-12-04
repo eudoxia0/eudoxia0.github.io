@@ -1,7 +1,7 @@
----
-title: Non-Fiction Has Bad Incentives
-summary: On publishing as a play for status and legitimacy.
----
++++
+title = "Non-Fiction Has Bad Incentives"
+description = "On publishing as a play for status and legitimacy."
++++
 
 By "non-fiction" I mean mass-market non-fiction, those paperbacks with titles like "Sleep: Why We Need It, And Why We Don't Get Enough of It". Textbooks and technical books are a separate category.
 
