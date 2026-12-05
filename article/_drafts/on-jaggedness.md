@@ -43,10 +43,22 @@ As anyone who has tried to use logic---actual, honest-to-Christ [mathematical lo
 this is just trading one quagmire for another.
 You start with a simple formal statement,
 realize you have to formalize adjacent concepts,
-pull on all these threads until you realize that the world is a fractal,
+pull on all these threads until the tapestry falls apart and you realize the world is a fractal,
 and you have to formalize notions of Space, Time, Being, Nothingness, Process, Event, Agent.
 If the AI can solve alignment, and prove the solution correct, the _statement_ of that proof alone would be inhumanly vast, like the [Borges story][borg] about the map of the empire that's the size of the empire.
 This program will fail for the same reason [GOFAI][gofai] failed: the world is not formalizable!
+
+You might say: "once we get to ASI, the AIs will _obviously_ be better than humans at doing alignment research, at which point we should defer to them".
+The argument is very simple:
+
+1. ASI means "an AI that is better than the best humans at all cognitive tasks".
+1. Alignment research is a cognitive task.
+1. Therefore, ASI will be better than humans at alignment research.
+
+The problem here---and I think this is very underdiscussed---is that ASI is just a definition.
+It's a hypothesis: if a mind with these properties existed, what would the world look like as a result?
+What's not clear is how present-day AI and ASI connect.
+
 
 [ai2040]: https://ai-2040.com/
 [al]: https://www.lesswrong.com/posts/TTFsKxQThrqgWeXYJ/how-might-we-safely-pass-the-buck-to-ai
