@@ -48,7 +48,7 @@ and you have to formalize notions of Space, Time, Being, Nothingness, Process, E
 If the AI can solve alignment, and prove the solution correct, the _statement_ of that proof alone would be inhumanly vast, like the [Borges story][borg] about the map of the empire that's the size of the empire.
 This program will fail for the same reason [GOFAI][gofai] failed: the world is not formalizable!
 
-You might say: "once we get to ASI, the AIs will _obviously_ be better than humans at doing alignment research, at which point we should defer to them".
+You might say: "once we get to [ASI][asi], the AIs will _obviously_ be better than humans at doing alignment research, at which point we should defer to them".
 The argument is very simple:
 
 1. ASI means "an AI that is better than the best humans at all cognitive tasks".
@@ -88,6 +88,7 @@ Maybe it's time to start unbundling this concept.
 
 [ai2040]: https://ai-2040.com/
 [al]: https://www.lesswrong.com/posts/TTFsKxQThrqgWeXYJ/how-might-we-safely-pass-the-buck-to-ai
+[asi]: https://en.wikipedia.org/wiki/Superintelligence
 [borg]: https://en.wikipedia.org/wiki/On_Exactitude_in_Science
 [ecc]: https://words.filippo.io/nsa-advisory/
 [gofai]: https://en.wikipedia.org/wiki/GOFAI
