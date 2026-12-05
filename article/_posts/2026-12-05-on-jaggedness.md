@@ -19,17 +19,21 @@ And that makes it harder to cooperate with them in an iterated game.
 The [jaggedness][jag] of AI capabilities is similar to this.
 By human standards, AIs have a very jagged capabilities surface:
 
-- 🟢 AI [proves the Riemann hypothesis][rh].
+- 🟢 AI can [prove the Riemann hypothesis][rh].
 - 🔴 AI writes prose that makes your eyes bleed.
-- 🟢 AI [maybe breaks elliptic curve cryptography][ecc].
+- 🟢 AI [maybe broke elliptic curve cryptography][ecc].
 - 🔴 AI writes the most confusing, convoluted, unreadable code you have ever seen (yet it somehow all works).
 
-The same is true for [alignment][interp], where observing good behaviour in some situation tells us very little about what AIs will do in novel situations.
+The same is true for [alignment][interp], where observing good behaviour in one situation tells us very little about what AIs will do in novel situations.
 
 This is a problem if you want to deploy AI where performance is not measurable,
 because evidence of superhuman performance in one area tells us very little about other areas.
+The same is not entirely true for humans:
 
-- With humans, we know something about the proxies.
+1. Human nature is slow to change, so we have time to learn the correlates of different traits, and better predict people.
+   AIs change on a much faster timescale.
+2. When all actors in society are human, introspection and empathy give you some intuition about how other people will act.
+   We don't have that across species.
 
 # AI Safety
 
