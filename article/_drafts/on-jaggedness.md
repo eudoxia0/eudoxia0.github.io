@@ -1,6 +1,6 @@
 ---
 title: On Jaggedness
-summary: We can't trust AIs outside of strictly verifiable domains.
+summary: We can't safely defer to AIs outside strictly verifiable domains.
 card: on-jaggedness.webp
 card_source: |
     [_The Sea of Ice_][a], [Caspar David Friedrich][b], 1823.
@@ -82,7 +82,7 @@ but it's hard to think rigorously about the future when your reasoning literally
 If you compile a glossary of the AI discourse, "ASI" is one of the oldest terms we still use.
 It's a survival of the pre-LLM era where we didn't have real existing AIs to study,
 all we had was vague speculation about utility functions and decision theory.
-Most of the ontology from that era died out: we don't talk about tool AIs or oracle AIs anymore.
+Most of the ontology from that era died out: we don't talk about [tool AIs][tool] or [oracle AIs][oracle] anymore.
 Yet, ASI is still here.
 Maybe it's time to start unbundling this concept.
 
@@ -94,7 +94,9 @@ Maybe it's time to start unbundling this concept.
 [interp]: https://transformer-circuits.pub/2026/priorities-update/index.html
 [jag]: https://www.oneusefulthing.org/p/the-shape-of-ai-jaggedness-bottlenecks
 [log]: https://forallx.openlogicproject.org/
+[oracle]: https://www.lesswrong.com/w/oracle-ai
 [rh]: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
 [rsi]: https://www.dwarkesh.com/p/rsi
 [rudolf]: https://www.nosetgauge.com/p/alignment-and-succession-morality
+[tool]: https://www.lesswrong.com/w/tool-ai
 [vp]: https://en.wikipedia.org/wiki/Vilfredo_Pareto
