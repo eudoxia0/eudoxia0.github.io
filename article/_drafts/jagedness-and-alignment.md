@@ -1,7 +1,7 @@
 ---
 title: Jaggedness and Alignment
 summary: We can't safely defer to AIs outside strictly verifiable domains.
-card: on-jaggedness.webp
+card: jagedness-and-alignment.webp
 card_source: |
     [_The Sea of Ice_][a], [Caspar David Friedrich][b], 1823.
 
