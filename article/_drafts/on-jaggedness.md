@@ -72,7 +72,7 @@ So we have two worlds:
 
 And this may be a lack of imagination on my part,
 but it's not obvious how these two worlds connect.
-The default idea is that companies will keep doing RSI and at some point their AIs will stumble on the secret sauce of intelligence,
+The default idea is that companies will keep doing [RSI][rsi] and at some point their AIs will stumble on the secret sauce of intelligence,
 the dam breaks,
 and capabilities spill over from verifiable to less-verifiable domains.
 And then we get ASI.
@@ -95,5 +95,6 @@ Maybe it's time to start unbundling this concept.
 [jag]: https://www.oneusefulthing.org/p/the-shape-of-ai-jaggedness-bottlenecks
 [log]: https://forallx.openlogicproject.org/
 [rh]: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
+[rsi]: https://www.dwarkesh.com/p/rsi
 [rudolf]: https://www.nosetgauge.com/p/alignment-and-succession-morality
 [vp]: https://en.wikipedia.org/wiki/Vilfredo_Pareto
