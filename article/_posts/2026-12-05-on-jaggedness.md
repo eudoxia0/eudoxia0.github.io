@@ -35,7 +35,7 @@ The usual answer is to handwave something about "formalization".
 The AI will solve alignment and "formalize" the solution.
 I'm reminded of a line from [Vilfredo Pareto][vp]:
 "when it is useful to them, men will believe a theory of which they know nothing but the name".
-As anyone who was tried to use logic---actual, honest-to-Christ mathematical logic---to formalize anything about the real world knows,
+As anyone who has tried to use logic---actual, honest-to-Christ mathematical logic---to formalize anything about the real world knows,
 this is just trading one quagmire for another.
 You start with a simple formal statement,
 realize you have to formalize adjacent concepts,
@@ -44,9 +44,12 @@ and you have to formalize notions of Space, Time, Being, Nothingness, Process, E
 If the AI can solve alignment, and prove the solution correct, the _statement_ of that proof alone would be inhumanly vast, like the [Borges story][borg] about the map of the empire that's the size of the empire.
 This program will fail for the same reason [GOFAI][gofai] failed: the world is not formalizable!
 
-Even if the AIs are capable and aligned enough to solve alignment, we likely won't be able to tell.
-
 # Governance
+
+- Measuring "performance" requires values.
+- Value judgement are political, so handoff is circular.
+- How do we deal with human judges, and human legislators, then?
+- They are accountable members of society.
 
 Say you want to replace [human judges][judge] with AI judges.
 Are AIs better than humans at being judges?
@@ -62,8 +65,7 @@ You can't measure these things without smuggling in a lot of very contested assu
 The idea being: if the AI is superintelligent and aligned to human values, it will do a better job at running the show.
 But to replace the state with AIs, you need to know, for one, that the AIs are better legislators than humans.
 You need a benchmark, a notion of what a good legislator is, and this is intrinsically a political, value-laden idea.
-So it's a vicious circle:
-to know if the AIs are better than humans at making political decisions, _we_, the humans, have to make political decisions: we have to decide what makes a good judge, a good lawmaker, a good polity.
+So it's a vicious circle: to know if the AIs are better than humans at making political decisions, _we_, the humans, have to make political decisions: we have to decide what makes a good judge, a good lawmaker, a good polity.
 
 # What about ASI?
 
@@ -98,11 +100,9 @@ An AI---the final checkpoint after training---is instantiated trillions and tril
 [de]: https://plato.stanford.edu/entries/ethics-deontological/
 [ecc]: https://words.filippo.io/nsa-advisory/
 [gofai]: https://en.wikipedia.org/wiki/GOFAI
-[handoff]: https://www.lesswrong.com/posts/TTFsKxQThrqgWeXYJ/how-might-we-safely-pass-the-buck-to-ai
 [interp]: https://transformer-circuits.pub/2026/priorities-update/index.html
 [jag]: https://www.oneusefulthing.org/p/the-shape-of-ai-jaggedness-bottlenecks
 [judge]: https://www.polarislab.org/#/blog/invisible-clerk
-[lex]: https://www.transformernews.ai/p/inside-chatgpt-transcripts-city-manager-kingsland-georgia-ai-writting-laws
 [rh]: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
 [scot]: https://en.wikipedia.org/wiki/No_true_Scotsman
 [util]: https://utilitarianism.net/
