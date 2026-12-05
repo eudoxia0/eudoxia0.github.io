@@ -16,7 +16,7 @@ and easier to cooperate with.
 Utilitarians are the opposite of stubborn: their moral commitments might flip overnight because one cell in a spreadsheet changed slightly[^fn1].
 And that makes it harder to cooperate with them in an iterated game.
 
-The [jaggedness][jag] of AI capabilities is analogous to this, I think.
+The [jaggedness][jag] of AI capabilities is similar to this.
 By human standards, AIs have a very jagged capabilities surface:
 
 - 🟢 AI [proves the Riemann hypothesis][rh].
