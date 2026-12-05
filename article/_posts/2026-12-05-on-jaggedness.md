@@ -19,7 +19,7 @@ And that makes it harder to cooperate with them in an iterated game.
 The [jaggedness][jag] of AI capabilities is analogous to this, I think.
 By human standards, AIs have a very jagged capabilities surface:
 
-- 🟢 AI [proves the Riemann hypothesis][rh];
+- 🟢 AI [proves the Riemann hypothesis][rh].
 - 🔴 AI writes prose that makes your eyes bleed.
 - 🟢 AI [maybe breaks elliptic curve cryptography][ecc].
 - 🔴 AI writes the most confusing, convoluted, unreadable code you have ever seen (yet it somehow all works).
