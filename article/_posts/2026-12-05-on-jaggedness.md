@@ -1,6 +1,7 @@
 ---
 title: On Jaggedness
 summary: How can we trust AIs outside narrow verifiable domains?
+card: on-jaggedness.webp
 ---
 
 I often think that one argument against [utilitarianism][util] is that it makes you untrustworthy:
