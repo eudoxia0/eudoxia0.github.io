@@ -29,6 +29,8 @@ The same is true for [alignment][interp], where observing good behaviour in some
 This is a problem if you want to deploy AI where performance is not measurable,
 because evidence of superhuman performance in one area tells us very little about other areas.
 
+- With humans, we know something about the proxies.
+
 # AI Safety
 
 A big idea in AI safety is that [most alignment work will have to be done by AIs very soon][al].
