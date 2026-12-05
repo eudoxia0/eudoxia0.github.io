@@ -19,19 +19,16 @@ By human standards, AIs have a very [jagged][jag] capabilities surface:
 The same is true for [alignment][interp]:
 observing good behaviour in one situation tells us very little about what AIs will do in novel situations.
 
-This is not entirely true for humans:
-
-1. Human nature is slow to change, we have time to learn the correlates of different traits.
-   AIs change on a much faster timescale.
-2. When all actors in society are human, introspection and empathy give us some intuition about how other people will act.
-   We don't have that across the human/AI barrier: our minds are too alien to each other.
+This is not entirely true for humans.
+First, because human nature is slow to change, so we have time to learn the correlates of different traits.
+AIs change on a much faster timescale.
+Second, because when all actors in society are human, introspection and empathy give us some intuition about how other people will act.
+We don't have that across the human/AI barrier: our minds are too alien to each other.
 
 This is a problem if you want to deploy AI where performance is not measurable,
 because evidence of superhuman performance in one area tells us very little about other areas.
 
-# AI Safety
-
-A big idea in AI safety is that [most alignment work will have to be done by AIs very soon][al].
+For example: a big idea in AI safety is that [most alignment work will have to be done by AIs very soon][al].
 If you read [AI 2040][ai2040], "Plan A" is we solve alignment and "pass the torch" to the AIs in the 2040s.
 That's _thirteen years_ to solve alignment, with almost all of the work being done by AIs.
 But alignment is not the Riemann hypothesis, where you have a clear formalizable statement acting as a target.
