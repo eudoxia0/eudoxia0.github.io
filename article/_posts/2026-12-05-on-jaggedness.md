@@ -2,6 +2,11 @@
 title: On Jaggedness
 summary: How can we trust AIs outside narrow verifiable domains?
 card: on-jaggedness.webp
+card_source: |
+    [_The Sea of Ice_][a], [Caspar David Friedrich][b], 1823.
+
+    [a]: https://en.wikipedia.org/wiki/File:Caspar_David_Friedrich_-_Das_Eismeer_-_Hamburger_Kunsthalle_-_02.jpg
+    [b]: https://en.wikipedia.org/wiki/Caspar_David_Friedrich
 ---
 
 I often think that one argument against [utilitarianism][util] is that it makes you untrustworthy:
