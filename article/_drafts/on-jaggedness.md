@@ -71,6 +71,17 @@ So we have two worlds:
   They might still be jagged, but the jaggedness is so far above the human baseline that we don't notice it.
 
 And it's not obvious to me that these two worlds will connect.
+The default idea is that companies will do RSI and at some point their AIs will stumble on the secret sauce of intelligence.
+And then we get ASI.
+This is conceivable.
+But it's hard to think rigorously about the future when your reasoning literally includes "and then a miracle occurs".
+
+If you compile a glossary of the AI discourse, "ASI" is one of the oldest terms we still use.
+It's a survival of the pre-LLM era where we didn't have real existing AIs to study,
+all we had was vague speculation about utility functions and decision theory.
+Most of the ontology from that era died out: we don't talk about tool AI or oracle AI anymore.
+Yet, ASI is still there.
+Maybe it's time to start unbundling this concept.
 
 [ai2040]: https://ai-2040.com/
 [al]: https://www.lesswrong.com/posts/TTFsKxQThrqgWeXYJ/how-might-we-safely-pass-the-buck-to-ai
