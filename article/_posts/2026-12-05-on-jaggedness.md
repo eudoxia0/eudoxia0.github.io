@@ -28,12 +28,11 @@ The same is true for [alignment][interp], where observing good behaviour in one 
 
 This is a problem if you want to deploy AI where performance is not measurable,
 because evidence of superhuman performance in one area tells us very little about other areas.
-The same is not entirely true for humans:
-
-1. Human nature is slow to change, so we have time to learn the correlates of different traits, and better predict people.
-   AIs change on a much faster timescale.
-2. When all actors in society are human, introspection and empathy give you some intuition about how other people will act.
-   We don't have that across species.
+The same is not entirely true for humans.
+First, because human nature is slow to change, so we have time to learn the correlates of different traits, and better predict people.
+AIs change on a much faster timescale.
+Second, because when all actors in society are human, introspection and empathy give you some intuition about how other people will act.
+We don't have that across species.
 
 # AI Safety
 
