@@ -55,10 +55,22 @@ The argument is very simple:
 1. Alignment research is a cognitive task.
 1. Therefore, ASI will be better than humans at alignment research.
 
-The problem here---and I think this is very underdiscussed---is that ASI is just a definition.
-It's a hypothesis: if a mind with these properties existed, what would the world look like as a result?
-What's not clear is how present-day AI and ASI connect.
+The problem here---and I think this is very underdiscussed---is that ASI is just a definition humans made up.
+It's not a description of something we know exists.
+The argument for why ASI is at possible is very abstract:
+"if you imagine the set of all possible minds, there's _probably_ a mind in that set that's better than humans at everything".
+But this kind of abstract argumentation proves nothing.
 
+Rather, ASI is a hypothesis, a starting point for speculation about the future:
+if a mind with these properties existed, what would the world look like as a result?
+So we have two worlds:
+
+- **Jagged World:** AIs are superhuman in some areas, and worse than human in many others.
+  This is the world we live in today.
+- **ASI World:** AIs are _vastly_ superhuman at _every_ cognitive task.
+  They might still be jagged, but the jaggedness is so far above the human baseline that we don't notice it.
+
+And it's not obvious to me that these two worlds will connect.
 
 [ai2040]: https://ai-2040.com/
 [al]: https://www.lesswrong.com/posts/TTFsKxQThrqgWeXYJ/how-might-we-safely-pass-the-buck-to-ai
