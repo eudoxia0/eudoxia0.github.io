@@ -39,7 +39,7 @@ The usual answer is to handwave something about "formalization".
 The AI will solve alignment and "formalize" the solution.
 I'm reminded of a line from [Vilfredo Pareto][vp]:
 "when it is useful to them, men will believe a theory of which they know nothing but the name".
-As anyone who has tried to use logic---actual, honest-to-Christ mathematical logic---to formalize anything about the real world knows,
+As anyone who has tried to use logic---actual, honest-to-Christ [mathematical logic][log]---to formalize anything about the real world knows,
 this is just trading one quagmire for another.
 You start with a simple formal statement,
 realize you have to formalize adjacent concepts,
@@ -55,6 +55,7 @@ This program will fail for the same reason [GOFAI][gofai] failed: the world is n
 [gofai]: https://en.wikipedia.org/wiki/GOFAI
 [interp]: https://transformer-circuits.pub/2026/priorities-update/index.html
 [jag]: https://www.oneusefulthing.org/p/the-shape-of-ai-jaggedness-bottlenecks
+[log]: https://forallx.openlogicproject.org/
 [rh]: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
 [rudolf]: https://www.nosetgauge.com/p/alignment-and-succession-morality
 [vp]: https://en.wikipedia.org/wiki/Vilfredo_Pareto
