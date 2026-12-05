@@ -1,6 +1,6 @@
 ---
 title: On Jaggedness
-summary: How can we trust AIs outside narrow verifiable domains?
+summary: We can't trust AIs outside of strictly verifiable domains.
 card: on-jaggedness.webp
 card_source: |
     [_The Sea of Ice_][a], [Caspar David Friedrich][b], 1823.
