@@ -32,7 +32,7 @@ For example: a big idea in AI safety is that [most alignment work will have to b
 If you read [AI 2040][ai2040], "Plan A" is we solve alignment and "pass the torch" to the AIs in the 2040s.
 That's _thirteen years_ to solve alignment, with almost all of the work being done by AIs.
 But alignment is not the Riemann hypothesis, where you have a clear formalizable statement acting as a target.
-In alignment, all the central questions "pass through" humans in a way that can't be delegated to AIs, because if we could trust the AIs, we wouldn't need to solve alignment in the first place.
+In alignment, all the central questions "[pass through][rudolf]" humans in a way that can't be delegated to AIs, because if we could trust the AIs, we wouldn't need to solve alignment in the first place.
 
 The usual answer is to handwave something about "formalization".
 The AI will solve alignment and "formalize" the solution.
@@ -108,3 +108,4 @@ An AI---the final checkpoint after training---is instantiated trillions and tril
 [rh]: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
 [scot]: https://en.wikipedia.org/wiki/No_true_Scotsman
 [vp]: https://en.wikipedia.org/wiki/Vilfredo_Pareto
+[rudolf]: https://www.nosetgauge.com/p/alignment-and-succession-morality
