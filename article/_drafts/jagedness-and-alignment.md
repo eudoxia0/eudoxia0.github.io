@@ -28,7 +28,7 @@ We don't have that across the human/AI barrier: our minds are too alien to each 
 This is a problem if you want to deploy AI where performance is not measurable,
 because evidence of superhuman performance in one area tells us very little about other areas.
 
-For example: a big idea in AI safety is that [most alignment work will have to be done by AIs very soon][al].
+A big idea in AI safety is that very soon, [most alignment work will have to be done by AIs][al].
 This is usually called "deferring to AI" or "handoff".
 If you read [AI 2040][ai2040], "Plan A" is we solve alignment and "pass the torch" to the AIs in the 2040s.
 That's _thirteen years_ to solve alignment, with almost all of the work being done by AIs.
