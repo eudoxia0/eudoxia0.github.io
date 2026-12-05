@@ -9,25 +9,25 @@ card_source: |
     [b]: https://en.wikipedia.org/wiki/Caspar_David_Friedrich
 ---
 
-I often think that one argument against [utilitarianism][util] is that it makes you untrustworthy:
-a [deontologist][de] believes "let justice be done, though the world perish",
-and this stubborn adherence to rules makes them more predictable,
-and easier to cooperate with.
-Utilitarians are the opposite of stubborn: their moral commitments might flip overnight because one cell in a spreadsheet changed slightly[^fn1].
-And that makes it harder to cooperate with them in an iterated game.
-
-The [jaggedness][jag] of AI capabilities is similar to this.
-By human standards, AIs have a very jagged capabilities surface:
+By human standards, AIs have a very [jagged][jag] capabilities surface:
 
 - 🟢 AI can [prove the Riemann hypothesis][rh].
 - 🔴 AI writes prose that makes your eyes bleed.
 - 🟢 AI [maybe broke elliptic curve cryptography][ecc].
 - 🔴 AI writes the most confusing, convoluted, unreadable code you have ever seen (yet it somehow all works).
 
-The same is true for [alignment][interp], where observing good behaviour in one situation tells us very little about what AIs will do in novel situations.
+The same is true for [alignment][interp]:
+observing good behaviour in one situation tells us very little about what AIs will do in novel situations.
+
+This is not entirely true for humans:
+
+1. Human nature is slow to change, we have time to learn the correlates of different traits.
+   AIs change on a much faster timescale.
+2. When all actors in society are human, introspection and empathy give us some intuition about how other people will act.
+   We don't have that across the human/AI barrier: our minds are too alien to each other.
 
 This is a problem if you want to deploy AI where performance is not measurable,
-because evidence of superhuman performance in one area tells us very little about other areas[^fn2].
+because evidence of superhuman performance in one area tells us very little about other areas.
 
 # AI Safety
 
@@ -99,19 +99,10 @@ An AI---the final checkpoint after training---is instantiated trillions and tril
 [^fn1]:
     Go ahead, tell me this is a strawman and "[naive utilitarianism][scot]".
 
-[^fn2]:
-    The same is not entirely true for humans.
-    First, because human nature is slow to change, so we have time to learn the correlates of different traits, and better predict people.
-    AIs change on a much faster timescale.
-    Second, because when all actors in society are human, introspection and empathy give you some intuition about how other people will act.
-    We don't have that across species.
-
-
 [ai2040]: https://ai-2040.com/
 [al]: https://www.lesswrong.com/posts/TTFsKxQThrqgWeXYJ/how-might-we-safely-pass-the-buck-to-ai
 [ant]: https://connorsscratchpad.substack.com/p/i-dont-believe-dario-amodeis-disavowal
 [borg]: https://en.wikipedia.org/wiki/On_Exactitude_in_Science
-[de]: https://plato.stanford.edu/entries/ethics-deontological/
 [ecc]: https://words.filippo.io/nsa-advisory/
 [gofai]: https://en.wikipedia.org/wiki/GOFAI
 [interp]: https://transformer-circuits.pub/2026/priorities-update/index.html
@@ -119,5 +110,4 @@ An AI---the final checkpoint after training---is instantiated trillions and tril
 [judge]: https://www.polarislab.org/#/blog/invisible-clerk
 [rh]: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
 [scot]: https://en.wikipedia.org/wiki/No_true_Scotsman
-[util]: https://utilitarianism.net/
 [vp]: https://en.wikipedia.org/wiki/Vilfredo_Pareto
