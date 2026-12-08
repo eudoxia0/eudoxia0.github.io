@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="layout-common">
+        <nav class="top-nav">
+            <ul>
+                <li>
+                    <a href="/">Home</a>
+                </li>
+            </ul>
+        </nav>
+        <main>
+            <div class="post-list">
+                <h2>Novella</h2>
+                <ul class="posts">
+                    {% for item in section.extra.novella %}
+                        <li>
+                            <a href="/fiction/{{ item.slug }}/"> {{ item.title }} </a>
+                            <div class="info">
+                                <span class="date"> {{ item.date | date(format="%-d %B, %Y") }} </span>
+                                &nbsp; &middot; &nbsp;
+                                <span class="summary"> {{ item.summary }} </span>
+                            </div>
+                        </li>
+                    {% endfor %}
+                </ul>
+                <h2>Short Stories</h2>
+                <ul class="posts">
+                    {% for item in section.extra.stories %}
+                    <li>
+                        <a href="/fiction/{{ item.slug }}/"> {{ item.title }} </a>
+                        <div class="info">
+                            <span class="date"> {{ item.date | date(format="%-d %B, %Y") }} </span>
+                            &nbsp; &middot; &nbsp;
+                            <span class="summary"> {{ item.summary }} </span>
+                        </div>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </main>
+        <footer>
+            <div class="footer-content">
+                <nav class="bottom-nav">
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about">About</a></li>
+                        <li><a href="/portfolio">Portfolio</a></li>
+                        <li><a href="/article">Blog</a></li>
+                        <li><a href="/fiction">Fiction</a></li>
+                        <li><a href="/consulting">Consulting</a></li>
+                        <li>Subscribe through <a href="https://buttondown.com/fernandoborretti">email</a> or <a href="/feed.xml">RSS</a></li>
+                    </ul>
+                </nav>
+                <div class="contact">
+                    <p>
+                        Feel free to <a href="mailto:fernando@borretti.me">email me</a>! I would love to hear from you.
+                    </p>
+                </div>
+                <div class="copy">
+                    &copy; 2014&ndash;{{ now() | date(format="%Y") }} Fernando Borretti
+                </div>
+            </div>
+        </footer>
+    </div>
+{% endblock content %}

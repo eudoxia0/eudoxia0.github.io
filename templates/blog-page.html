@@ -1,0 +1,121 @@
+{% extends "base.html" %}
+
+{% block head %}
+    {% if page.extra.math is defined and page.extra.math %}
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" integrity="sha384-vKruj+a13U8yHIkAyGgK1J3ArTLzrFGBbBc0tDp4ad/EyewESeXE/Iv67Aj8gKZ0" crossorigin="anonymous">
+        <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.js" integrity="sha384-PwRUT/YqbnEjkZO0zZxNqcxACrXe+j766U2amXcgMg5457rve2Y7I6ZJSm2A0mS4" crossorigin="anonymous"></script>
+        <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
+    {% endif %}
+{% endblock head %}
+
+{% block content %}
+    <div class="layout-common">
+        <nav class="top-nav">
+            <ul>
+                <li>
+                    <a href="/">Home</a>
+                </li>
+                <li>
+                    <span class="sep">❖</span>
+                </li>
+                <li>
+                    <a href="/article/">Blog</a>
+                </li>
+            </ul>
+        </nav>
+        <main>
+            <div class="layout-article">
+                <header>
+                    <div class="page-title">
+                        <h1>{{ page.title }}</h1>
+                        <div class="pub-date">
+                            {{ page.date | date(format="%-d %B, %Y") }}</div>
+                        </div>
+                        {% if page.extra.card is defined %}
+                            <figure>
+                                <img src="/assets/card/{{ page.extra.card }}" alt="Post image." />
+                                <figcaption>
+                                    {% if page.extra.card_source is defined %}
+                                        {{ page.extra.card_source | markdown | safe }}
+                                    {% endif %}
+                                </figcaption>
+                            </figure>
+                        {% endif %}
+                </header>
+                <article>
+                    {{ page.content | safe }}
+                </article>
+                <div class="post-metadata">
+                    <div class="post-metadata-content">
+                        <table>
+                            <tr>
+                                <td class="key">Published</td>
+                                <td class="value">{{ page.date | date(format="%-d %B, %Y") }}</td>
+                            </tr>
+                            <tr>
+                                <td class="key">Previous</td>
+                                <td class="value">
+                                    {% if page.higher %}
+                                        <a href="{{ page.higher.path }}">
+                                            {{ page.higher.title }}
+                                        </a>
+                                    {% else %}
+                                        <i>None</i>
+                                    {% endif %}
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="key">Next</td>
+                                <td class="value">
+                                    {% if page.lower %}
+                                        <a href="{{ page.lower.path }}">
+                                    {{ page.lower.title }}
+                                        </a>
+                                    {% else %}
+                                        <i>None</i>
+                                    {% endif %}
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <div class="footer-content">
+                <nav class="bottom-nav">
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about">About</a></li>
+                        <li><a href="/portfolio">Portfolio</a></li>
+                        <li><a href="/article">Blog</a></li>
+                        <li><a href="/fiction">Fiction</a></li>
+                        <li><a href="/consulting">Consulting</a></li>
+                        <li>Subscribe through <a href="https://buttondown.com/fernandoborretti">email</a> or <a href="/feed.xml">RSS</a></li>
+                    </ul>
+                </nav>
+                <div class="contact">
+                    <p>
+                        Feel free to <a href="mailto:fernando@borretti.me">email me</a>! I would love to hear from you.
+                    </p>
+                </div>
+                <div class="copy">
+                    &copy; 2014&ndash;{{ now() | date(format="%Y") }} Fernando Borretti
+                </div>
+            </div>
+        </footer>
+    </div>
+    {% if page.extra.math is defined and page.extra.math %}
+        <script>
+          document.addEventListener("DOMContentLoaded", function() {
+              renderMathInElement(document.body, {
+                  delimiters: [
+                      {left: '$$', right: '$$', display: true},
+                      {left: '$', right: '$', display: false},
+                      {left: '\\[', right: '\\]', display: true}
+                  ],
+              });
+          });
+        </script>
+    {% endif %}
+{% endblock content %}

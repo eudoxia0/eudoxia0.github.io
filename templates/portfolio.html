@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+
+{% block content %}
+    {% set portfolio = load_data(path="data/portfolio.yaml") %}
+    {% set_global projects = portfolio.projects | sort(attribute="name") %}
+
+    <div class="layout-common">
+        <nav class="top-nav">
+            <ul>
+                <li>
+                    <a href="/">Home</a>
+                </li>
+            </ul>
+        </nav>
+        <main>
+            <article>
+                <h1>Best Projects</h1>
+                <dl>
+                    {% for project in projects %}
+                        {% if project.best is defined and project.best %}
+                            <dt>
+                                <a href="{{ project.url }}">{{ project.name }}</a>
+                            </dt>
+                            <dd>
+                                {{ project.description | markdown | safe }}
+                            </dd>
+                        {% endif %}
+                    {% endfor %}
+                </dl>
+                <h1>Active Projects</h1>
+                <dl>
+                    {% for project in projects %}
+                        {% if project.active %}
+                            <dt>
+                                <a href="{{ project.url }}">{{ project.name }}</a>
+                            </dt>
+                            <dd>
+                                {{ project.description | markdown | safe }}
+                            </dd>
+                        {% endif %}
+                    {% endfor %}
+                </dl>
+                <h1>Past Projects</h1>
+                <dl>
+                    {% for project in projects %}
+                        {% if not project.active %}
+                            <dt>
+                                <a href="{{ project.url }}">{{ project.name }}</a>
+                            </dt>
+                            <dd>
+                                {{ project.description | markdown | safe }}
+                            </dd>
+                        {% endif %}
+                    {% endfor %}
+                </dl>
+            </article>
+        </main>
+        <footer>
+            <div class="footer-content">
+                <nav class="bottom-nav">
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about">About</a></li>
+                        <li><a href="/portfolio">Portfolio</a></li>
+                        <li><a href="/article">Blog</a></li>
+                        <li><a href="/fiction">Fiction</a></li>
+                        <li><a href="/consulting">Consulting</a></li>
+                        <li>Subscribe through <a href="https://buttondown.com/fernandoborretti">email</a> or <a href="/feed.xml">RSS</a></li>
+                    </ul>
+                </nav>
+                <div class="contact">
+                    <p>
+                        Feel free to <a href="mailto:fernando@borretti.me">email me</a>! I would love to hear from you.
+                    </p>
+                </div>
+                <div class="copy">
+                    &copy; 2014&ndash;{{ now() | date(format="%Y") }} Fernando Borretti
+                </div>
+            </div>
+        </footer>
+    </div>
+{% endblock content %}
