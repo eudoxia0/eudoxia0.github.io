@@ -47,7 +47,7 @@ Which works backwards: when something in the build graph depends on a target mat
 
 But pattern matching is still very limited. Lately I've been building my own [plain-text accounting][pta] solution using some Python scripts. One of the tasks is to read a CSV of bank transactions from 2019–2024 and split it into TOML files for each year-month, to make subsequent processing parallelizable. So the rules might be something like:
 
-```makefile:
+```makefile
 ledger/2019-08.toml: inputs/checkbook_pro_export.csv
     uv run import_from_checkbook.py --year=2019 --month=8
 
