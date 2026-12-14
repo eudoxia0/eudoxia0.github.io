@@ -1,6 +1,6 @@
 +++
 title = "Maker of Rivers"
-summary = "A group of explorers petition a deity."
+description = "A group of explorers petition a deity."
 +++
 
 A glider made of ceramic touched down on a thin arc of sand. The island was the sole landmass on the empty northern hemisphere, a submerged mountain with an aspen forest at its apex. No-one saw them arrive.
