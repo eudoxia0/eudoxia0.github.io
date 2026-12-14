@@ -64,7 +64,7 @@ quantum computing.
 > suggest ways that we could do things better. He was great to have around and
 > made the team better through the way he worked with others.
 >
-> <p class="cite">--- [Sam Smith][sam], CTO & co-founder, [Iceberg Quantum][ice]</p>
+> --- [Sam Smith][sam], CTO & co-founder, [Iceberg Quantum][ice]
 
 [ice]: https://www.iceberg-quantum.com/
 [sam]: https://www.linkedin.com/in/samuel-smith-592760161/
@@ -86,7 +86,7 @@ quantum computing.
 > ramp quickly across diverse languages and stacks, and effectiveness in
 > adapting to changing priorities.
 >
-> <p class="cite">--- [Elysha Png][elysha], Chief of Staff, [Harmony Intelligence][harmony]</p>
+> --- [Elysha Png][elysha], Chief of Staff, [Harmony Intelligence][harmony]
 
 [elysha]: https://www.linkedin.com/in/elyshapng/
 [harmony]: https://harmonyintelligence.com/
