@@ -12,7 +12,7 @@ Detail from _Semiramis_, [Merab Abramishvili][ma], 1993.
 
 > For us, humanity was a distant goal toward which all men were moving, whose image no one knew, whose laws were nowhere written down.
 >
-> <p class="cite"> — Hermann Hesse, _Demian_ </p>
+> <p class="cite"> — Hermann Hesse, <em>Demian</em> </p>
 
 Despite having spent most of my life marinating in transhumanist ideas, I never
 cared about AI. Because I'm a classical transhumanist: I want to use technology
