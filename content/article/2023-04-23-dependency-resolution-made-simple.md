@@ -235,12 +235,14 @@ according to the following rules:
    of versions of the same package. So if `foo` has versions `[1,2,3,4]` the
    expression:
 
-    $$ \begin{align*} (\neg (\text{foo-v1} & \land \text{foo-v2})) \, \land \\
-    (\neg (\text{foo-v1} & \land \text{foo-v3})) \, \land \\ (\neg
-    (\text{foo-v1} & \land \text{foo-v4})) \, \land \\ (\neg (\text{foo-v2} &
-    \land \text{foo-v3})) \, \land \\ (\neg (\text{foo-v2} & \land
-    \text{foo-v4})) \, \land \\ (\neg (\text{foo-v3} & \land \text{foo-v4}))
-    \end{align*} $$
+   <p>
+   $$ \begin{align*} (\neg (\text{foo-v1} & \land \text{foo-v2})) \, \land \\
+   (\neg (\text{foo-v1} & \land \text{foo-v3})) \, \land \\ (\neg
+   (\text{foo-v1} & \land \text{foo-v4})) \, \land \\ (\neg (\text{foo-v2} &
+   \land \text{foo-v3})) \, \land \\ (\neg (\text{foo-v2} & \land
+   \text{foo-v4})) \, \land \\ (\neg (\text{foo-v3} & \land \text{foo-v4}))
+   \end{align*} $$
+   </p>
 
     Ensures we only have one version of `foo`.
 
@@ -559,6 +561,7 @@ formula: Expr = convert("app-v0", packages)
 
 The full formula looks like this:
 
+<p>
 $$
 \begin{align*}
 \land ~~ &\text{app-v0} \\
@@ -604,6 +607,7 @@ $$
 \land ~~ &\neg(\text{sql-v1} \land \text{sql-v2}) \\
 \end{align*}
 $$
+</p>
 
 Running the solver on this formula:
 
