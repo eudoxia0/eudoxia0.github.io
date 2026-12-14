@@ -309,12 +309,6 @@ projects:
 
       [scrapy]: https://www.scrapy.org/
 
-  - name: wax
-    url: https://github.com/eudoxia0/wax
-    active: false
-    description: |
-      TeX-like markup language experiment.
-
   - name: postmaster
     url: https://github.com/eudoxia0/postmaster
     active: false
