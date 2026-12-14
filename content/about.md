@@ -69,11 +69,11 @@ Podcasts I have been on:
 
 # Colophon
 
-This website is built with [Emacs][emacs] and [Jekyll][jekyll]. Hosting is
+This website is built with [Emacs][emacs] and [Zola][zola]. Hosting is
 provided by [GitHub Pages][pages].
 
 [emacs]: https://www.gnu.org/software/emacs/
-[jekyll]: https://jekyllrb.com/
+[zola]: https://www.getzola.org/
 [pages]: https://pages.github.com/
 
 ## Icon Sources
