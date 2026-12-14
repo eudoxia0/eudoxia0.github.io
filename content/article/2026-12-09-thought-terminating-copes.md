@@ -1,13 +1,14 @@
----
-title: Thought-Terminating Copes
-summary: How people avoid uncomfortable thoughts about the future.
-card: thought-terminating-copes.webp
-card_source: |
-    Detail from [_The Blind Leading the Blind_][a], [Pieter Bruegel the Elder][b], 1568.
++++
+title = "Thought-Terminating Copes"
+description = "How people avoid uncomfortable thoughts about the future."
 
-    [a]: https://en.wikipedia.org/wiki/The_Parable_of_the_Blind
-    [b]: https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder
----
+[extra]
+card = "thought-terminating-copes.webp"
+card_source = """Detail from [_The Blind Leading the Blind_][a], [Pieter Bruegel the Elder][b], 1568.
+
+[a]: https://en.wikipedia.org/wiki/The_Parable_of_the_Blind
+[b]: https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder
++++
 
 Towards the end of the war the Germans had all this propaganda about the miracles that would soon turn it all around: the [_wunderwaffen_][ww], the [Alpine redoubt][alp].
 I expect few believed the propaganda, and for those who did, it was just a talisman to keep thoughts of defeat at bay.

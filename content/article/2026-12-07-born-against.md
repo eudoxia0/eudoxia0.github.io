@@ -1,13 +1,14 @@
----
-title: Born Against
-summary: On fate, human agency, and what we owe to the dead.
-card: born-against.webp
-card_source: |
-    Detail from [_Man in Armour_][0], [Rembrandt][1], 1655.
++++
+title = "Born Against"
+description = "On fate, human agency, and what we owe to the dead."
 
-    [0]: https://commons.wikimedia.org/wiki/File:Rembrandt_Man_in_Armour.jpg
-    [1]: https://en.wikipedia.org/wiki/Rembrandt
----
+[extra]
+card = "born-against.webp"
+card_source = """Detail from [_Man in Armour_][0], [Rembrandt][1], 1655.
+
+[0]: https://commons.wikimedia.org/wiki/File:Rembrandt_Man_in_Armour.jpg
+[1]: https://en.wikipedia.org/wiki/Rembrandt"""
++++
 
 In Greek, [_anti-_][anti] means both "opposed to" and "comparable with".
 Thus [Antigone][antigone] means both "born against" (which is very evocative: against the world, against the odds) and "worthy of one's ancestors", which is, I think, the meaning [Sophocles][soph] intended.
