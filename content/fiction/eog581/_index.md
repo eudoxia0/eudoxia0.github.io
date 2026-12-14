@@ -2,7 +2,7 @@
 title = "The Epiphany of Gliese 581"
 description = "A linguist, a chemist, and a comparative psychologist search the ruins of a dead superintelligence."
 template = "eog581-index.html"
-page_template = "fiction-page.html"
+page_template = "eog581-page.html"
 
 [extra]
 card = "eog581/eog581.png"
