@@ -10,4 +10,5 @@ bottom_footnotes = true
 definition_list = true
 
 [markdown.highlighting]
-theme = "catppuccin-mocha"
+theme = "trac"
+extra_themes = ["extra/trac.json"]
