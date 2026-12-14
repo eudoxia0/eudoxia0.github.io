@@ -7,7 +7,7 @@ card = "thought-terminating-copes.webp"
 card_source = """Detail from [_The Blind Leading the Blind_][a], [Pieter Bruegel the Elder][b], 1568.
 
 [a]: https://en.wikipedia.org/wiki/The_Parable_of_the_Blind
-[b]: https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder
+[b]: https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder"""
 +++
 
 Towards the end of the war the Germans had all this propaganda about the miracles that would soon turn it all around: the [_wunderwaffen_][ww], the [Alpine redoubt][alp].
