@@ -3,7 +3,8 @@ title = "Portfolio"
 +++
 
 {% set portfolio = load_data(path="data/portfolio.toml") %}
-{% set projects = portfolio.projects | sort(attribute="name") %}
+{% set sorted_entries = [{"key": p.name | lower, "project": p} for p in portfolio.projects] | sort(attribute="key") %}
+{% set projects = [entry.project for entry in sorted_entries] %}
 
 # Best Projects
 
