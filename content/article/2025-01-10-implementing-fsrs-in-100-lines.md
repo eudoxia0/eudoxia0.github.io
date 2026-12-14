@@ -88,12 +88,14 @@ $$
 
 Where $t$ is time in days since the last review, $S$ is the stability of the card, and $F$ and $C$ are constants to control the shape of the curve:
 
+<p>
 $$
 \begin{align*}
 F &= \frac{19}{81} \\
 C &= -0.5
 \end{align*}
 $$
+</p>
 
 This allows us to predict how retrievability decays over time as a function of time and stability. In code:
 
@@ -132,6 +134,7 @@ $$
 
 And move everything left:
 
+<p>
 $$
 \begin{align*}
 R^{1/C} - 1 &= F\frac{t}{S} \\
@@ -139,6 +142,7 @@ S(R^{1/C} - 1) &= Ft \\
 \frac{S}{F}(R^{1/C} - 1) &= t
 \end{align*}
 $$
+</p>
 
 And rename things to make this clearer:
 
@@ -209,9 +213,11 @@ Stability is updated differently depending on whether the user forgot ($G=1$) or
 
 After a review, stability is updated by multiplying it by a scaling factor $\alpha$:
 
+<p>
 $$
 S'(D, S, R, G) = S\alpha
 $$
+</p>
 
 Where:
 
@@ -247,23 +253,27 @@ If $R=1$ (100% recall) then $t_r=0$. So $\alpha$ as a whole is $1$, i.e. stabili
 
 $h$ is the hard penalty:
 
+<p>
 $$
 h = \begin{cases}
   w_{15} & G = 2 \\
   1      & \text{otherwise}
 \end{cases}
 $$
+</p>
 
 If recall was hard, we apply $w_{15}$ (a learned parameter between 0 and 1). This penalizes stability growth where recall was shaky. Otherwise, it has no effect.
 
 $b$  is the opposite of $h$, a bonus for easy recall:
 
+<p>
 $$
 b = \begin{cases}
   w_{16} & G = 4 \\
   1      & \text{otherwise}
 \end{cases}
 $$
+</p>
 
 If recall was easy, we multiply by $w_{16}$, a number greater than one, which scales stability up. Otherwise, it has no effect.
 
@@ -288,9 +298,11 @@ fn s_success(d: D, s: S, r: R, g: Grade) -> S {
 
 The formula is different if the user forgot a card:
 
+<p>
 $$
 S'(D, S, R) = \min(S_f, S)
 $$
+</p>
 
 $\min$ is there to ensure that stability at failure cannot be greater than $S$.
 
@@ -302,6 +314,7 @@ $$
 
 Where:
 
+<p>
 $$
 \begin{align*}
 d_f &= D^{-w_{12}} \\
@@ -309,6 +322,7 @@ s_f &= (S+1)^{w_{13}} - 1 \\
 r_f &= e^{w_{14}(1-R)} \\
 \end{align*}
 $$
+</p>
 
 $d_f$ is the difficulty term, a value in $[0,1]$. Higher $D$ leads to smaller $d_f$, that is, more difficult cards experience a steeper stability loss.
 
@@ -378,6 +392,7 @@ Note that when $G=1$ (forgot), then $D_0(1) = w_4$, that is, $w_4$ is the initia
 
 For any review other than the first, difficulty is updated by:
 
+<p>
 $$
 \begin{align*}
 D''(D, G)      &= w_7 D_0(4) + (1 - w_7)D'(D, G) \\
@@ -385,6 +400,7 @@ D'(D, G)       &= D + \Delta D(G) \left( \frac{10 - D}{9} \right) \\
 \Delta D(G) &= - w_6 (G-3)
 \end{align*}
 $$
+</p>
 
 In code:
 
@@ -407,7 +423,7 @@ And visually:
 
 ![A chart showing difficulty after a review as a function of previous difficulty, for the four different grades. The x axis is the current difficulty from 1 to 10. The y axis is the updated difficulty from 1 to 10. The line corresponding to a grade of "good" is at 45deg. The line corresponding to a grade of "easy" starts lower and has a higher slope. The lines corresponding to "forgot" and "hard" start higher on the y axis, and have a smaller slope. All of them converge on the top right, where D' = D = 10.](/assets/content/implementing-fsrs-in-100-lines/difficulty.png)
 
-Hitting "good" leaves difficulty unchanged: the line where $G = \text{good}$ has $D'=D$. The $G = \text{easy}$ line has positive slope, difficulty decreases, e.g. if $D=4$ then $D'=3$. The $G = \text{hard}$ and $G = \text{forgot}$ lines have negative slope, so difficulty increases, e.g. forgetting a card with difficulty $3$ pushed the next difficulty to just above $4$.
+Hitting "good" leaves difficulty unchanged: the line where $G = \text{good}$ has $D^\prime=D$. The $G = \text{easy}$ line has positive slope, difficulty decreases, e.g. if $D=4$ then $D^\prime=3$. The $G = \text{hard}$ and $G = \text{forgot}$ lines have negative slope, so difficulty increases, e.g. forgetting a card with difficulty $3$ pushed the next difficulty to just above $4$.
 
 # The Simulator
 
