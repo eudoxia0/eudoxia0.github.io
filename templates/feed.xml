@@ -8,8 +8,8 @@
     <pubDate>{{ now() | date(format="%a, %d %b %Y %H:%M:%S +0000") }}</pubDate>
     <lastBuildDate>{{ now() | date(format="%a, %d %b %Y %H:%M:%S +0000") }}</lastBuildDate>
     <generator>Zola v{{ zola_version }}</generator>
-    {% for page in pages %}
-    {% if not page.draft %}
+    {% set articles = [p for p in pages if not p.draft and p.components[0] == "article"][:20] %}
+    {% for page in articles %}
     <item>
       <title>{{ page.title }}</title>
       <description>{{ page.description }}</description>
@@ -18,7 +18,6 @@
       <guid isPermaLink="true">{{ page.permalink | trim_end(pat="/") }}</guid>
       <content:encoded>{{ page.content }}</content:encoded>
     </item>
-    {% endif %}
     {% endfor %}
   </channel>
 </rss>
