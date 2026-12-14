@@ -1,0 +1,326 @@
+{
+  "name": "trac",
+  "type": "light",
+  "colors": {
+    "editor.foreground": "#000000",
+    "editor.background": "#fcfcfc"
+  },
+  "tokenColors": [
+    {
+      "name": "Comment",
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "#999988",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Comment.Special (Documentation)",
+      "scope": [
+        "comment.block.documentation",
+        "comment.line.documentation",
+        "comment.block.documentation punctuation.definition.comment",
+        "comment.line.documentation punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "#999999",
+        "fontStyle": "bold italic"
+      }
+    },
+    {
+      "name": "Comment.Preproc",
+      "scope": [
+        "meta.preprocessor",
+        "keyword.control.directive",
+        "punctuation.definition.directive"
+      ],
+      "settings": {
+        "foreground": "#999999",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Comment.PreprocFile",
+      "scope": [
+        "string.quoted.other.lt-gt.include",
+        "string.quoted.other.lt-gt.include punctuation.definition.string"
+      ],
+      "settings": {
+        "foreground": "#999988",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Keyword and Operator",
+      "scope": [
+        "keyword",
+        "keyword.control",
+        "keyword.operator",
+        "keyword.other",
+        "storage",
+        "storage.type",
+        "storage.modifier",
+        "constant.language"
+      ],
+      "settings": {
+        "foreground": "#000000",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Keyword.Type and Name.Class",
+      "scope": [
+        "storage.type.primitive",
+        "storage.type.built-in",
+        "storage.type.numeric",
+        "storage.type.core",
+        "entity.name.type",
+        "entity.name.class",
+        "entity.name.struct",
+        "entity.name.enum",
+        "entity.name.trait",
+        "entity.name.interface",
+        "entity.other.inherited-class",
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "#445588",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Literal.Number",
+      "scope": [
+        "constant.numeric"
+      ],
+      "settings": {
+        "foreground": "#009999",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Literal.String",
+      "scope": [
+        "string",
+        "storage.type.string",
+        "punctuation.definition.string",
+        "constant.character.escape",
+        "constant.other.placeholder",
+        "constant.other.symbol",
+        "constant.other.character-literal"
+      ],
+      "settings": {
+        "foreground": "#bb8844",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Literal.String.Regex",
+      "scope": [
+        "string.regexp"
+      ],
+      "settings": {
+        "foreground": "#808000",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Name.Attribute",
+      "scope": [
+        "entity.other.attribute-name"
+      ],
+      "settings": {
+        "foreground": "#008080"
+      }
+    },
+    {
+      "name": "Name.Builtin and Name.Builtin.Pseudo",
+      "scope": [
+        "support.function.builtin",
+        "variable.language",
+        "variable.parameter.function.language.special.self",
+        "variable.parameter.function.language.special.cls"
+      ],
+      "settings": {
+        "foreground": "#999999"
+      }
+    },
+    {
+      "name": "Name.Constant",
+      "scope": [
+        "constant.other",
+        "variable.other.constant",
+        "support.constant"
+      ],
+      "settings": {
+        "foreground": "#008080"
+      }
+    },
+    {
+      "name": "Name.Entity",
+      "scope": [
+        "constant.character.entity",
+        "punctuation.definition.entity"
+      ],
+      "settings": {
+        "foreground": "#800080"
+      }
+    },
+    {
+      "name": "Name.Exception and Name.Function",
+      "scope": [
+        "entity.name.function",
+        "support.function.magic",
+        "support.type.exception",
+        "entity.name.type.exception"
+      ],
+      "settings": {
+        "foreground": "#990000",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Name.Namespace",
+      "scope": [
+        "entity.name.namespace",
+        "entity.name.module",
+        "entity.name.package",
+        "support.module"
+      ],
+      "settings": {
+        "foreground": "#555555"
+      }
+    },
+    {
+      "name": "Name.Tag",
+      "scope": [
+        "entity.name.tag",
+        "support.type.property-name"
+      ],
+      "settings": {
+        "foreground": "#000080"
+      }
+    },
+    {
+      "name": "Name.Variable (Shell, Makefile, Global, Instance, Environment)",
+      "scope": [
+        "variable.other.env",
+        "variable.other.global",
+        "variable.other.instance",
+        "variable.other.class",
+        "variable.other.normal.shell",
+        "variable.other.positional.shell",
+        "variable.other.special.shell",
+        "variable.other.bracket.shell",
+        "variable.language.automatic.makefile",
+        "punctuation.definition.variable"
+      ],
+      "settings": {
+        "foreground": "#008080"
+      }
+    },
+    {
+      "name": "Generic.Deleted",
+      "scope": [
+        "markup.deleted",
+        "punctuation.definition.deleted"
+      ],
+      "settings": {
+        "foreground": "#000000",
+        "background": "#ffdddd"
+      }
+    },
+    {
+      "name": "Generic.Inserted",
+      "scope": [
+        "markup.inserted",
+        "punctuation.definition.inserted"
+      ],
+      "settings": {
+        "foreground": "#000000",
+        "background": "#ddffdd"
+      }
+    },
+    {
+      "name": "Generic.Emph",
+      "scope": [
+        "markup.italic"
+      ],
+      "settings": {
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Generic.Strong",
+      "scope": [
+        "markup.bold"
+      ],
+      "settings": {
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Generic.Heading",
+      "scope": [
+        "markup.heading",
+        "meta.diff.header"
+      ],
+      "settings": {
+        "foreground": "#999999"
+      }
+    },
+    {
+      "name": "Generic.Subheading",
+      "scope": [
+        "meta.diff.range"
+      ],
+      "settings": {
+        "foreground": "#aaaaaa"
+      }
+    },
+    {
+      "name": "Generic.Error",
+      "scope": [
+        "markup.error"
+      ],
+      "settings": {
+        "foreground": "#aa0000"
+      }
+    },
+    {
+      "name": "OCaml grammar scope adjustments",
+      "scope": [
+        "source.ocaml string.regexp",
+        "source.ocaml support.type"
+      ],
+      "settings": {
+        "foreground": "#000000",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "OCaml pattern and parameter variables",
+      "scope": [
+        "source.ocaml variable.language"
+      ],
+      "settings": {
+        "foreground": "#000000",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "OCaml constructors",
+      "scope": [
+        "source.ocaml entity.other.attribute-name"
+      ],
+      "settings": {
+        "foreground": "#445588",
+        "fontStyle": "bold"
+      }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
-EPUB := ../assets/content/eog581/The\ Epiphany\ of\ Gliese\ 581.epub
-PDF  := ../assets/content/eog581/The\ Epiphany\ of\ Gliese\ 581.pdf
+EPUB := ../static/assets/content/eog581/The\ Epiphany\ of\ Gliese\ 581.epub
+PDF  := ../static/assets/content/eog581/The\ Epiphany\ of\ Gliese\ 581.pdf
 
 .PHONY: all
 all: $(EPUB) $(PDF)
@@ -8,7 +8,7 @@ $(EPUB): compiled.md
 	pandoc -s compiled.md -o $(EPUB)
 
 compiled.md: copy.py
-	python copy.py
+	python3 copy.py
 
 $(PDF): epiphany.html
 	chromium --headless \

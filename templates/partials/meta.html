@@ -1,0 +1,32 @@
+{%- if page is defined -%}
+    {%- set item = page -%}
+{%- else -%}
+    {%- set item = section -%}
+{%- endif -%}
+{%- if item.title -%}
+    {%- set meta_title = item.title -%}
+{%- else -%}
+    {%- set meta_title = "Fernando Borretti" -%}
+{%- endif -%}
+{%- if item.description -%}
+    {%- set meta_description = item.description -%}
+{%- else -%}
+    {%- set meta_description = "Personal website of Fernando Borretti." -%}
+{%- endif -%}
+{%- if item.extra.card is defined %}
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:image" content="{{ config.base_url }}/assets/card/{{ item.extra.card }}">
+        <meta property="og:image" content="{{ config.base_url }}/assets/card/{{ item.extra.card }}">
+{%- endif %}
+        <meta property="og:type" content="{% if page is defined and page.date %}article{% else %}website{% endif %}">
+        <meta property="og:url" content="{{ item.permalink }}">
+        <meta property="og:title" content="{{ meta_title }}">
+        <meta property="og:description" content="{{ meta_description }}">
+        <meta property="og:site_name" content="Fernando Borretti">
+        <meta name="author" content="Fernando Borretti">
+        <meta name="description" content="{{ meta_description }}">
+{%- if page is defined and page.date %}
+        <meta property="article:published_time" content="{{ page.date | date(format='%Y-%m-%dT%H:%M:%S+00:00') }}">
+{%- endif %}
+        <link rel="canonical" href="{{ item.permalink }}">
+        <link rel="alternate" type="application/rss+xml" title="Fernando Borretti" href="{{ config.base_url }}/feed.xml">

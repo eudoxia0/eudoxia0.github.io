@@ -54,7 +54,7 @@ no_progress = true
 retry_wait_time = 10
 
 # I'm not sure what this does actually.
-root_dir = "_site"
+root_dir = "public"
 
 # Suggest replacements for broken links.
 suggest = true
