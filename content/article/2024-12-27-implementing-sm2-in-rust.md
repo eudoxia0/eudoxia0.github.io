@@ -28,6 +28,7 @@ An **item** is an atomic piece of knowledge, represented as a flashcard: a quest
 
 From a card's state, we can calculate its **interval**: the number of days after the most recent test when the item should be reviewed again. The interval calculation is defined by a recurrence relation on the number of repetitions:
 
+<p>
 $$
 \begin{align*}
 I(0) &= 0 \\
@@ -36,6 +37,7 @@ I(2) &= 6 \\
 I(n) &= I(n-1) \times \text{EF}
 \end{align*}
 $$
+</p>
 
 The closed-form expression is:
 
@@ -62,18 +64,22 @@ When an item is tested, and we have a quality, the item's state has to be update
 
 If the user forgot the answer, the repetition count is set to zero. This means the interval, too, is reset: you have to relearn the card from scratch.
 
+<p>
 $$
 n'(n, q) = \begin{cases}
 0   & q \in [0,2] \\
 n+1 & \text{otherwise}
 \end{cases}
 $$
+</p>
 
 The EF is updated by adding a magnitude proportional to the response quality:
 
+<p>
 $$
 \text{EF}'(\text{EF}, q) = min(1.3, \text{EF} + f(q))
 $$
+</p>
 
 Where:
 
