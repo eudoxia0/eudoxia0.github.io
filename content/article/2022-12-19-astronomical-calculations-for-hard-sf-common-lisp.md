@@ -83,12 +83,14 @@ two units, I _will_ confuse them and ruin all subsequent calculations.
 ```
 We can easily convert between the two units by multiplying by a constant:
 
+<p>
 $$
 \begin{align*}
 pc &= ly \times 0.306601 \\
 ly &= pc \times 3.26156
 \end{align*}
 $$
+</p>
 
 In Common Lisp these can be implemented as:
 
