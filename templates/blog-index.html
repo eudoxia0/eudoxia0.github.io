@@ -26,7 +26,7 @@
                                 &middot;
                                 <span class="summary">
                                     {% if post.extra.summary_html is defined %}
-                                        {{ post.extra.description_html | safe }}
+                                        {{ post.extra.summary_html | safe }}
                                     {% else %}
                                         {{ post.description }}
                                     {% endif %}
