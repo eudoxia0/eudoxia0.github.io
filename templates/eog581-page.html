@@ -36,6 +36,25 @@
                 </header>
                 <article>
                     {{ page.content | safe }}
+                    {% if page.extra.back is defined or page.extra.forward is defined %}
+                        <nav class="chapter-nav">
+                            <ul>
+                                {% if page.extra.back is defined %}
+                                    <li>
+                                        <a href="/fiction/eog581/{{ page.extra.back }}/">Back</a>
+                                    </li>
+                                {% endif %}
+                                {% if page.extra.back is defined and page.extra.forward is defined %}
+                                    <span>❖</span>
+                                {% endif %}
+                                {% if page.extra.forward is defined %}
+                                    <li>
+                                        <a href="/fiction/eog581/{{ page.extra.forward }}/">Forward</a>
+                                    </li>
+                                {% endif %}
+                            </ul>
+                        </nav>
+                    {% endif %}
                 </article>
             </div>
         </main>
