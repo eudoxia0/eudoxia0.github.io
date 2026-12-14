@@ -32,9 +32,11 @@ into a set of flashcards?
 This post describes the rules I use to write effective flashcards, with as many
 examples as I could reasonably find.
 
+<p>
 $$
 \def\set#1{\{#1\}}
 $$
+</p>
 
 # Contents
 
@@ -993,9 +995,11 @@ integer numerator and denominator, where the denominator is non-zero.
 
 Formally:
 
+<p>
 $$
 \mathbb{Q} = \left\{\, \frac{p}{q} \,\, \middle| \,\, p, q \in \Z \land q \neq 0 \,\right\}
 $$
+</p>
 
 The $\mathbb{Q}$ stands for _quotient_.
 
@@ -1309,6 +1313,7 @@ Let's memorize the first sixteen powers of two:
 
 <div class="border-box">
 
+<p>
 $$
 \begin{align*}
 2^{2} &= 4\\
@@ -1328,6 +1333,7 @@ $$
 2^{16} &= 65536
 \end{align*}
 $$
+</p>
 
 </div>
 
