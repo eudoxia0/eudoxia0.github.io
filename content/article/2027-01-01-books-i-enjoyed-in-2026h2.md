@@ -79,8 +79,18 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 # Textbooks
 
 [_Set Theory: An Open Introduction_][set] by [Tim Button][tb].
+An approachable introduction to set theory.
 
 [_A Logical Approach to Discrete Math_][ladm] by David Gries and Fred B. Schneider.
+This one is interesting.
+It's really two things:
+first they set up a proof system based on [equational logic][eq],
+they they prove all of discrete math inside of it,
+chapter by chapter: set theory, combinatorics, graph theory, etc.
+I was more interested in the former, but sadly the book spends most of its time in the latter.
+
+I was disappointed because so much of the proof system is left at the meta level, e.g. introducing and discharging assumptions.
+I wish it was more formal.
 
 [_Elements of Argumentation_][eoa] by Philippe Besnard and Anthony Hunter.
 
@@ -127,3 +137,4 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 [vineta]: https://en.wikipedia.org/wiki/Vineta
 [web]: https://www.goodreads.com/book/show/931301.The_Web_of_Belief
 [wjw]: https://en.wikipedia.org/wiki/Walter_Jon_Williams
+[eq]: https://en.wikipedia.org/wiki/Equational_logic
