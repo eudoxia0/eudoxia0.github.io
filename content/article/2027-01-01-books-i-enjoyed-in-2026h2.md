@@ -47,6 +47,8 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 
 [_Emperor of China_][eoc] by [the Kangxi Emperor][kx], translated by [Jonathan D. Spence][jds].
 
+[_Moscow 1941: A City and Its People at War_][m41] by [Rodric Braithwaite][rb]. 
+
 # Textbooks
 
 [_Set Theory: An Open Introduction_][set] by [Tim Button][tb].
@@ -84,3 +86,5 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 [truth]: https://www.goodreads.com/en/book/show/469713.Pursuit_of_Truth
 [web]: https://www.goodreads.com/book/show/931301.The_Web_of_Belief
 [wjw]: https://en.wikipedia.org/wiki/Walter_Jon_Williams
+[m41]: https://www.goodreads.com/book/show/1217899.Moscow_1941
+[rb]: https://en.wikipedia.org/wiki/Rodric_Braithwaite
