@@ -59,6 +59,8 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 
 [_A Logical Approach to Discrete Math_][ladm] by David Gries and Fred B. Schneider.
 
+[_Elements of Argumentation_][eoa] by Philippe Besnard and Anthony Hunter.
+
 [ap]: https://www.goodreads.com/book/show/506148.Aladdin_s_Problem
 [av]: https://en.wikipedia.org/wiki/After_Virtue
 [cm]: https://en.wikipedia.org/wiki/Christopher_Marlowe
@@ -98,3 +100,4 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 [space]: https://www.goodreads.com/book/show/2808811-space-settlements
 [ch]: https://en.wikipedia.org/wiki/Charles_H._Holbrow
 [oneill]: https://en.wikipedia.org/wiki/Gerard_K._O'Neill
+[eoa]: https://www.goodreads.com/book/show/4651160-elements-of-argumentation
