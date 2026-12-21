@@ -2,10 +2,6 @@
 title = "Unbundling ASI"
 +++
 
----
-title: Unbundling ASI
----
-
 You might say: "once we have [ASI][asi], it will _obviously_ be better than humans at doing alignment research, at which point we should defer to it".
 The argument is very simple:
 
