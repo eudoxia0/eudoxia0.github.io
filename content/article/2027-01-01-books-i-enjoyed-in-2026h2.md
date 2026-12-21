@@ -93,6 +93,8 @@ I was disappointed because so much of the proof system is left at the meta level
 I wish it was more formal.
 
 [_Elements of Argumentation_][eoa] by Philippe Besnard and Anthony Hunter.
+Describes different ways to formalize argumentation using logic.
+Interesting as a curiosity.
 
 [adler]: https://en.wikipedia.org/wiki/Coat_of_arms_of_Prussia
 [ap]: https://www.goodreads.com/book/show/506148.Aladdin_s_Problem
