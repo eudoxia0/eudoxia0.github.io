@@ -105,7 +105,7 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 [_Set Theory: An Open Introduction_][set] by [Tim Button][tb].
 An approachable introduction to set theory.
 
-[_A Logical Approach to Discrete Math_][ladm] by David Gries and Fred B. Schneider.
+[_A Logical Approach to Discrete Math_][ladm] by [David Gries][gries] and Fred B. Schneider.
 This one is interesting.
 It's really two things:
 first they set up a proof system based on [equational logic][eq],
@@ -134,6 +134,7 @@ Interesting as a curiosity.
 [faustus]: https://en.wikipedia.org/wiki/Doctor_Faustus_(play)
 [gardner]: https://en.wikipedia.org/wiki/Dan_Gardner_(author)
 [gl]: https://en.wikipedia.org/wiki/Garrison_Lovely
+[gries]: https://en.wikipedia.org/wiki/David_Gries
 [h1]: {{ config.base_url }}/article/books-i-enjoyed-in-2026-h1
 [hannu]: https://en.wikipedia.org/wiki/Hannu_Rajaniemi
 [hans]: https://en.wikipedia.org/wiki/Hans_Moravec
@@ -158,6 +159,7 @@ Interesting as a curiosity.
 [roger]: https://www.localroger.com/
 [set]: https://st.openlogicproject.org/
 [space]: https://www.goodreads.com/book/show/2808811-space-settlements
+[ssp]: https://en.wikipedia.org/wiki/Space-based_solar_power
 [summer]: https://en.wikipedia.org/wiki/Summerland_(Rajaniemi_novel)
 [super]: https://www.goodreads.com/book/show/23995360-superforecasting
 [tb]: http://www.nottub.com
@@ -166,4 +168,3 @@ Interesting as a curiosity.
 [vineta]: https://en.wikipedia.org/wiki/Vineta
 [web]: https://www.goodreads.com/book/show/931301.The_Web_of_Belief
 [wjw]: https://en.wikipedia.org/wiki/Walter_Jon_Williams
-[ssp]: https://en.wikipedia.org/wiki/Space-based_solar_power
