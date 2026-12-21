@@ -45,6 +45,8 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 
 [_Philosophy of Logic_][pol] by [W. V. O. Quine][quine].
 
+[_Emperor of China_][eoc] by [the Kangxi Emperor][kx], translated by [Jonathan D. Spence][jds].
+
 # Textbooks
 
 [_Set Theory: An Open Introduction_][set] by [Tim Button][tb].
@@ -55,6 +57,7 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 [av]: https://en.wikipedia.org/wiki/After_Virtue
 [cm]: https://en.wikipedia.org/wiki/Christopher_Marlowe
 [egan]: https://en.wikipedia.org/wiki/Greg_Egan
+[eoc]: https://www.goodreads.com/book/show/281068.Emperor_of_China
 [faustus]: https://en.wikipedia.org/wiki/Doctor_Faustus_(play)
 [gl]: https://en.wikipedia.org/wiki/Garrison_Lovely
 [h1]: /article/books-i-enjoyed-in-2026-h1
@@ -63,8 +66,10 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 [hfw]: https://www.goodreads.com/book/show/1355465.How_Fiction_Works
 [hw]: https://en.wikipedia.org/wiki/Hardwired_(novel)
 [inc]: https://en.wikipedia.org/wiki/Incandescence_(novel)
+[jds]: https://en.wikipedia.org/wiki/Jonathan_D._Spence
 [junger]: https://en.wikipedia.org/wiki/Ernst_J%C3%BCnger
 [jw]: https://en.wikipedia.org/wiki/James_Wood_(critic)
+[kx]: https://en.wikipedia.org/wiki/Kangxi_Emperor
 [ladm]: https://www.goodreads.com/en/book/show/28780.A_Logical_Approach_to_Discrete_Math
 [mac]: https://en.wikipedia.org/wiki/Alasdair_MacIntyre
 [mind]: https://www.goodreads.com/book/show/648195.Mind_Children
