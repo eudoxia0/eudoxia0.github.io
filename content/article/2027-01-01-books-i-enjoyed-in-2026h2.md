@@ -44,7 +44,7 @@ And:
 "A shore for Charon's boat".
 And finally:
 
-> Apronounced talent led to the Imperial Court: the general staff or the ministries.
+> A pronounced talent led to the Imperial Court: the general staff or the ministries.
 > An old novelist lovingly depicted those Berlin circles;
 > I immerse myself in his works with nostalgia,
 > as if I were hearing the carillon of a church that no longer exists or that has sunk away,
