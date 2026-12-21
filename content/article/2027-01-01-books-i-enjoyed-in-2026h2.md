@@ -2,6 +2,13 @@
 title = "Books I Enjoyed In 2026H2"
 description = "A list."
 draft = true
+
+[extra]
+card = "derp.webp"
+card_source = """Detail from [_Board Partition with Letter Rack and Music Book_][a], [Cornelis Norbertus Gijsbrechts][b], 1668.
+
+[a]: https://en.wikipedia.org/wiki/File:Cornelius_Norbertus_Gijsbrechts_-_Trompe_l'oeil._Board_Partition_with_Letter_Rack_and_Music_Book_-_Google_Art_Project.jpg
+[b]: https://en.wikipedia.org/wiki/Cornelis_Norbertus_Gijsbrechts"""
 +++
 
 For the first half of the year: [_Books I Enjoyed In 2026H1_][h1].
