@@ -51,6 +51,8 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 
 [_Superforecasting: The Art and Science of Prediction_][super] by [Philip E. Tetlock][tetlock] and [Dan Gardner][gardner].
 
+[_Space Settlements: A Design Study_][space] by Richard D. Johnson, [Charles Holbrow][ch], and [Gerard K. O'Neill][oneill].
+
 # Textbooks
 
 [_Set Theory: An Open Introduction_][set] by [Tim Button][tb].
@@ -93,3 +95,6 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 [super]: https://www.goodreads.com/book/show/23995360-superforecasting
 [tetlock]: https://en.wikipedia.org/wiki/Philip_E._Tetlock
 [gardner]: https://en.wikipedia.org/wiki/Dan_Gardner_(author)
+[space]: https://www.goodreads.com/book/show/2808811-space-settlements
+[ch]: https://en.wikipedia.org/wiki/Charles_H._Holbrow
+[oneill]: https://en.wikipedia.org/wiki/Gerard_K._O'Neill
