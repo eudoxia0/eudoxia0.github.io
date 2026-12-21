@@ -49,6 +49,8 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 
 [_Moscow 1941: A City and Its People at War_][m41] by [Rodric Braithwaite][rb]. 
 
+[_Superforecasting: The Art and Science of Prediction_][super] by [Philip E. Tetlock][tetlock] and [Dan Gardner][gardner].
+
 # Textbooks
 
 [_Set Theory: An Open Introduction_][set] by [Tim Button][tb].
@@ -88,3 +90,6 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 [wjw]: https://en.wikipedia.org/wiki/Walter_Jon_Williams
 [m41]: https://www.goodreads.com/book/show/1217899.Moscow_1941
 [rb]: https://en.wikipedia.org/wiki/Rodric_Braithwaite
+[super]: https://www.goodreads.com/book/show/23995360-superforecasting
+[tetlock]: https://en.wikipedia.org/wiki/Philip_E._Tetlock
+[gardner]: https://en.wikipedia.org/wiki/Dan_Gardner_(author)
