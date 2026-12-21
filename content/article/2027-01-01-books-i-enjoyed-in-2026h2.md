@@ -15,15 +15,40 @@ For the first half of the year: [_Books I Enjoyed In 2026H1_][h1].
 
 # Fiction
 
-[_The Metamorphosis of Prime Intellect_][mopi] by [Roger Williams][roger]. Re-read. One of the definitive depictions of the Singularity.
+[_The Metamorphosis of Prime Intellect_][mopi] by [Roger Williams][roger].
+Re-read twice.
+This is the best depiction of both an extremely fast takeoff singularity and of the benevolent AI "utopia".
 
-[_Summerland_][summer] by [Hannu Rajaniemi][hannu]. Re-read.
+[_Summerland_][summer] by [Hannu Rajaniemi][hannu].
+Re-read.
 
 [_Incandescence_][inc] by [Greg Egan][egan].
 
 [_The Tragical History of the Life and Death of Doctor Faustus_][faustus] by [Christopher Marlowe][cm].
 
 [_Aladdin's Problem_][ap] by [Ernst Jünger][junger].
+Surreal, beautiful prose.
+Consider:
+
+> Frederick III, German Emperor, King of Prussia, ruled for ninety days before succumbingto his cancer of the larynx.
+> I can picture Bismarck going to the monarch's bed and submitting documents for him to sign.
+> What are provinces, the [Black Eagle][adler], unrest in the Silesian mining districts, compared with the small knot in the throat---the kaiser no longer listens to the chancellor, he pays heed only to clearing his throat, torturously forcing the mucus through the tube. Man is alone.
+
+Man is alone!
+There is so much beauty and imagery and emotion in this one paragraph.
+And:
+
+> I had conceived a necropolis on a global scale, a shore for [Charon][charon]'s boat, and the restoration of their dignity to the dead.
+> Culture is based on the treatment ofthe dead; culture vanishes with the decay of graves---or rather: this decay announces that the end is nigh.
+
+"A shore for Charon's boat".
+And finally:
+
+> Apronounced talent led to the Imperial Court: the general staff or the ministries.
+> An old novelist lovingly depicted those Berlin circles;
+> I immerse myself in his works with nostalgia,
+> as if I were hearing the carillon of a church that no longer exists or that has sunk away,
+> like the one in [Vineta][vineta].
 
 [_Hardwired_][hw] by [Walter Jon Williams][wjw].
  
@@ -38,8 +63,6 @@ For the first half of the year: [_Books I Enjoyed In 2026H1_][h1].
 G. H. Hardy once said that there is no place in the world for ugly mathematics. Analogously, I think there is no place in the world for joyless moral philosophy. MacIntyre's account of Aristotelianism is bloviating, dry, stuffy, monotonous. And why would anyone sign up for that? I suppose this makes me an emotivist.
 
 [_Obsolete: The AI Industry's Trillion Dollar Race to Replace Us―and How to Stop It_][obs] by [Garrison Lovely][gl].
-
-[_How Fiction Works_][hfw] by [James Wood][jw].
 
 [_The Web of Belief_][web] by [W. V. O. Quine][quine] and J. S. Ullian.
 
@@ -61,9 +84,11 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 
 [_Elements of Argumentation_][eoa] by Philippe Besnard and Anthony Hunter.
 
+[adler]: https://en.wikipedia.org/wiki/Coat_of_arms_of_Prussia
 [ap]: https://www.goodreads.com/book/show/506148.Aladdin_s_Problem
 [av]: https://en.wikipedia.org/wiki/After_Virtue
 [ch]: https://en.wikipedia.org/wiki/Charles_H._Holbrow
+[charon]: https://en.wikipedia.org/wiki/Charon
 [cm]: https://en.wikipedia.org/wiki/Christopher_Marlowe
 [egan]: https://en.wikipedia.org/wiki/Greg_Egan
 [eoa]: https://www.goodreads.com/book/show/4651160-elements-of-argumentation
@@ -71,7 +96,7 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 [faustus]: https://en.wikipedia.org/wiki/Doctor_Faustus_(play)
 [gardner]: https://en.wikipedia.org/wiki/Dan_Gardner_(author)
 [gl]: https://en.wikipedia.org/wiki/Garrison_Lovely
-[h1]: /article/books-i-enjoyed-in-2026-h1
+[h1]: {{ config.base_url }}/article/books-i-enjoyed-in-2026-h1
 [hannu]: https://en.wikipedia.org/wiki/Hannu_Rajaniemi
 [hans]: https://en.wikipedia.org/wiki/Hans_Moravec
 [hfw]: https://www.goodreads.com/book/show/1355465.How_Fiction_Works
@@ -99,5 +124,6 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 [tb]: http://www.nottub.com
 [tetlock]: https://en.wikipedia.org/wiki/Philip_E._Tetlock
 [truth]: https://www.goodreads.com/en/book/show/469713.Pursuit_of_Truth
+[vineta]: https://en.wikipedia.org/wiki/Vineta
 [web]: https://www.goodreads.com/book/show/931301.The_Web_of_Belief
 [wjw]: https://en.wikipedia.org/wiki/Walter_Jon_Williams
