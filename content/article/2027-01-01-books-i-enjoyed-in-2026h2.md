@@ -15,18 +15,18 @@ For the first half of the year: [_Books I Enjoyed In 2026H1_][h1].
 
 # Fiction
 
-[_The Metamorphosis of Prime Intellect_][mopi] by [Roger Williams][roger].
+⭐️ [_The Metamorphosis of Prime Intellect_][mopi] by [Roger Williams][roger].
 Re-read twice.
 This is the best depiction of both an extremely fast takeoff singularity and of the benevolent AI "utopia".
 
-[_Summerland_][summer] by [Hannu Rajaniemi][hannu].
+⭐️ [_Summerland_][summer] by [Hannu Rajaniemi][hannu].
 Re-read.
 
 [_Incandescence_][inc] by [Greg Egan][egan].
 
 [_The Tragical History of the Life and Death of Doctor Faustus_][faustus] by [Christopher Marlowe][cm].
 
-[_Aladdin's Problem_][ap] by [Ernst Jünger][junger].
+⭐️ [_Aladdin's Problem_][ap] by [Ernst Jünger][junger].
 Surreal, beautiful prose.
 Consider:
 
@@ -50,7 +50,7 @@ And finally:
 > as if I were hearing the carillon of a church that no longer exists or that has sunk away,
 > like the one in [Vineta][vineta].
 
-[_Hardwired_][hw] by [Walter Jon Williams][wjw].
+⭐️ [_Hardwired_][hw] by [Walter Jon Williams][wjw].
 Williams [caught the dragon][dragon].
 It's a stylistic sequel to [_Neuromancer_][neuro]: gorgeously written, but more readable and less frenetic than _Neuromancer_.
 
@@ -88,7 +88,7 @@ G. H. Hardy once said that there is no place in the world for ugly mathematics. 
 
 [_Obsolete: The AI Industry's Trillion Dollar Race to Replace Us―and How to Stop It_][obs] by [Garrison Lovely][gl].
 
-[_The Web of Belief_][web] by [W. V. O. Quine][quine] and J. S. Ullian.
+⭐️ [_The Web of Belief_][web] by [W. V. O. Quine][quine] and J. S. Ullian.
 
 [_Philosophy of Logic_][pol] by [W. V. O. Quine][quine].
 
