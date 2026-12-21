@@ -51,7 +51,31 @@ And finally:
 > like the one in [Vineta][vineta].
 
 [_Hardwired_][hw] by [Walter Jon Williams][wjw].
- 
+Williams [caught the dragon][dragon].
+It's a stylistic sequel to [_Neuromancer_][neuro]: gorgeously written, but more readable and less frenetic than _Neuromancer_.
+
+>... a giant moon walks its slow patrol in the blue midafternoon sky, bracketed at this point of its beat by a pair of silver dots, power satellites in GEO, feeding their junk into the scarred veins of Earth. Below, the aspens writhe up the Western Slope, trying to caress the gibbous face, doomed by gravity to fail. Everything in orbit around Earth is assumed hostile, the aspens therefore are collaborators. It’s an inescapable conclusion, sad but true. Cowboy shakes his head in sorrow and drinks another mescal.
+
+See?
+This is what good sci-fi is like.
+The story doesn't stop to infodump about the economics of [space-based solar power][ssp].
+Things are sketched vaguely, evocatively.
+The character's observations and mental associations are natural points to explain the world to the reader.
+
+The book is full of these small, intimate observations:
+
+> He is walking fast for the far end of the alley, fists in his pockets, trying to keep his bootsteps quiet. One of the sleeping men stirs on his threadbare blanket and calls a name. His bulging, uncovered belly gleams pale in the night.
+
+And striking metaphors:
+
+> ... their radars reaching out to touch him with radiant fingertips...
+
+And sometimes he goes all in with the cyberpunk imagery:
+
+> Soft gelatine-filled furniture glows Cherenkov blue from internal light sources.
+> Aquariums filled with genetically altered fish emit the same cold spidery light as a green computer display.
+> Randomly generated tones sound in pointillist pattern from concealed speakers.
+
 # Non-Fiction
 
 [_Mind Children_][mind] by [Hans Moravec][hans].
@@ -102,9 +126,11 @@ Interesting as a curiosity.
 [ch]: https://en.wikipedia.org/wiki/Charles_H._Holbrow
 [charon]: https://en.wikipedia.org/wiki/Charon
 [cm]: https://en.wikipedia.org/wiki/Christopher_Marlowe
+[dragon]: https://bsky.app/profile/timberwind.bsky.social/post/3mcsz3foal22p
 [egan]: https://en.wikipedia.org/wiki/Greg_Egan
 [eoa]: https://www.goodreads.com/book/show/4651160-elements-of-argumentation
 [eoc]: https://www.goodreads.com/book/show/281068.Emperor_of_China
+[eq]: https://en.wikipedia.org/wiki/Equational_logic
 [faustus]: https://en.wikipedia.org/wiki/Doctor_Faustus_(play)
 [gardner]: https://en.wikipedia.org/wiki/Dan_Gardner_(author)
 [gl]: https://en.wikipedia.org/wiki/Garrison_Lovely
@@ -123,6 +149,7 @@ Interesting as a curiosity.
 [mac]: https://en.wikipedia.org/wiki/Alasdair_MacIntyre
 [mind]: https://www.goodreads.com/book/show/648195.Mind_Children
 [mopi]: https://www.localroger.com/prime-intellect/mopiidx.html
+[neuro]: https://en.wikipedia.org/wiki/Neuromancer
 [obs]: https://www.goodreads.com/book/show/216881355-obsolete
 [oneill]: https://en.wikipedia.org/wiki/Gerard_K._O'Neill
 [pol]: https://www.goodreads.com/en/book/show/174475.Philosophy_of_Logic
@@ -139,4 +166,4 @@ Interesting as a curiosity.
 [vineta]: https://en.wikipedia.org/wiki/Vineta
 [web]: https://www.goodreads.com/book/show/931301.The_Web_of_Belief
 [wjw]: https://en.wikipedia.org/wiki/Walter_Jon_Williams
-[eq]: https://en.wikipedia.org/wiki/Equational_logic
+[ssp]: https://en.wikipedia.org/wiki/Space-based_solar_power
