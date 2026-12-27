@@ -61,7 +61,7 @@ and the names of the characters and the details of culture, I never felt that I
 was worldbuilding. Most of the tech tree is Orion's Arm-inspired, but the more
 speculative things from OA (wormholes and reactionless propulsion) left over.
 
-[eog581]: /fiction/eog581
+[eog581]: /fiction/eog581/
 
 This article is an index of my favorite topics from the Orion's Arm wiki.
 

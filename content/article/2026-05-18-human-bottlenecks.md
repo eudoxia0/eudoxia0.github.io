@@ -161,7 +161,7 @@ education are now _higher_, because intelligent, educated people with working
 reward circuitry stand to gain more from AI.
 
 [acc]: https://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando.html
-[adhd]: /article/notes-on-managing-adhd
+[adhd]: /article/notes-on-managing-adhd/
 [ahi]: https://www.dougengelbart.org/pubs/augment-3906.html
 [andy]: https://andymatuschak.org/
 [anki]: https://apps.ankiweb.net/

@@ -132,7 +132,7 @@ The following use cases are very naturally separable:
   sitting on top of your TfT, and UX typically suffers the death by a thousand
   cuts.
 
-[eog]: https://borretti.me/fiction/eog581
+[eog]: https://borretti.me/fiction/eog581/
 
 - **Process Notes:** e.g. "how do I do X in Docker". I often have cause to write
   notes like this and can never quite think of where to put them. But this can't

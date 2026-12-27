@@ -386,8 +386,8 @@ Since starting Bupropion I've observed the following positive changes:
    Q1.
 
 [todoist]: https://www.todoist.com/
-[introaustral]: /article/introducing-austral
-[eog581]: /fiction/eog581
+[introaustral]: /article/introducing-austral/
+[eog581]: /fiction/eog581/
 [pomo]: https://pomofocus.io/
 
 # Side Effects

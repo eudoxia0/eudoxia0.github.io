@@ -48,7 +48,7 @@ by a taciturn superintelligence. So I had to write even more code to find the
 star _closest_ to Gliese 581, from which the characters complete the last leg of
 the journey on a fusion rocket.
 
-[eog581]: https://borretti.me/fiction/eog581
+[eog581]: https://borretti.me/fiction/eog581/
 [hyg]: https://github.com/astronexus/HYG-Database
 [dijkstra]: https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
 
