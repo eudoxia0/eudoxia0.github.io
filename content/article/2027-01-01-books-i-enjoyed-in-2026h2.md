@@ -123,6 +123,8 @@ On the practices of the world's best forecasters.
 I've known about the [Stanford torus][stan] and [Bernal spheres][bernal] and [O'Neill cylinders][cylinder] since forever, but like most space nerds, I just knew the vague idea by osmosis.
 This book is the original source for those ideas,
 it describes the design and construction of the Standord torus in detail.
+Lovely illustrations and diagrams.
+The historical context is interesting: the design study was done in the seventies, where the big idea was [space-based solar power][ssp], so the plan is that the inhabitants of the colony at [L5][lagrange] will build solar power satellites from Lunar material.
 
 # Textbooks
 
@@ -174,6 +176,7 @@ Interesting as a curiosity.
 [jw]: https://en.wikipedia.org/wiki/James_Wood_(critic)
 [kx]: https://en.wikipedia.org/wiki/Kangxi_Emperor
 [ladm]: https://www.goodreads.com/en/book/show/28780.A_Logical_Approach_to_Discrete_Math
+[lagrange]: https://en.wikipedia.org/wiki/Lagrange_point
 [m41]: https://www.goodreads.com/book/show/1217899.Moscow_1941
 [mac]: https://en.wikipedia.org/wiki/Alasdair_MacIntyre
 [mind]: https://www.goodreads.com/book/show/648195.Mind_Children
@@ -187,6 +190,7 @@ Interesting as a curiosity.
 [roger]: https://www.localroger.com/
 [set]: https://st.openlogicproject.org/
 [space]: https://www.goodreads.com/book/show/2808811-space-settlements
+[ssp]: https://en.wikipedia.org/wiki/Space-based_solar_power
 [ssp]: https://en.wikipedia.org/wiki/Space-based_solar_power
 [stan]: https://en.wikipedia.org/wiki/Stanford_torus
 [succ]: https://www.vox.com/future-perfect/489976/ai-successionism-transhumanism-posthumanism
