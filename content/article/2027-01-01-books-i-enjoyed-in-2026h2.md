@@ -25,6 +25,7 @@ Re-read.
 [_Incandescence_][inc] by [Greg Egan][egan].
 
 [_The Tragical History of the Life and Death of Doctor Faustus_][faustus] by [Christopher Marlowe][cm].
+A short play, very worth reading.
 
 ⭐️ [_Aladdin's Problem_][ap] by [Ernst Jünger][junger].
 Surreal, beautiful prose.
@@ -79,24 +80,44 @@ And sometimes he goes all in with the cyberpunk imagery:
 # Non-Fiction
 
 [_Mind Children_][mind] by [Hans Moravec][hans].
+The triumphalist [successionism][succ] makes it hard to read these days.
+I'm sure at the time of writing, when all these things were abstract, it was easier to think of AIs as our "children".
+I think I want to read it again more carefully, and write a review of it.
 
 [_Pursuit of Truth_][truth] by [W. V. O. Quine][quine].
+Essentially a summary of the late Quine's philosophy.
 
 [_After Virtue_][av] by [Alasdair MacIntyre][mac]. Contemporary political debate is interminable because there is no rational way to put one set of values over another. Yet, despite this irreconcilable pluralism, we continue to use moralistic language, e.g. appealing to impersonal principles like "justice" that we can't justify. Why? MacIntyre surveys the history of moral philosophy and argues contemporary moral language is a mutilated survival from Aristotelian moral philosophy. That survey is interesting. The rest of the book argues for a revival of Aristotelianism.
 
 G. H. Hardy once said that there is no place in the world for ugly mathematics. Analogously, I think there is no place in the world for joyless moral philosophy. MacIntyre's account of Aristotelianism is bloviating, dry, stuffy, monotonous. And why would anyone sign up for that? I suppose this makes me an emotivist.
 
 [_Obsolete: The AI Industry's Trillion Dollar Race to Replace Us―and How to Stop It_][obs] by [Garrison Lovely][gl].
+If you want your relatives to understand the consequences of AI, give them this book.
 
 ⭐️ [_The Web of Belief_][web] by [W. V. O. Quine][quine] and J. S. Ullian.
+A great short book about logic and epistemology.
 
 [_Philosophy of Logic_][pol] by [W. V. O. Quine][quine].
+I want to read this again in the future, in greater depth.
 
 [_Emperor of China_][eoc] by [the Kangxi Emperor][kx], translated by [Jonathan D. Spence][jds].
+Extracts from the journals of a Qing Emperor.
+Interesting for two reasons: how modern many of his thoughts are, and the strange epistemological position of being an Emperor, where you are surrounded by hundreds of officials and courtiers who tell you different things, have their own agendas etc.
 
-[_Moscow 1941: A City and Its People at War_][m41] by [Rodric Braithwaite][rb]. 
+[_Moscow 1941: A City and Its People at War_][m41] by [Rodric Braithwaite][rb].
+The Soviet experience of WWII in the East.
+I came across this because of [Edward Luttwak][el]'s [review][elreview].
+The book rings of truth because it's full of the strangeness and contradiction and inexplicability of real life.
+Stalin's stubborn refusal to believe an invasion was about to begin,
+the confusion of the first few days of the invasion,
+the astounding pace of the _blitzkrieg_, the lightning war.
+Stalin's retreat to his dacha, where for days he did not answer calls and the entire Soviet state ground to a halt.
+The casual way the Soviets shot so many of their own officers and generals to try to stiffen the resistance.
+Page after page of the NKVD unceremoniously shooting officers, often by mistake.
+One war correspondent, a radical anti-theist, was inspired to resist by the sight of a village where the Orthodox crosses in the graveyard outnumbered the houses.
 
 [_Superforecasting: The Art and Science of Prediction_][super] by [Philip E. Tetlock][tetlock] and [Dan Gardner][gardner].
+On the practices of the world's best forecasters.
 
 [_Space Settlements: A Design Study_][space] by Richard D. Johnson, [Charles Holbrow][ch], and [Gerard K. O'Neill][oneill].
 
@@ -128,6 +149,8 @@ Interesting as a curiosity.
 [cm]: https://en.wikipedia.org/wiki/Christopher_Marlowe
 [dragon]: https://bsky.app/profile/timberwind.bsky.social/post/3mcsz3foal22p
 [egan]: https://en.wikipedia.org/wiki/Greg_Egan
+[el]: https://en.wikipedia.org/wiki/Edward_Luttwak
+[elreview]: https://www.commentary.org/articles/edward-luttwak-2/moscow-1941-by-rodric-braithwaite/
 [eoa]: https://www.goodreads.com/book/show/4651160-elements-of-argumentation
 [eoc]: https://www.goodreads.com/book/show/281068.Emperor_of_China
 [eq]: https://en.wikipedia.org/wiki/Equational_logic
@@ -160,6 +183,7 @@ Interesting as a curiosity.
 [set]: https://st.openlogicproject.org/
 [space]: https://www.goodreads.com/book/show/2808811-space-settlements
 [ssp]: https://en.wikipedia.org/wiki/Space-based_solar_power
+[succ]: https://www.vox.com/future-perfect/489976/ai-successionism-transhumanism-posthumanism
 [summer]: https://en.wikipedia.org/wiki/Summerland_(Rajaniemi_novel)
 [super]: https://www.goodreads.com/book/show/23995360-superforecasting
 [tb]: http://www.nottub.com
