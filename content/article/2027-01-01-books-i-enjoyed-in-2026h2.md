@@ -197,7 +197,6 @@ Interesting as a curiosity.
 [space]: https://www.goodreads.com/book/show/2808811-space-settlements
 [spirit]: https://en.wikipedia.org/wiki/Spiritualism_(movement)
 [ssp]: https://en.wikipedia.org/wiki/Space-based_solar_power
-[ssp]: https://en.wikipedia.org/wiki/Space-based_solar_power
 [stan]: https://en.wikipedia.org/wiki/Stanford_torus
 [succ]: https://www.vox.com/future-perfect/489976/ai-successionism-transhumanism-posthumanism
 [summer]: https://en.wikipedia.org/wiki/Summerland_(Rajaniemi_novel)
