@@ -23,6 +23,7 @@ This is the best depiction of both an extremely fast takeoff singularity and of 
 Re-read.
 
 [_Incandescence_][inc] by [Greg Egan][egan].
+A species with a medieval level of technology has to discover general relativity to save their world from disaster.
 
 [_The Tragical History of the Life and Death of Doctor Faustus_][faustus] by [Christopher Marlowe][cm].
 A short play, very worth reading.
