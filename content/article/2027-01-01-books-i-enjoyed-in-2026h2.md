@@ -21,6 +21,9 @@ This is the best depiction of both an extremely fast takeoff singularity and of 
 
 ⭐️ [_Summerland_][summer] by [Hannu Rajaniemi][hannu].
 Re-read.
+The premise is very charming: a spy thriller in a world where 19th century [Spitirualism][spirit] is real, and the British Empire has colonized the afterlife.
+The spy subject matter has never been terribly interesting to me, but I found the plot compelling.
+But what I loved the most was the worldbuilding, because it's "period worldbuilding", so to speak: the novel's cosmology is what an imaginative 19th century writer using 19th century concepts would have come up with.
 
 [_Incandescence_][inc] by [Greg Egan][egan].
 A species with a medieval level of technology has to discover general relativity to save their world from disaster.
@@ -121,6 +124,7 @@ One war correspondent, a radical anti-theist, was inspired to resist by the sigh
 On the practices of the world's best forecasters.
 
 [_Space Settlements: A Design Study_][space] by Richard D. Johnson, [Charles Holbrow][ch], and [Gerard K. O'Neill][oneill].
+It's nice to read primary sources.
 I've known about the [Stanford torus][stan] and [Bernal spheres][bernal] and [O'Neill cylinders][cylinder] since forever, but like most space nerds, I just knew the vague idea by osmosis.
 This book is the original source for those ideas,
 it describes the design and construction of the Standord torus in detail.
@@ -191,6 +195,7 @@ Interesting as a curiosity.
 [roger]: https://www.localroger.com/
 [set]: https://st.openlogicproject.org/
 [space]: https://www.goodreads.com/book/show/2808811-space-settlements
+[spirit]: https://en.wikipedia.org/wiki/Spiritualism_(movement)
 [ssp]: https://en.wikipedia.org/wiki/Space-based_solar_power
 [ssp]: https://en.wikipedia.org/wiki/Space-based_solar_power
 [stan]: https://en.wikipedia.org/wiki/Stanford_torus
