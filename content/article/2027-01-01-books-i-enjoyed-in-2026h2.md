@@ -120,6 +120,9 @@ One war correspondent, a radical anti-theist, was inspired to resist by the sigh
 On the practices of the world's best forecasters.
 
 [_Space Settlements: A Design Study_][space] by Richard D. Johnson, [Charles Holbrow][ch], and [Gerard K. O'Neill][oneill].
+I've known about the [Stanford torus][stan] and [Bernal spheres][bernal] and [O'Neill cylinders][cylinder] since forever, but like most space nerds, I just knew the vague idea by osmosis.
+This book is the original source for those ideas,
+it describes the design and construction of the Standord torus in detail.
 
 # Textbooks
 
@@ -144,9 +147,11 @@ Interesting as a curiosity.
 [adler]: https://en.wikipedia.org/wiki/Coat_of_arms_of_Prussia
 [ap]: https://www.goodreads.com/book/show/506148.Aladdin_s_Problem
 [av]: https://en.wikipedia.org/wiki/After_Virtue
+[bernal]: https://en.wikipedia.org/wiki/Bernal_sphere
 [ch]: https://en.wikipedia.org/wiki/Charles_H._Holbrow
 [charon]: https://en.wikipedia.org/wiki/Charon
 [cm]: https://en.wikipedia.org/wiki/Christopher_Marlowe
+[cylinder]: https://en.wikipedia.org/wiki/O'Neill_cylinder
 [dragon]: https://bsky.app/profile/timberwind.bsky.social/post/3mcsz3foal22p
 [egan]: https://en.wikipedia.org/wiki/Greg_Egan
 [el]: https://en.wikipedia.org/wiki/Edward_Luttwak
@@ -183,6 +188,7 @@ Interesting as a curiosity.
 [set]: https://st.openlogicproject.org/
 [space]: https://www.goodreads.com/book/show/2808811-space-settlements
 [ssp]: https://en.wikipedia.org/wiki/Space-based_solar_power
+[stan]: https://en.wikipedia.org/wiki/Stanford_torus
 [succ]: https://www.vox.com/future-perfect/489976/ai-successionism-transhumanism-posthumanism
 [summer]: https://en.wikipedia.org/wiki/Summerland_(Rajaniemi_novel)
 [super]: https://www.goodreads.com/book/show/23995360-superforecasting
