@@ -180,12 +180,10 @@ Interesting as a curiosity.
 [h1]: {{ config.base_url }}/article/books-i-enjoyed-in-2026-h1
 [hannu]: https://en.wikipedia.org/wiki/Hannu_Rajaniemi
 [hans]: https://en.wikipedia.org/wiki/Hans_Moravec
-[hfw]: https://www.goodreads.com/book/show/1355465.How_Fiction_Works
 [hw]: https://en.wikipedia.org/wiki/Hardwired_(novel)
 [inc]: https://en.wikipedia.org/wiki/Incandescence_(novel)
 [jds]: https://en.wikipedia.org/wiki/Jonathan_D._Spence
 [junger]: https://en.wikipedia.org/wiki/Ernst_J%C3%BCnger
-[jw]: https://en.wikipedia.org/wiki/James_Wood_(critic)
 [kx]: https://en.wikipedia.org/wiki/Kangxi_Emperor
 [ladm]: https://www.goodreads.com/en/book/show/28780.A_Logical_Approach_to_Discrete_Math
 [lagrange]: https://en.wikipedia.org/wiki/Lagrange_point
