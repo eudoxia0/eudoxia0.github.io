@@ -34,7 +34,7 @@ A short play, very worth reading.
 Surreal, beautiful prose.
 Consider:
 
-> Frederick III, German Emperor, King of Prussia, ruled for ninety days before succumbingto his cancer of the larynx.
+> Frederick III, German Emperor, King of Prussia, ruled for ninety days before succumbing to his cancer of the larynx.
 > I can picture Bismarck going to the monarch's bed and submitting documents for him to sign.
 > What are provinces, the [Black Eagle][adler], unrest in the Silesian mining districts, compared with the small knot in the throat---the kaiser no longer listens to the chancellor, he pays heed only to clearing his throat, torturously forcing the mucus through the tube. Man is alone.
 
@@ -43,7 +43,7 @@ There is so much beauty and imagery and emotion in this one paragraph.
 And:
 
 > I had conceived a necropolis on a global scale, a shore for [Charon][charon]'s boat, and the restoration of their dignity to the dead.
-> Culture is based on the treatment ofthe dead; culture vanishes with the decay of graves---or rather: this decay announces that the end is nigh.
+> Culture is based on the treatment of the dead; culture vanishes with the decay of graves---or rather: this decay announces that the end is nigh.
 
 "A shore for Charon's boat".
 And finally:
