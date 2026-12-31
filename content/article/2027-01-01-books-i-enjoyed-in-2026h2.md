@@ -17,7 +17,7 @@ For the first half of the year: [_Books I Enjoyed In 2026H1_][h1].
 
 ⭐️ [_The Metamorphosis of Prime Intellect_][mopi] by [Roger Williams][roger].
 Re-read twice.
-This is the best depiction of both an extremely fast takeoff singularity and of the benevolent AI "utopia".
+This is the best depiction of both an extremely fast takeoff singularity and of the benevolent AI dystopia.
 
 ⭐️ [_Summerland_][summer] by [Hannu Rajaniemi][hannu].
 Re-read.
@@ -59,7 +59,11 @@ And finally:
 Williams [caught the dragon][dragon].
 It's a stylistic sequel to [_Neuromancer_][neuro]: gorgeously written, but more readable and less frenetic than _Neuromancer_.
 
->... a giant moon walks its slow patrol in the blue midafternoon sky, bracketed at this point of its beat by a pair of silver dots, power satellites in GEO, feeding their junk into the scarred veins of Earth. Below, the aspens writhe up the Western Slope, trying to caress the gibbous face, doomed by gravity to fail. Everything in orbit around Earth is assumed hostile, the aspens therefore are collaborators. It’s an inescapable conclusion, sad but true. Cowboy shakes his head in sorrow and drinks another mescal.
+>... a giant moon walks its slow patrol in the blue midafternoon sky, bracketed at this point of its beat by a pair of silver dots, power satellites in GEO, feeding their junk into the scarred veins of Earth.
+> Below, the aspens writhe up the Western Slope, trying to caress the gibbous face, doomed by gravity to fail.
+> Everything in orbit around Earth is assumed hostile, the aspens therefore are collaborators.
+> It's an inescapable conclusion, sad but true.
+> Cowboy shakes his head in sorrow and drinks another mescal.
 
 See?
 This is what good sci-fi is like.
@@ -69,7 +73,9 @@ The character's observations and mental associations are natural points to expla
 
 The book is full of these small, intimate observations:
 
-> He is walking fast for the far end of the alley, fists in his pockets, trying to keep his bootsteps quiet. One of the sleeping men stirs on his threadbare blanket and calls a name. His bulging, uncovered belly gleams pale in the night.
+> He is walking fast for the far end of the alley, fists in his pockets, trying to keep his bootsteps quiet.
+> One of the sleeping men stirs on his threadbare blanket and calls a name.
+> His bulging, uncovered belly gleams pale in the night.
 
 And striking metaphors:
 
