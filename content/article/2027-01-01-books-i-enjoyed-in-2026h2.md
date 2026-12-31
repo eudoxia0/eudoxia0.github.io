@@ -1,7 +1,6 @@
 +++
 title = "Books I Enjoyed In 2026H2"
 description = "A list."
-draft = true
 
 [extra]
 card = "books-i-enjoyed-in-2026h2.webp"
