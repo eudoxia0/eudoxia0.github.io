@@ -117,14 +117,15 @@ Interesting for two reasons: how modern many of his thoughts are, and the strang
 [_Moscow 1941: A City and Its People at War_][m41] by [Rodric Braithwaite][rb].
 The Soviet experience of WWII in the East.
 I came across this because of [Edward Luttwak][el]'s [review][elreview].
-The book rings of truth because it's full of the strangeness and contradiction and inexplicability of real life.
+The book is full of the strangeness and contradiction and inexplicability of real life.
 Stalin's stubborn refusal to believe an invasion was about to begin,
 the confusion of the first few days of the invasion,
 the astounding pace of the _blitzkrieg_, the lightning war.
 Stalin's retreat to his dacha, where for days he did not answer calls and the entire Soviet state ground to a halt.
 The casual way the Soviets shot so many of their own officers and generals to try to stiffen the resistance.
 Page after page of the NKVD unceremoniously shooting officers, often by mistake.
-One war correspondent, a radical anti-theist, was inspired to resist by the sight of a village where the Orthodox crosses in the graveyard outnumbered the houses.
+One war correspondent, a radical anti-theist, being inspired to resist by the sight of a village where the Orthodox crosses in the graveyard outnumbered the houses.
+And so on.
 
 [_Superforecasting: The Art and Science of Prediction_][super] by [Philip E. Tetlock][tetlock] and [Dan Gardner][gardner].
 On the practices of the world's best forecasters.
